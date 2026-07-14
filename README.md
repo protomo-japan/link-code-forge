@@ -1,6 +1,10 @@
 # link-code-forge
 
-제품별 이용약관·개인정보 처리방침 정적 페이지 저장소입니다.
+**각 링크(제품)별로 `Spot Stapler`와 같은 전용 페이지를 만드는 프로젝트입니다.**
+
+하나의 저장소에서 여러 제품의 이용약관·개인정보 처리방침·고객 지원 정적 페이지를 관리합니다. 제품마다 고유한 링크(폴더)를 갖고, 각 링크는 `spotStapler/`처럼 자체 허브·법적 문서·다국어 지원을 포함하는 독립된 페이지 묶음으로 구성됩니다. 새 제품을 추가하면 그 제품만의 `Spot Stapler` 같은 페이지가 하나 더 생기는 구조입니다.
+
+현재 등록된 제품: **Spot Stapler**(위치 기반 리마인더 앱), **Cadence**(GLP-1 복약 기록 앱).
 
 ## 로컬 미리보기
 
@@ -23,6 +27,10 @@
 | 이용약관 | `spotStapler/term/index.html` | http://localhost:8080/spotStapler/term |
 | 개인정보 처리방침 | `spotStapler/privacy/index.html` | http://localhost:8080/spotStapler/privacy |
 | 고객 지원 | `spotStapler/support/index.html` | http://localhost:8080/spotStapler/support |
+| Cadence | `cadence/index.html` | http://localhost:8080/cadence/ |
+| 이용약관 | `cadence/term/index.html` | http://localhost:8080/cadence/term |
+| 개인정보 처리방침 | `cadence/privacy/index.html` | http://localhost:8080/cadence/privacy |
+| 고객 지원 | `cadence/support/index.html` | http://localhost:8080/cadence/support |
 
 ## 구조
 
@@ -40,7 +48,15 @@ link-code-forge/
 │   ├── css/legal.css
 │   ├── js/
 │   ├── term/index.html
-│   └── privacy/index.html
+│   ├── privacy/index.html
+│   └── support/index.html
+├── cadence/                # 제품별 폴더 (spotStapler와 동일 구조)
+│   ├── index.html
+│   ├── css/legal.css
+│   ├── js/
+│   ├── term/index.html
+│   ├── privacy/index.html
+│   └── support/index.html
 └── .github/workflows/
     └── deploy.yml          # main push 시 gh-pages 자동 배포
 ```
@@ -98,3 +114,29 @@ GitHub 저장소 `Settings → Pages`에서 Custom domain 확인 후, 인증서 
 ### 고객 지원 (앱스토어 지원 URL)
 
 `support/index.html`은 App Store·Google Play 심사에서 요구하는 지원 URL 용도입니다. 문의 이메일(`admin@getcodeforge.dev`)과 알림·구독·환불 관련 FAQ를 5개 언어로 제공합니다. 콘텐츠는 `js/support-content.js`에 있습니다.
+
+## Cadence
+
+GLP-1 약물(위고비·오젬픽·마운자로 등)의 투여를 기록하고, 증량 일정을 따라가며, 증상·체중을 남기는 앱입니다. `spotStapler/`와 동일한 구조를 따릅니다.
+
+### 지원 언어
+
+한국어(`ko`), 영어(`en`), 일본어(`ja`), 중국어(`zh`), 스페인어(`es`)
+
+언어는 URL 쿼리(`?lang=ko`) 또는 상단 언어 버튼으로 전환됩니다.
+
+### 문서 작성 시 유의점
+
+Cadence는 **건강 데이터**(복약·증상·체중 기록, Apple 건강 / Health Connect 연동)를 다루므로, 법적 문서에 spotStapler에는 없는 조항이 포함됩니다.
+
+- **의학적 조언이 아님**: 앱은 기록 도구이며 용량을 자동으로 바꾸지 않습니다. 증량 사다리는 표준 일정을 근거로 한 예시입니다. 약관 제6조·개인정보 처리방침 상단 고지·지원 페이지 FAQ에 모두 명시되어 있습니다.
+- **민감정보 처리**: 복약·증상·체중 기록은 「개인정보 보호법」상 민감정보에 해당합니다. 광고·마케팅 이용 및 제3자 판매를 하지 않는다는 점을 명시합니다.
+- **로컬 우선·동기화 옵트인**: 기기(SQLite)가 진실의 원천이며, 게스트 이용 시 기록이 서버로 전송되지 않습니다. 로그인 시에만 Supabase로 동기화되고, 충돌은 마지막 쓰기 우선으로 해결됩니다.
+
+### 배포 URL
+
+이 저장소 전체를 `link.getcodeforge.dev`에 배포하므로 경로는 다음과 같습니다.
+
+- `https://link.getcodeforge.dev/cadence/term`
+- `https://link.getcodeforge.dev/cadence/privacy`
+- `https://link.getcodeforge.dev/cadence/support` (앱스토어 지원 URL)
