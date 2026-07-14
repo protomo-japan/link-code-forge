@@ -29,4 +29,17 @@ window.CODE_FORGE_PRODUCTS = [
     ],
     languages: ["ko", "en", "ja", "zh", "es"],
   },
+  {
+    id: "cadence",
+    name: "Cadence",
+    description: "GLP-1 복약 기록 앱",
+    path: "cadence",
+    icon: "CD",
+    iconGradient: "linear-gradient(135deg, #0ea5e9, #14b8a6)",
+    docs: [
+      { path: "term", label: "이용약관" },
+      { path: "privacy", label: "개인정보 처리방침" },
+    ],
+    languages: ["ko", "en", "ja", "zh", "es"],
+  },
 ];
