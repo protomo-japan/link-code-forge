@@ -6,7 +6,7 @@ window.SPOT_STAPLER_LEGAL.privacy = {
     navLabel: "이용약관",
     html: `
       <h1>스팟 스테이플러 개인정보 처리방침</h1>
-      <p class="effective-date"><strong>시행일자: 2026년 6월 30일</strong></p>
+      <p class="effective-date"><strong>시행일자: 2026년 12월 10일</strong></p>
       <p class="intro"><a href="https://getcodeforge.dev" target="_blank" rel="noopener">CodeForge</a>(이하 "회사")은 이용자의 개인정보를 중요하게 생각하며, 「개인정보 보호법」 등 관련 법령을 준수합니다. 본 처리방침은 모바일 애플리케이션 <strong>스팟 스테이플러(Spot Stapler)</strong>(이하 "서비스")가 어떤 개인정보를 수집·이용·보관·제공하는지 설명합니다.</p>
       <hr class="divider" />
       <h2>1. 수집하는 개인정보 항목</h2>
@@ -20,7 +20,8 @@ window.SPOT_STAPLER_LEGAL.privacy = {
       <h3>나. 이용자가 등록한 데이터</h3>
       <ul>
         <li>장소명, 주소, 위치 좌표(위도·경도), 도착 감지 반경</li>
-        <li>알림 제목 및 알림 내용</li>
+        <li>알림 제목 및 알림 내용, 알림 조건(도착할 때 / 떠날 때)</li>
+        <li>(구독 시) 장소별 체크리스트 항목과 체크 상태</li>
         <li>위치 알림 활성화 상태, 위치 출처(직접 등록 / Google 장소)</li>
       </ul>
       <h3>다. 계정 및 식별 정보</h3>
@@ -33,6 +34,12 @@ window.SPOT_STAPLER_LEGAL.privacy = {
         <li>구독 상태, 구독 상품 식별자, 구독 시작·만료 정보</li>
         <li>앱 언어 설정, 온보딩 완료 여부</li>
         <li>마지막 알림 발생 시각</li>
+      </ul>
+      <h3>마. 앱 사용 기록 및 오류 정보 (선택, 설정에서 끌 수 있음)</h3>
+      <ul>
+        <li>앱 사용 이벤트(예: 화면 진입, 알림 등록 수, 구독 화면 노출), 기기 모델·OS 버전·앱 버전, 오류(크래시) 로그</li>
+        <li>위치 좌표, 주소, 장소명, 알림 문구, 체크리스트 내용은 <strong>전송하지 않습니다</strong>.</li>
+        <li>이 정보는 이용자 식별자와 연결하지 않고 익명으로 수집합니다.</li>
       </ul>
       <p class="note">서비스는 이름·전화번호·주민등록번호 등 별도의 회원 식별 정보를 수집하지 않습니다.</p>
       <h2>2. 개인정보의 수집 방법</h2>
@@ -49,6 +56,7 @@ window.SPOT_STAPLER_LEGAL.privacy = {
         <li>무료/유료 구독 상태 확인 및 기능 제한 관리</li>
         <li>다국어 환경 및 사용자 설정 제공</li>
         <li>서비스 운영·개선 및 문의 대응</li>
+        <li>앱 오류 분석 및 기능 사용 통계(익명) 기반 서비스 개선</li>
       </ol>
       <h2>4. 개인정보의 보관 및 파기</h2>
       <ol>
@@ -84,6 +92,16 @@ window.SPOT_STAPLER_LEGAL.privacy = {
               <td>구독 식별자, 구독 상태</td>
             </tr>
             <tr>
+              <td><strong>Sentry</strong> (Functional Software, Inc., 미국)</td>
+              <td>앱 오류(크래시) 분석</td>
+              <td>오류 로그, 기기·앱 정보</td>
+            </tr>
+            <tr>
+              <td><strong>Google Firebase Analytics</strong> (Google LLC, 미국)</td>
+              <td>익명 기능 사용 통계</td>
+              <td>앱 사용 이벤트, 앱 인스턴스 ID, 기기·앱 정보(광고 식별자 미수집)</td>
+            </tr>
+            <tr>
               <td><strong>Apple App Store / Google Play</strong></td>
               <td>인앱 결제 처리</td>
               <td>결제 정보(각 스토어가 처리)</td>
@@ -91,6 +109,9 @@ window.SPOT_STAPLER_LEGAL.privacy = {
           </tbody>
         </table>
       </div>
+      <ul>
+        <li><strong>국외 이전:</strong> Sentry·Google(Firebase Analytics)로 전송되는 정보는 미국 소재 서버에 저장될 수 있습니다. 이전 시점은 앱 사용 중 수시, 방법은 암호화된 네트워크 전송이며, 보관 기간은 각 수탁자의 정책(최대 1년 내)에 따릅니다. 이용자는 앱 <strong>설정 &gt; 개인정보 &gt; 사용 통계 보내기</strong>를 끄면 이전을 거부할 수 있습니다.</li>
+      </ul>
       <ul>
         <li>결제 정보는 Apple 및 Google이 직접 처리하며, 회사는 카드 번호 등 결제 수단 정보를 보관하지 않습니다.</li>
         <li>위 외에 이용자의 위치 정보를 제3자에게 판매하거나 광고 목적으로 제공하지 않습니다.</li>
@@ -108,6 +129,7 @@ window.SPOT_STAPLER_LEGAL.privacy = {
         <li>위치·알림 권한의 허용 및 철회 (기기 설정)</li>
         <li>Google 계정 연동 해제</li>
         <li>개인정보 처리에 대한 동의 철회 및 처리 정지 요청</li>
+        <li>앱 사용 기록·오류 정보 전송 거부 (앱 설정 &gt; 개인정보 &gt; 사용 통계 보내기)</li>
       </ol>
       <p>권리 행사는 앱 내 기능 또는 아래 문의처를 통해 가능합니다.</p>
       <h2>8. 개인정보의 안전성 확보 조치</h2>
@@ -139,7 +161,7 @@ window.SPOT_STAPLER_LEGAL.privacy = {
       <p>개인정보 관련 문의, 불만 처리, 피해 구제 등에 관한 사항은 위 연락처로 문의할 수 있습니다.</p>
       <h2>10. 처리방침의 변경</h2>
       <p>본 처리방침이 변경되는 경우, 변경 사항을 서비스 화면 또는 회사가 정한 방법으로 사전에 공지합니다.</p>
-      <p class="closing">본 개인정보 처리방침은 2026년 6월 30일부터 시행됩니다.</p>
+      <p class="closing">본 개인정보 처리방침은 2026년 12월 10일부터 시행됩니다.</p>
     `,
   },
   en: {
@@ -148,7 +170,7 @@ window.SPOT_STAPLER_LEGAL.privacy = {
     navLabel: "Terms of Service",
     html: `
       <h1>Spot Stapler Privacy Policy</h1>
-      <p class="effective-date"><strong>Effective date: June 30, 2026</strong></p>
+      <p class="effective-date"><strong>Effective date: December 10, 2026</strong></p>
       <p class="intro"><a href="https://getcodeforge.dev" target="_blank" rel="noopener">CodeForge</a> ("Company") values your privacy and complies with applicable privacy laws. This Policy explains what personal information the mobile application <strong>Spot Stapler</strong> (the "Service") collects, uses, stores, and shares.</p>
       <hr class="divider" />
       <h2>1. Personal Information We Collect</h2>
@@ -162,7 +184,8 @@ window.SPOT_STAPLER_LEGAL.privacy = {
       <h3>B. Data you register</h3>
       <ul>
         <li>Place name, address, coordinates (latitude/longitude), arrival detection radius</li>
-        <li>Notification title and body</li>
+        <li>Notification title and body, reminder condition (when arriving / when leaving)</li>
+        <li>(Subscribers) Per-place checklist items and their checked state</li>
         <li>Location reminder activation status and source (manual entry / Google Places)</li>
       </ul>
       <h3>C. Account and identifiers</h3>
@@ -175,6 +198,12 @@ window.SPOT_STAPLER_LEGAL.privacy = {
         <li>Subscription status, product identifier, start and expiration information</li>
         <li>App language and onboarding completion status</li>
         <li>Time of last notification</li>
+      </ul>
+      <h3>E. App usage and error information (optional; can be turned off in Settings)</h3>
+      <ul>
+        <li>App usage events (e.g., screen views, number of reminders created, paywall views), device model, OS version, app version, error (crash) logs</li>
+        <li>Location coordinates, addresses, place names, notification text, and checklist content are <strong>never sent</strong>.</li>
+        <li>This information is collected anonymously and is not linked to your user identifier.</li>
       </ul>
       <p class="note">The Service does not collect separate member identifiers such as name, phone number, or national ID number.</p>
       <h2>2. How We Collect Information</h2>
@@ -191,6 +220,7 @@ window.SPOT_STAPLER_LEGAL.privacy = {
         <li>Checking free/paid subscription status and managing feature limits</li>
         <li>Providing multilingual support and user settings</li>
         <li>Operating, improving the Service, and responding to inquiries</li>
+        <li>Improving the Service through app error analysis and anonymous feature usage statistics</li>
       </ol>
       <h2>4. Retention and Deletion</h2>
       <ol>
@@ -226,6 +256,16 @@ window.SPOT_STAPLER_LEGAL.privacy = {
               <td>Subscription identifiers and status</td>
             </tr>
             <tr>
+              <td><strong>Sentry</strong> (Functional Software, Inc., USA)</td>
+              <td>App error (crash) analysis</td>
+              <td>Error logs, device and app information</td>
+            </tr>
+            <tr>
+              <td><strong>Google Firebase Analytics</strong> (Google LLC, USA)</td>
+              <td>Anonymous feature usage statistics</td>
+              <td>App usage events, app instance ID, device and app information (advertising identifier not collected)</td>
+            </tr>
+            <tr>
               <td><strong>Apple App Store / Google Play</strong></td>
               <td>In-app payment processing</td>
               <td>Payment information (processed by each store)</td>
@@ -233,6 +273,9 @@ window.SPOT_STAPLER_LEGAL.privacy = {
           </tbody>
         </table>
       </div>
+      <ul>
+        <li><strong>International transfer:</strong> Information sent to Sentry and Google (Firebase Analytics) may be stored on servers located in the United States. Transfers occur from time to time while you use the app, via encrypted network transmission, and the data is retained according to each processor's policy (within a maximum of 1 year). You can refuse this transfer by turning off <strong>Settings &gt; Privacy &gt; Share usage statistics</strong> in the app.</li>
+      </ul>
       <ul>
         <li>Payment information is processed directly by Apple and Google. We do not store card numbers or other payment method details.</li>
         <li>We do not sell your location information to third parties or provide it for advertising purposes.</li>
@@ -250,6 +293,7 @@ window.SPOT_STAPLER_LEGAL.privacy = {
         <li>Grant or revoke location and notification permissions (device settings)</li>
         <li>Disconnect Google account linking</li>
         <li>Withdraw consent or request suspension of processing</li>
+        <li>Refuse sending app usage and error information (in-app Settings &gt; Privacy &gt; Share usage statistics)</li>
       </ol>
       <p>You may exercise these rights through in-app features or the contact below.</p>
       <h2>8. Security Measures</h2>
@@ -281,7 +325,7 @@ window.SPOT_STAPLER_LEGAL.privacy = {
       <p>For privacy inquiries, complaints, or remedies, please contact us at the address above.</p>
       <h2>10. Changes to This Policy</h2>
       <p>If this Policy changes, we will notify you in advance through the Service or other means determined by the Company.</p>
-      <p class="closing">This Privacy Policy is effective from June 30, 2026.</p>
+      <p class="closing">This Privacy Policy is effective from December 10, 2026.</p>
     `,
   },
   ja: {
@@ -290,7 +334,7 @@ window.SPOT_STAPLER_LEGAL.privacy = {
     navLabel: "利用規約",
     html: `
       <h1>スポットステープラー プライバシーポリシー</h1>
-      <p class="effective-date"><strong>施行日: 2026年6月30日</strong></p>
+      <p class="effective-date"><strong>施行日: 2026年12月10日</strong></p>
       <p class="intro"><a href="https://getcodeforge.dev" target="_blank" rel="noopener">CodeForge</a>（以下「当社」）は利用者の個人情報を重視し、関連法令を遵守します。本ポリシーは、モバイルアプリケーション <strong>スポットステープラー（Spot Stapler）</strong>（以下「本サービス」）がどのような個人情報を収集・利用・保管・提供するかを説明します。</p>
       <hr class="divider" />
       <h2>1. 収集する個人情報の項目</h2>
@@ -304,7 +348,8 @@ window.SPOT_STAPLER_LEGAL.privacy = {
       <h3>イ. 利用者が登録したデータ</h3>
       <ul>
         <li>場所名、住所、位置座標（緯度・経度）、到着検知半径</li>
-        <li>通知タイトルおよび通知内容</li>
+        <li>通知タイトルおよび通知内容、通知条件（到着したとき / 離れたとき）</li>
+        <li>（サブスクリプション利用時）場所ごとのチェックリスト項目とチェック状態</li>
         <li>位置リマインダーの有効状態、位置の出所（直接登録 / Google 場所）</li>
       </ul>
       <h3>ウ. アカウントおよび識別情報</h3>
@@ -317,6 +362,12 @@ window.SPOT_STAPLER_LEGAL.privacy = {
         <li>サブスクリプション状態、商品識別子、開始・失効情報</li>
         <li>アプリ言語設定、オンボーディング完了状況</li>
         <li>最後の通知発生時刻</li>
+      </ul>
+      <h3>オ. アプリ利用記録およびエラー情報（任意、設定でオフにできます）</h3>
+      <ul>
+        <li>アプリ利用イベント（例：画面表示、通知登録数、サブスクリプション画面の表示）、端末モデル・OSバージョン・アプリバージョン、エラー（クラッシュ）ログ</li>
+        <li>位置座標、住所、場所名、通知文言、チェックリストの内容は<strong>送信しません</strong>。</li>
+        <li>これらの情報は利用者識別子と紐付けず、匿名で収集します。</li>
       </ul>
       <p class="note">本サービスは氏名・電話番号・住民登録番号などの別途会員識別情報を収集しません。</p>
       <h2>2. 個人情報の収集方法</h2>
@@ -333,6 +384,7 @@ window.SPOT_STAPLER_LEGAL.privacy = {
         <li>無料/有料サブスクリプション状態の確認および機能制限の管理</li>
         <li>多言語環境およびユーザー設定の提供</li>
         <li>本サービスの運営・改善およびお問い合わせ対応</li>
+        <li>アプリのエラー分析および機能利用統計（匿名）に基づくサービス改善</li>
       </ol>
       <h2>4. 個人情報の保管および破棄</h2>
       <ol>
@@ -368,6 +420,16 @@ window.SPOT_STAPLER_LEGAL.privacy = {
               <td>サブスクリプション識別子、状態</td>
             </tr>
             <tr>
+              <td><strong>Sentry</strong> (Functional Software, Inc., 米国)</td>
+              <td>アプリのエラー（クラッシュ）分析</td>
+              <td>エラーログ、端末・アプリ情報</td>
+            </tr>
+            <tr>
+              <td><strong>Google Firebase Analytics</strong> (Google LLC, 米国)</td>
+              <td>匿名の機能利用統計</td>
+              <td>アプリ利用イベント、アプリインスタンスID、端末・アプリ情報（広告識別子は収集しません）</td>
+            </tr>
+            <tr>
               <td><strong>Apple App Store / Google Play</strong></td>
               <td>アプリ内決済処理</td>
               <td>決済情報（各ストアが処理）</td>
@@ -375,6 +437,9 @@ window.SPOT_STAPLER_LEGAL.privacy = {
           </tbody>
         </table>
       </div>
+      <ul>
+        <li><strong>国外移転：</strong>Sentry・Google（Firebase Analytics）に送信される情報は、米国所在のサーバーに保存される場合があります。移転の時期はアプリ利用中に随時、方法は暗号化されたネットワーク送信であり、保管期間は各受託者のポリシー（最長1年以内）に従います。利用者はアプリの<strong>設定 &gt; プライバシー &gt; 利用統計を送信</strong>をオフにすることで、移転を拒否できます。</li>
+      </ul>
       <ul>
         <li>決済情報はAppleおよびGoogleが直接処理し、当社はカード番号等の決済手段情報を保管しません。</li>
         <li>上記以外に、利用者の位置情報を第三者に販売したり広告目的で提供したりしません。</li>
@@ -392,6 +457,7 @@ window.SPOT_STAPLER_LEGAL.privacy = {
         <li>位置・通知権限の許可および撤回（端末設定）</li>
         <li>Googleアカウント連携の解除</li>
         <li>個人情報処理に関する同意撤回および処理停止の要請</li>
+        <li>アプリ利用記録・エラー情報の送信拒否（アプリの設定 &gt; プライバシー &gt; 利用統計を送信）</li>
       </ol>
       <p>権利行使はアプリ内機能または下記お問い合わせ先を通じて可能です。</p>
       <h2>8. 個人情報の安全性確保措置</h2>
@@ -423,7 +489,7 @@ window.SPOT_STAPLER_LEGAL.privacy = {
       <p>個人情報に関するお問い合わせ、苦情処理、被害救済等は上記連絡先までご連絡ください。</p>
       <h2>10. ポリシーの変更</h2>
       <p>本ポリシーが変更される場合、変更内容を本サービス画面または当社が定める方法で事前に告知します。</p>
-      <p class="closing">本プライバシーポリシーは2026年6月30日より施行されます。</p>
+      <p class="closing">本プライバシーポリシーは2026年12月10日より施行されます。</p>
     `,
   },
   zh: {
@@ -432,7 +498,7 @@ window.SPOT_STAPLER_LEGAL.privacy = {
     navLabel: "服务条款",
     html: `
       <h1>Spot Stapler 隐私政策</h1>
-      <p class="effective-date"><strong>生效日期：2026年6月30日</strong></p>
+      <p class="effective-date"><strong>生效日期：2026年12月10日</strong></p>
       <p class="intro"><a href="https://getcodeforge.dev" target="_blank" rel="noopener">CodeForge</a>（“公司”）重视用户隐私并遵守相关隐私法律。本政策说明移动应用程序 <strong>Spot Stapler</strong>（“服务”）收集、使用、存储和共享哪些个人信息。</p>
       <hr class="divider" />
       <h2>1. 收集的个人信息</h2>
@@ -446,7 +512,8 @@ window.SPOT_STAPLER_LEGAL.privacy = {
       <h3>（二）用户注册的数据</h3>
       <ul>
         <li>地点名称、地址、坐标（纬度/经度）、到达检测半径</li>
-        <li>通知标题和内容</li>
+        <li>通知标题和内容、提醒条件（到达时 / 离开时）</li>
+        <li>（订阅用户）各地点的清单项目及勾选状态</li>
         <li>位置提醒启用状态及来源（手动注册 / Google 地点）</li>
       </ul>
       <h3>（三）账户及标识信息</h3>
@@ -459,6 +526,12 @@ window.SPOT_STAPLER_LEGAL.privacy = {
         <li>订阅状态、商品标识符、开始及到期信息</li>
         <li>应用语言设置、引导完成状态</li>
         <li>上次通知时间</li>
+      </ul>
+      <h3>（五）应用使用记录及错误信息（可选，可在设置中关闭）</h3>
+      <ul>
+        <li>应用使用事件（例如：页面浏览、提醒创建数量、订阅页面展示）、设备型号、操作系统版本、应用版本、错误（崩溃）日志</li>
+        <li>位置坐标、地址、地点名称、通知文字及清单内容<strong>不会发送</strong>。</li>
+        <li>此类信息以匿名方式收集，不与用户标识符关联。</li>
       </ul>
       <p class="note">服务不收集姓名、电话号码、身份证号等单独的会员识别信息。</p>
       <h2>2. 信息收集方式</h2>
@@ -475,6 +548,7 @@ window.SPOT_STAPLER_LEGAL.privacy = {
         <li>确认免费/付费订阅状态并管理功能限制</li>
         <li>提供多语言环境和用户设置</li>
         <li>服务运营、改进及咨询响应</li>
+        <li>基于应用错误分析及功能使用统计（匿名）改进服务</li>
       </ol>
       <h2>4. 保存与删除</h2>
       <ol>
@@ -510,6 +584,16 @@ window.SPOT_STAPLER_LEGAL.privacy = {
               <td>订阅标识符、订阅状态</td>
             </tr>
             <tr>
+              <td><strong>Sentry</strong>（Functional Software, Inc.，美国）</td>
+              <td>应用错误（崩溃）分析</td>
+              <td>错误日志、设备及应用信息</td>
+            </tr>
+            <tr>
+              <td><strong>Google Firebase Analytics</strong>（Google LLC，美国）</td>
+              <td>匿名功能使用统计</td>
+              <td>应用使用事件、应用实例 ID、设备及应用信息（不收集广告标识符）</td>
+            </tr>
+            <tr>
               <td><strong>Apple App Store / Google Play</strong></td>
               <td>应用内支付处理</td>
               <td>支付信息（由各商店处理）</td>
@@ -517,6 +601,9 @@ window.SPOT_STAPLER_LEGAL.privacy = {
           </tbody>
         </table>
       </div>
+      <ul>
+        <li><strong>跨境传输：</strong>发送至 Sentry 和 Google（Firebase Analytics）的信息可能存储在位于美国的服务器上。传输时间为使用应用期间随时进行，传输方式为加密网络传输，保存期限遵循各受托方的政策（最长不超过 1 年）。用户可在应用中关闭<strong>设置 &gt; 隐私 &gt; 发送使用统计</strong>以拒绝该传输。</li>
+      </ul>
       <ul>
         <li>支付信息由 Apple 和 Google 直接处理，公司不保存卡号等支付手段信息。</li>
         <li>除上述情况外，不会向第三方出售位置信息或用于广告目的。</li>
@@ -534,6 +621,7 @@ window.SPOT_STAPLER_LEGAL.privacy = {
         <li>允许或撤回位置及通知权限（设备设置）</li>
         <li>解除 Google 账户关联</li>
         <li>撤回同意或请求停止处理</li>
+        <li>拒绝发送应用使用记录及错误信息（应用内 设置 &gt; 隐私 &gt; 发送使用统计）</li>
       </ol>
       <p>可通过应用内功能或下方联系方式行使上述权利。</p>
       <h2>8. 安全保障措施</h2>
@@ -565,7 +653,7 @@ window.SPOT_STAPLER_LEGAL.privacy = {
       <p>有关个人信息咨询、投诉处理及救济事项，请通过上述联系方式与我们联系。</p>
       <h2>10. 政策变更</h2>
       <p>本政策变更时，将通过服务界面或公司规定的其他方式提前公告。</p>
-      <p class="closing">本隐私政策自 2026年6月30日起生效。</p>
+      <p class="closing">本隐私政策自 2026年12月10日起生效。</p>
     `,
   },
   es: {
@@ -574,7 +662,7 @@ window.SPOT_STAPLER_LEGAL.privacy = {
     navLabel: "Términos de servicio",
     html: `
       <h1>Política de privacidad de Spot Stapler</h1>
-      <p class="effective-date"><strong>Fecha de vigencia: 30 de junio de 2026</strong></p>
+      <p class="effective-date"><strong>Fecha de vigencia: 10 de diciembre de 2026</strong></p>
       <p class="intro"><a href="https://getcodeforge.dev" target="_blank" rel="noopener">CodeForge</a> ("Compañía") valora su privacidad y cumple con las leyes aplicables. Esta Política explica qué información personal recopila, usa, almacena y comparte la aplicación móvil <strong>Spot Stapler</strong> (el "Servicio").</p>
       <hr class="divider" />
       <h2>1. Información personal que recopilamos</h2>
@@ -588,7 +676,8 @@ window.SPOT_STAPLER_LEGAL.privacy = {
       <h3>B. Datos que usted registra</h3>
       <ul>
         <li>Nombre del lugar, dirección, coordenadas (latitud/longitud), radio de detección</li>
-        <li>Título y contenido de la notificación</li>
+        <li>Título y contenido de la notificación, condición del recordatorio (al llegar / al salir)</li>
+        <li>(Suscriptores) Elementos de la lista de verificación de cada lugar y su estado de marcado</li>
         <li>Estado de activación del recordatorio y origen (registro manual / Google Places)</li>
       </ul>
       <h3>C. Cuenta e identificadores</h3>
@@ -601,6 +690,12 @@ window.SPOT_STAPLER_LEGAL.privacy = {
         <li>Estado de suscripción, identificador del producto, fechas de inicio y vencimiento</li>
         <li>Idioma de la app y estado de incorporación</li>
         <li>Hora de la última notificación</li>
+      </ul>
+      <h3>E. Información de uso de la app y errores (opcional; se puede desactivar en Ajustes)</h3>
+      <ul>
+        <li>Eventos de uso de la app (p. ej., visualizaciones de pantalla, número de recordatorios creados, visualizaciones de la pantalla de suscripción), modelo del dispositivo, versión del sistema operativo, versión de la app, registros de errores (fallos)</li>
+        <li>Las coordenadas de ubicación, direcciones, nombres de lugares, textos de notificación y el contenido de las listas de verificación <strong>nunca se envían</strong>.</li>
+        <li>Esta información se recopila de forma anónima y no se vincula con su identificador de usuario.</li>
       </ul>
       <p class="note">El Servicio no recopila identificadores de miembro separados como nombre, teléfono o número de identificación nacional.</p>
       <h2>2. Cómo recopilamos información</h2>
@@ -617,6 +712,7 @@ window.SPOT_STAPLER_LEGAL.privacy = {
         <li>Verificar estado de suscripción gratuita/de pago y gestionar límites de funciones</li>
         <li>Proporcionar soporte multilingüe y configuración del usuario</li>
         <li>Operar, mejorar el Servicio y responder consultas</li>
+        <li>Mejorar el Servicio mediante el análisis de errores de la app y estadísticas anónimas de uso de funciones</li>
       </ol>
       <h2>4. Conservación y eliminación</h2>
       <ol>
@@ -652,6 +748,16 @@ window.SPOT_STAPLER_LEGAL.privacy = {
               <td>Identificadores y estado de suscripción</td>
             </tr>
             <tr>
+              <td><strong>Sentry</strong> (Functional Software, Inc., EE. UU.)</td>
+              <td>Análisis de errores (fallos) de la app</td>
+              <td>Registros de errores, información del dispositivo y de la app</td>
+            </tr>
+            <tr>
+              <td><strong>Google Firebase Analytics</strong> (Google LLC, EE. UU.)</td>
+              <td>Estadísticas anónimas de uso de funciones</td>
+              <td>Eventos de uso de la app, ID de instancia de la app, información del dispositivo y de la app (no se recopila el identificador de publicidad)</td>
+            </tr>
+            <tr>
               <td><strong>Apple App Store / Google Play</strong></td>
               <td>Procesamiento de pagos en la app</td>
               <td>Información de pago (procesada por cada tienda)</td>
@@ -659,6 +765,9 @@ window.SPOT_STAPLER_LEGAL.privacy = {
           </tbody>
         </table>
       </div>
+      <ul>
+        <li><strong>Transferencia internacional:</strong> La información enviada a Sentry y Google (Firebase Analytics) puede almacenarse en servidores ubicados en Estados Unidos. La transferencia se realiza de forma periódica mientras usa la app, mediante transmisión de red cifrada, y los datos se conservan según la política de cada encargado (como máximo durante 1 año). Puede rechazar esta transferencia desactivando <strong>Ajustes &gt; Privacidad &gt; Enviar estadísticas de uso</strong> en la app.</li>
+      </ul>
       <ul>
         <li>La información de pago la procesan directamente Apple y Google. No almacenamos números de tarjeta ni otros datos de pago.</li>
         <li>No vendemos su ubicación a terceros ni la proporcionamos con fines publicitarios.</li>
@@ -676,6 +785,7 @@ window.SPOT_STAPLER_LEGAL.privacy = {
         <li>Conceder o revocar permisos de ubicación y notificaciones (configuración del dispositivo)</li>
         <li>Desvincular la cuenta de Google</li>
         <li>Retirar el consentimiento o solicitar la suspensión del tratamiento</li>
+        <li>Rechazar el envío de información de uso de la app y errores (Ajustes &gt; Privacidad &gt; Enviar estadísticas de uso en la app)</li>
       </ol>
       <p>Puede ejercer estos derechos mediante funciones de la app o el contacto indicado abajo.</p>
       <h2>8. Medidas de seguridad</h2>
@@ -707,7 +817,7 @@ window.SPOT_STAPLER_LEGAL.privacy = {
       <p>Para consultas, reclamaciones o reclamaciones de privacidad, contáctenos en la dirección anterior.</p>
       <h2>10. Cambios en esta Política</h2>
       <p>Si esta Política cambia, le notificaremos con anticipación a través del Servicio u otros medios determinados por la Compañía.</p>
-      <p class="closing">Esta Política de privacidad entra en vigor el 30 de junio de 2026.</p>
+      <p class="closing">Esta Política de privacidad entra en vigor el 10 de diciembre de 2026.</p>
     `,
   },
 };
