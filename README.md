@@ -27,6 +27,7 @@
 | 이용약관 | `spotStapler/term/index.html` | http://localhost:8080/spotStapler/term |
 | 개인정보 처리방침 | `spotStapler/privacy/index.html` | http://localhost:8080/spotStapler/privacy |
 | 고객 지원 | `spotStapler/support/index.html` | http://localhost:8080/spotStapler/support |
+| 설치(공유 링크) | `spotStapler/install/index.html` | http://localhost:8080/spotStapler/install |
 | Cadence | `cadence/index.html` | http://localhost:8080/cadence/ |
 | 이용약관 | `cadence/term/index.html` | http://localhost:8080/cadence/term |
 | 개인정보 처리방침 | `cadence/privacy/index.html` | http://localhost:8080/cadence/privacy |
