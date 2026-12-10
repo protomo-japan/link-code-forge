@@ -23,11 +23,13 @@ window.SPOT_STAPLER_LEGAL.privacy = {
         <li>알림 제목 및 알림 내용, 알림 조건(도착할 때 / 떠날 때)</li>
         <li>(구독 시) 장소별 체크리스트 항목과 체크 상태</li>
         <li>위치 알림 활성화 상태, 위치 출처(직접 등록 / Google 장소)</li>
+        <li>알림 반복 방식(매번 / 한 번만)과 완료 시각</li>
+        <li>방문 기록: 위치 알림이 울린 시각, 조건(도착/떠남), 알림 버튼 결과(완료·30분 뒤·모두 챙김). 좌표·주소는 남기지 않으며, 열람은 구독 기능입니다.</li>
       </ul>
       <h3>다. 계정 및 식별 정보</h3>
       <ul>
         <li>익명 사용자 식별자(자동 생성)</li>
-        <li>(선택) Google 계정 연동 시 Google 계정 식별 정보</li>
+        <li>(선택) Apple 또는 Google 계정 연결 시 해당 제공자의 계정 식별자(앱 화면에 이메일을 표시하지 않으며, Apple 로그인은 이메일을 요청하지 않습니다)</li>
       </ul>
       <h3>라. 구독 및 설정 정보</h3>
       <ul>
@@ -63,6 +65,8 @@ window.SPOT_STAPLER_LEGAL.privacy = {
         <li>위치 알림 데이터, 설정 정보, 구독 상태는 서비스 제공 기간 동안 보관됩니다.</li>
         <li>이용자가 위치 알림을 삭제하면 해당 위치 데이터도 함께 삭제됩니다.</li>
         <li>이용자가 계정 삭제 또는 데이터 삭제를 요청하는 경우, 관련 법령에 따라 보관이 필요한 경우를 제외하고 지체 없이 파기합니다.</li>
+        <li>계정을 연결한 이용자는 앱 <strong>설정 &gt; 계정 &gt; 계정 삭제</strong>로 위치 알림·체크리스트·방문 기록·설정·구독 상태를 즉시 삭제할 수 있습니다. 스토어 구독은 각 스토어에서 별도로 해지해야 합니다.</li>
+        <li>방문 기록은 해당 위치 알림을 삭제하면 함께 삭제됩니다.</li>
       </ol>
       <h2>5. 개인정보의 제3자 제공 및 처리위탁</h2>
       <p>회사는 서비스 제공을 위해 다음의 외부 서비스에 개인정보 처리를 위탁하거나 정보를 전달합니다.</p>
@@ -78,8 +82,13 @@ window.SPOT_STAPLER_LEGAL.privacy = {
           <tbody>
             <tr>
               <td><strong>Supabase</strong></td>
-              <td>위치 알림·설정·구독 데이터 저장 및 동기화</td>
-              <td>등록 데이터, 식별자, 구독·설정 정보</td>
+              <td>위치 알림·방문 기록·설정·구독 데이터 저장 및 동기화, 계정 연결</td>
+              <td>등록 데이터, 방문 기록, 식별자, 구독·설정 정보</td>
+            </tr>
+            <tr>
+              <td><strong>Apple</strong> (Sign in with Apple)</td>
+              <td>계정 연결·복원(선택)</td>
+              <td>Apple 계정 식별자</td>
             </tr>
             <tr>
               <td><strong>Google</strong> (Places / Geocoding API)</td>
@@ -187,11 +196,13 @@ window.SPOT_STAPLER_LEGAL.privacy = {
         <li>Notification title and body, reminder condition (when arriving / when leaving)</li>
         <li>(Subscribers) Per-place checklist items and their checked state</li>
         <li>Location reminder activation status and source (manual entry / Google Places)</li>
+        <li>Repeat setting (every time / once) and completion time</li>
+        <li>Visit history: when a location reminder fired, its condition (arrive/leave), and the notification button result (done · in 30 min · all checked). No coordinates or addresses are stored; viewing it is a subscription feature.</li>
       </ul>
       <h3>C. Account and identifiers</h3>
       <ul>
         <li>Anonymous user identifier (auto-generated)</li>
-        <li>(Optional) Google account identifier when you link Google</li>
+        <li>(Optional) The provider's account identifier when you link Apple or Google (your email is not shown in the app, and Sign in with Apple does not request your email)</li>
       </ul>
       <h3>D. Subscription and settings</h3>
       <ul>
@@ -227,6 +238,8 @@ window.SPOT_STAPLER_LEGAL.privacy = {
         <li>Location reminder data, settings, and subscription status are retained while the Service is provided.</li>
         <li>When you delete a location reminder, the related location data is also deleted.</li>
         <li>Upon account or data deletion requests, we delete data without delay unless retention is required by law.</li>
+        <li>If you linked an account, <strong>Settings &gt; Account &gt; Delete account</strong> in the app immediately deletes your reminders, checklists, visit history, settings, and subscription status. Store subscriptions must be canceled separately in each store.</li>
+        <li>Visit history is deleted together with its location reminder.</li>
       </ol>
       <h2>5. Third-Party Sharing and Processors</h2>
       <p>We entrust or transfer information to the following external services to provide the Service.</p>
@@ -242,8 +255,13 @@ window.SPOT_STAPLER_LEGAL.privacy = {
           <tbody>
             <tr>
               <td><strong>Supabase</strong></td>
-              <td>Storage and sync of reminders, settings, and subscription data</td>
-              <td>Registered data, identifiers, subscription and settings</td>
+              <td>Storage and sync of reminders, visit history, settings, and subscription data; account linking</td>
+              <td>Registered data, visit history, identifiers, subscription and settings</td>
+            </tr>
+            <tr>
+              <td><strong>Apple</strong> (Sign in with Apple)</td>
+              <td>Account linking and restore (optional)</td>
+              <td>Apple account identifier</td>
             </tr>
             <tr>
               <td><strong>Google</strong> (Places / Geocoding API)</td>
@@ -351,11 +369,13 @@ window.SPOT_STAPLER_LEGAL.privacy = {
         <li>通知タイトルおよび通知内容、通知条件（到着したとき / 離れたとき）</li>
         <li>（サブスクリプション利用時）場所ごとのチェックリスト項目とチェック状態</li>
         <li>位置リマインダーの有効状態、位置の出所（直接登録 / Google 場所）</li>
+        <li>リマインダーの繰り返し設定（毎回 / 1回だけ）と完了時刻</li>
+        <li>訪問履歴：位置リマインダーが通知された時刻、条件（到着/出発）、通知ボタンの結果（完了・30分後・すべて確認）。座標・住所は記録せず、閲覧はサブスクリプション機能です。</li>
       </ul>
       <h3>ウ. アカウントおよび識別情報</h3>
       <ul>
         <li>匿名ユーザー識別子（自動生成）</li>
-        <li>（任意）Googleアカウント連携時のGoogleアカウント識別情報</li>
+        <li>（任意）AppleまたはGoogleアカウント連携時の当該プロバイダーのアカウント識別子（アプリ画面にメールアドレスは表示せず、Appleでサインインではメールアドレスを要求しません）</li>
       </ul>
       <h3>エ. サブスクリプションおよび設定情報</h3>
       <ul>
@@ -391,6 +411,8 @@ window.SPOT_STAPLER_LEGAL.privacy = {
         <li>位置リマインダーデータ、設定情報、サブスクリプション状態は本サービス提供期間中保管されます。</li>
         <li>利用者が位置リマインダーを削除すると、該当位置データも削除されます。</li>
         <li>アカウント削除またはデータ削除の要請があった場合、法令により保管が必要な場合を除き遅滞なく破棄します。</li>
+        <li>アカウントを連携した利用者は、アプリの<strong>設定 &gt; アカウント &gt; アカウントを削除</strong>で位置リマインダー・チェックリスト・訪問履歴・設定・サブスクリプション状態を直ちに削除できます。ストアのサブスクリプションは各ストアで別途解約してください。</li>
+        <li>訪問履歴は該当する位置リマインダーを削除すると一緒に削除されます。</li>
       </ol>
       <h2>5. 第三者提供および処理委託</h2>
       <p>当社は本サービス提供のため、次の外部サービスに個人情報処理を委託または情報を提供します。</p>
@@ -406,8 +428,13 @@ window.SPOT_STAPLER_LEGAL.privacy = {
           <tbody>
             <tr>
               <td><strong>Supabase</strong></td>
-              <td>位置リマインダー・設定・サブスクリプションデータの保存および同期</td>
-              <td>登録データ、識別子、サブスクリプション・設定情報</td>
+              <td>位置リマインダー・訪問履歴・設定・サブスクリプションデータの保存および同期、アカウント連携</td>
+              <td>登録データ、訪問履歴、識別子、サブスクリプション・設定情報</td>
+            </tr>
+            <tr>
+              <td><strong>Apple</strong>（Appleでサインイン）</td>
+              <td>アカウント連携・復元（任意）</td>
+              <td>Appleアカウント識別子</td>
             </tr>
             <tr>
               <td><strong>Google</strong> (Places / Geocoding API)</td>
@@ -515,11 +542,13 @@ window.SPOT_STAPLER_LEGAL.privacy = {
         <li>通知标题和内容、提醒条件（到达时 / 离开时）</li>
         <li>（订阅用户）各地点的清单项目及勾选状态</li>
         <li>位置提醒启用状态及来源（手动注册 / Google 地点）</li>
+        <li>提醒重复方式（每次 / 仅一次）及完成时间</li>
+        <li>到访记录：位置提醒触发的时间、条件（到达/离开）、通知按钮结果（完成·30分钟后·全部确认）。不保存坐标和地址，查看为订阅功能。</li>
       </ul>
       <h3>（三）账户及标识信息</h3>
       <ul>
         <li>匿名用户标识符（自动生成）</li>
-        <li>（可选）关联 Google 账户时的 Google 账户标识信息</li>
+        <li>（可选）关联 Apple 或 Google 账户时该提供方的账户标识符（应用内不显示电子邮箱，通过 Apple 登录不会请求电子邮箱）</li>
       </ul>
       <h3>（四）订阅及设置信息</h3>
       <ul>
@@ -555,6 +584,8 @@ window.SPOT_STAPLER_LEGAL.privacy = {
         <li>位置提醒数据、设置信息和订阅状态在服务提供期间保存。</li>
         <li>用户删除位置提醒时，相关位置数据一并删除。</li>
         <li>用户请求删除账户或数据时，除法律要求保留的情况外，将及时删除。</li>
+        <li>已关联账户的用户可在应用<strong>设置 &gt; 账户 &gt; 删除账户</strong>中立即删除位置提醒、清单、到访记录、设置及订阅状态。商店订阅需在各商店单独取消。</li>
+        <li>删除位置提醒时，其到访记录一并删除。</li>
       </ol>
       <h2>5. 第三方提供及委托处理</h2>
       <p>为提供服务，公司委托或向以下外部服务传输信息。</p>
@@ -570,8 +601,13 @@ window.SPOT_STAPLER_LEGAL.privacy = {
           <tbody>
             <tr>
               <td><strong>Supabase</strong></td>
-              <td>位置提醒、设置、订阅数据的存储与同步</td>
-              <td>注册数据、标识符、订阅及设置信息</td>
+              <td>位置提醒、到访记录、设置、订阅数据的存储与同步，账户关联</td>
+              <td>注册数据、到访记录、标识符、订阅及设置信息</td>
+            </tr>
+            <tr>
+              <td><strong>Apple</strong>（通过 Apple 登录）</td>
+              <td>账户关联与恢复（可选）</td>
+              <td>Apple 账户标识符</td>
             </tr>
             <tr>
               <td><strong>Google</strong>（Places / Geocoding API）</td>
@@ -679,11 +715,13 @@ window.SPOT_STAPLER_LEGAL.privacy = {
         <li>Título y contenido de la notificación, condición del recordatorio (al llegar / al salir)</li>
         <li>(Suscriptores) Elementos de la lista de verificación de cada lugar y su estado de marcado</li>
         <li>Estado de activación del recordatorio y origen (registro manual / Google Places)</li>
+        <li>Repetición (cada vez / una sola vez) y hora de finalización</li>
+        <li>Historial de visitas: cuándo se activó un recordatorio, su condición (llegar/salir) y el resultado del botón de la notificación (hecho · en 30 min · todo listo). No se guardan coordenadas ni direcciones; verlo es una función de suscripción.</li>
       </ul>
       <h3>C. Cuenta e identificadores</h3>
       <ul>
         <li>Identificador de usuario anónimo (generado automáticamente)</li>
-        <li>(Opcional) Identificador de cuenta de Google al vincular Google</li>
+        <li>(Opcional) Identificador de la cuenta del proveedor al vincular Apple o Google (la app no muestra tu correo e Iniciar sesión con Apple no lo solicita)</li>
       </ul>
       <h3>D. Suscripción y configuración</h3>
       <ul>
@@ -719,6 +757,8 @@ window.SPOT_STAPLER_LEGAL.privacy = {
         <li>Los datos de recordatorios, configuración y suscripción se conservan mientras se presta el Servicio.</li>
         <li>Al eliminar un recordatorio, también se eliminan los datos de ubicación relacionados.</li>
         <li>Ante solicitudes de eliminación de cuenta o datos, eliminamos sin demora salvo obligación legal de conservación.</li>
+        <li>Si vinculaste una cuenta, <strong>Ajustes &gt; Cuenta &gt; Eliminar cuenta</strong> en la app elimina de inmediato recordatorios, listas, historial de visitas, ajustes y estado de suscripción. Las suscripciones de la tienda deben cancelarse por separado en cada tienda.</li>
+        <li>El historial de visitas se elimina junto con su recordatorio.</li>
       </ol>
       <h2>5. Cesión a terceros y encargados</h2>
       <p>Encargamos o transferimos información a los siguientes servicios externos para prestar el Servicio.</p>
@@ -734,8 +774,13 @@ window.SPOT_STAPLER_LEGAL.privacy = {
           <tbody>
             <tr>
               <td><strong>Supabase</strong></td>
-              <td>Almacenamiento y sincronización de recordatorios, ajustes y suscripción</td>
-              <td>Datos registrados, identificadores, suscripción y ajustes</td>
+              <td>Almacenamiento y sincronización de recordatorios, historial de visitas, ajustes y suscripción; vinculación de cuenta</td>
+              <td>Datos registrados, historial de visitas, identificadores, suscripción y ajustes</td>
+            </tr>
+            <tr>
+              <td><strong>Apple</strong> (Iniciar sesión con Apple)</td>
+              <td>Vinculación y restauración de cuenta (opcional)</td>
+              <td>Identificador de cuenta de Apple</td>
             </tr>
             <tr>
               <td><strong>Google</strong> (Places / Geocoding API)</td>

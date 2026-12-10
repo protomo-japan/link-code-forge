@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#f8f9fb" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0f1117" media="(prefers-color-scheme: dark)" />
+    <meta name="description" content="Spot Stapler — 장소에 도착하면 알려 주는 위치 알림 앱" />
+    <title>Spot Stapler 설치</title>
+    <link rel="stylesheet" href="../css/legal.css" />
+    <style>
+      .install { text-align: center; padding: 48px 0; }
+      .install h1 { margin-bottom: 8px; }
+      .install p { margin: 0 auto 24px; max-width: 32em; }
+      .store-btn {
+        display: inline-block; padding: 14px 24px; border-radius: 12px;
+        background: #2563eb; color: #fff; font-weight: 700; text-decoration: none;
+      }
+      .muted { opacity: 0.7; font-size: 0.95em; margin-top: 16px; }
+    </style>
+  </head>
+  <body>
+    <!--
+      공유 텍스트의 설치 링크 (spot-stapler src/config/links.ts INSTALL_LANDING_URL).
+      iOS → App Store로 바로 이동. Android는 Play 출시 전이라 안내만, 그 밖의 기기는 App Store 버튼.
+      Play 출시 후 PLAY_URL을 채우면 Android도 바로 이동한다.
+    -->
+    <div class="page">
+      <header class="header">
+        <div class="header-inner">
+          <div class="brand">
+            <div class="brand-icon" aria-hidden="true">SS</div>
+            <div class="brand-text">
+              <p class="brand-name">Spot Stapler</p>
+              <p class="doc-type" id="doc-type">설치</p>
+            </div>
+          </div>
+        </div>
+      </header>
+      <main class="main">
+        <article class="article install">
+          <h1 id="title">장소에 도착하면 알려 드려요</h1>
+          <p id="body">가게·집·회사에 도착하거나 떠날 때 챙길 것을 알려 주는 위치 알림 앱이에요.</p>
+          <a class="store-btn" id="store" href="https://apps.apple.com/app/id6784991176">App Store에서 받기</a>
+          <p class="muted" id="android" hidden>Android 버전은 준비 중이에요.</p>
+        </article>
+      </main>
+      <footer class="footer"><p class="footer-copy">© CodeForge</p></footer>
+    </div>
+    <script>
+      (function () {
+        var APP_STORE_URL = "https://apps.apple.com/app/id6784991176";
+        var PLAY_URL = ""; // Play 출시 후: "https://play.google.com/store/apps/details?id=app.routinery.spotstapler"
+        var T = {
+          ko: ["설치", "장소에 도착하면 알려 드려요", "가게·집·회사에 도착하거나 떠날 때 챙길 것을 알려 주는 위치 알림 앱이에요.", "App Store에서 받기", "Android 버전은 준비 중이에요."],
+          en: ["Install", "Get reminded when you arrive", "A location reminder app that tells you what to bring when you arrive at or leave a store, home, or work.", "Download on the App Store", "The Android version is coming soon."],
+          ja: ["インストール", "場所に着いたらお知らせ", "お店・家・職場に着いたときや出るときに、持ち物を知らせる位置リマインダーアプリです。", "App Storeで入手", "Android版は準備中です。"],
+          zh: ["安装", "到达地点时提醒你", "在到达或离开商店、家、公司时提醒你要带的东西的位置提醒应用。", "在 App Store 下载", "Android 版本即将推出。"],
+          es: ["Instalar", "Te avisa al llegar", "Una app de recordatorios por ubicación que te dice qué llevar al llegar o salir de una tienda, casa o trabajo.", "Descargar en App Store", "La versión para Android llegará pronto."]
+        };
+        var code = (navigator.language || "en").toLowerCase().split("-")[0];
+        var t = T[code] || T.en;
+        document.documentElement.lang = T[code] ? code : "en";
+        document.title = "Spot Stapler — " + t[0];
+        document.getElementById("doc-type").textContent = t[0];
+        document.getElementById("title").textContent = t[1];
+        document.getElementById("body").textContent = t[2];
+        document.getElementById("store").textContent = t[3];
+        document.getElementById("android").textContent = t[4];
+
+        var ua = navigator.userAgent || "";
+        var isIOS = /iPhone|iPad|iPod/.test(ua) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+        var isAndroid = /Android/.test(ua);
+        if (isIOS) {
+          window.location.replace(APP_STORE_URL);
+        } else if (isAndroid) {
+          if (PLAY_URL) window.location.replace(PLAY_URL);
+          else document.getElementById("android").hidden = false;
+        }
+      })();
+    </script>
+  </body>
+</html>
