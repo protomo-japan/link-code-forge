@@ -23,7 +23,7 @@
 | 페이지 | 파일 경로 | 서버 URL |
 |--------|-----------|----------|
 | 전체 목록 | `index.html` | http://localhost:8080/ |
-| Spot Stapler | `spotStapler/index.html` | http://localhost:8080/spotStapler/ |
+| Spot Stapler 랜딩 | `spotStapler/index.html` | http://localhost:8080/spotStapler/ (`?lang=ko` 등 8개 언어) |
 | 이용약관 | `spotStapler/term/index.html` | http://localhost:8080/spotStapler/term |
 | 개인정보 처리방침 | `spotStapler/privacy/index.html` | http://localhost:8080/spotStapler/privacy |
 | 고객 지원 | `spotStapler/support/index.html` | http://localhost:8080/spotStapler/support |
@@ -45,9 +45,10 @@ link-code-forge/
 │   ├── products.js         # 제품 등록 (새 제품 추가 시 수정)
 │   └── site.js             # 목록·허브 렌더링
 ├── spotStapler/            # 제품별 폴더
-│   ├── index.html          # 제품 허브 (약관·개인정보 링크)
-│   ├── css/legal.css
-│   ├── js/
+│   ├── index.html          # 랜딩(마케팅) 페이지, 8개 언어(?lang=)
+│   ├── css/legal.css       # 법률 문서 스타일 (landing.css: 랜딩)
+│   ├── img/                # 랜딩 이미지(언어별 캡처 img/<lang 소문자>/, Apple 공식 배지 img/badges/)
+│   ├── js/                 # legal.js·*-content.js(법률), landing.js·landing-content.js(랜딩 문구)
 │   ├── term/index.html
 │   ├── privacy/index.html
 │   └── support/index.html
@@ -141,3 +142,11 @@ Cadence는 **건강 데이터**(복약·증상·체중 기록, Apple 건강 / He
 - `https://link.getcodeforge.dev/cadence/term`
 - `https://link.getcodeforge.dev/cadence/privacy`
 - `https://link.getcodeforge.dev/cadence/support` (앱스토어 지원 URL)
+
+## 랜딩 페이지 검사
+
+```bash
+node tests/spotStapler-landing.mjs   # 문구 키·이미지 경로(대소문자) 정적 검사
+# 브라우저 검사(8개 언어 × 1440·900·390·320): 로컬 서버를 띄운 뒤
+PLAYWRIGHT_MODULE=/path/to/playwright/index.mjs BASE_URL=http://127.0.0.1:8080/spotStapler/ node tests/spotStapler-landing.mjs
+```
