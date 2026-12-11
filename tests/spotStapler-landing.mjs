@@ -36,9 +36,11 @@ function loadScript(file, sandbox) {
 // ── 정적 검사 ──
 const sandbox = { window: {}, document: { addEventListener() {} }, navigator: {}, URLSearchParams, localStorage: null };
 loadScript("js/landing-content.js", sandbox);
+loadScript("js/lang.js", sandbox);
 loadScript("js/landing.js", sandbox);
 const content = sandbox.window.SPOT_STAPLER_LANDING;
 const { matchLang, BADGE } = sandbox.window.SpotStaplerLanding;
+const { autoLang } = sandbox.window.SpotStaplerLang;
 
 function leafPaths(obj, prefix = "") {
   return Object.entries(obj).flatMap(([k, v]) =>
@@ -100,6 +102,27 @@ const langCases = {
 for (const [input, want] of Object.entries(langCases)) {
   if (matchLang(input) !== want) fail(`matchLang(${JSON.stringify(input)}) = ${matchLang(input)}, 기대 ${want}`);
 }
+
+// 자동 언어 결정: 브라우저 언어 목록 첫 항목부터 → 시간대 → 언어 태그의 나라 → 영어
+const autoCases = [
+  [["ko-KR"], "Asia/Seoul", "ko"], [["en-US"], "America/New_York", "en"], [["en-US"], "Asia/Seoul", "en"],
+  [["ja-JP"], "Asia/Tokyo", "ja"], [["zh-TW"], "Asia/Taipei", "zh-Hant"], [["zh-CN"], "Asia/Shanghai", "zh"],
+  [["de-DE"], "Europe/Berlin", "de"], [["fr-FR"], "Europe/Paris", "fr"], [["es-MX"], "America/Mexico_City", "es"],
+  [["it-IT"], "Europe/Rome", "en"], [["it-IT", "es-ES"], "Europe/Rome", "es"], [["en-US", "es"], "Europe/Madrid", "en"],
+  [["it-CH"], "Europe/Zurich", "de"], [["nl-BE"], "Europe/Brussels", "fr"], [["pt-BR"], "America/Sao_Paulo", "en"],
+  [["ca-ES"], "Europe/Madrid", "es"], [["eu"], "America/Argentina/Cordoba", "es"], [["yue-HK"], "Asia/Hong_Kong", "zh-Hant"],
+  [["it-CH"], "UTC", "de"], [["pt-MX"], undefined, "es"], [[], undefined, "en"], [[undefined], null, "en"],
+];
+for (const [langs, tz, want] of autoCases) {
+  const got = autoLang(langs, tz);
+  if (got !== want) fail(`autoLang(${JSON.stringify(langs)}, ${tz}) = ${got}, 기대 ${want}`);
+}
+const order = (file, a, b) => {
+  const h = readFileSync(join(ROOT, file), "utf8");
+  if (!(h.indexOf(a) >= 0 && h.indexOf(a) < h.indexOf(b))) fail(`${file}: ${a}가 ${b}보다 먼저 와야 함`);
+};
+order("index.html", "js/lang.js?v=", "js/landing.js?v=");
+for (const doc of ["privacy", "term", "support"]) order(`${doc}/index.html`, "../js/lang.js?v=", "../js/legal.js?v=");
 
 console.log(`정적 검사: ${failures.length ? "실패" : "통과"}`);
 
@@ -172,29 +195,106 @@ if (process.env.PLAYWRIGHT_MODULE) {
     }
   }
 
-  // 언어 메뉴로 바꾸면 URL·저장값·링크가 따라 바뀌는지, 브라우저 언어 자동 감지가 되는지
-  const ctx = await browser.newContext({ locale: "ja-JP" });
-  const page = await ctx.newPage();
-  await page.goto(base, { waitUntil: "networkidle" });
-  if ((await page.evaluate(() => document.documentElement.lang)) !== "ja") fail("브라우저 언어(ja-JP) 감지 실패");
-  await page.selectOption("#lang-select", "de");
-  const after = await page.evaluate(() => ({
-    url: location.search,
-    stored: localStorage.getItem("spotStapler-lang"),
-    lang: document.documentElement.lang,
-    privacy: document.querySelector('a[data-doc="privacy"]').getAttribute("href"),
-  }));
-  if (after.url !== "?lang=de" || after.stored !== "de" || after.lang !== "de" || !after.privacy.endsWith("lang=de"))
-    fail(`언어 전환 실패 ${JSON.stringify(after)}`);
-  await ctx.close();
+  // 언어 자동 결정·저장 규칙. [이름, 컨텍스트 옵션, 첫 방문 전 준비, 주소 뒤에 붙일 값, 기대 언어]
+  const OLD_KEY = "spotStapler-lang";
+  const CHOICE_KEY = "spotStapler-lang-choice";
+  const htmlLangOf = (l) => ({ zh: "zh-Hans" }[l] || l);
+  async function visit(opts, prepare, suffix = "") {
+    const ctx = await browser.newContext(opts);
+    const page = await ctx.newPage();
+    if (prepare) await prepare(page);
+    await page.goto(`${base}${suffix}`, { waitUntil: "networkidle" });
+    const r = await page.evaluate(([o, c]) => ({ lang: document.documentElement.lang, old: localStorage.getItem(o), choice: localStorage.getItem(c), search: location.search }), [OLD_KEY, CHOICE_KEY]);
+    return { ctx, page, r };
+  }
+  const setOld = (value) => async (page) => {
+    await page.goto(base, { waitUntil: "networkidle" });
+    await page.evaluate(([k, v]) => localStorage.setItem(k, v), [OLD_KEY, value]);
+  };
+  const regionCases = [
+    ["ko-KR·서울", { locale: "ko-KR", timezoneId: "Asia/Seoul" }, null, "", "ko"],
+    ["en-US", { locale: "en-US", timezoneId: "America/New_York" }, null, "", "en"],
+    ["ja-JP", { locale: "ja-JP", timezoneId: "Asia/Tokyo" }, null, "", "ja"],
+    ["zh-TW", { locale: "zh-TW", timezoneId: "Asia/Taipei" }, null, "", "zh-Hant"],
+    ["zh-CN", { locale: "zh-CN", timezoneId: "Asia/Shanghai" }, null, "", "zh"],
+    ["de-DE", { locale: "de-DE", timezoneId: "Europe/Berlin" }, null, "", "de"],
+    ["fr-FR", { locale: "fr-FR", timezoneId: "Europe/Paris" }, null, "", "fr"],
+    ["es-MX", { locale: "es-MX", timezoneId: "America/Mexico_City" }, null, "", "es"],
+    ["it-IT·로마", { locale: "it-IT", timezoneId: "Europe/Rome" }, null, "", "en"],
+    ["it-CH·취리히(시간대로 추정)", { locale: "it-CH", timezoneId: "Europe/Zurich" }, null, "", "de"],
+    ["en-US + 옛 자동 키 es", { locale: "en-US", timezoneId: "America/New_York" }, setOld("es"), "", "en"],
+    ["ko-KR + 옛 자동 키 es", { locale: "ko-KR", timezoneId: "Asia/Seoul" }, setOld("es"), "", "ko"],
+    ["?lang=ja", { locale: "en-US", timezoneId: "America/New_York" }, null, "?lang=ja", "ja"],
+    ["pt-BR(지원 안 함)", { locale: "pt-BR", timezoneId: "America/Sao_Paulo" }, null, "", "en"],
+    ["잘못된 ?lang=", { locale: "pt-BR", timezoneId: "America/Sao_Paulo" }, null, "?lang=%3Cimg%20src%3Dx%3E", "en"],
+  ];
+  for (const [name, opts, prepare, suffix, want] of regionCases) {
+    const { ctx, r } = await visit(opts, prepare, suffix);
+    if (r.lang !== htmlLangOf(want)) fail(`${name}: ${r.lang}, 기대 ${want}`);
+    if (r.choice !== null) fail(`${name}: 자동 결정인데 저장됨(${r.choice})`);
+    if (r.old !== null) fail(`${name}: 옛 키가 남아 있음(${r.old})`);
+    await ctx.close();
+  }
 
-  const ctx2 = await browser.newContext({ locale: "pt-BR" });
-  const page2 = await ctx2.newPage();
-  await page2.goto(base, { waitUntil: "networkidle" });
-  if ((await page2.evaluate(() => document.documentElement.lang)) !== "en") fail("지원하지 않는 언어에서 영어로 돌아가지 않음");
-  await page2.goto(`${base}?lang=%3Cimg%20src%3Dx%3E`, { waitUntil: "networkidle" });
-  if ((await page2.evaluate(() => document.documentElement.lang)) !== "en") fail("잘못된 ?lang= 값 처리 실패");
-  await ctx2.close();
+  // ?lang 링크로 들어온 언어는 저장하지 않는다
+  {
+    const { ctx, page } = await visit({ locale: "ko-KR", timezoneId: "Asia/Seoul" }, null, "?lang=ja");
+    await page.goto(base, { waitUntil: "networkidle" });
+    const lang = await page.evaluate(() => document.documentElement.lang);
+    if (lang !== "ko") fail(`?lang=ja 방문 후 재방문: ${lang}, 기대 ko`);
+    await ctx.close();
+  }
+
+  // 랜딩 메뉴로 직접 고르면 URL·저장값·링크가 바뀌고, 재방문해도 유지된다
+  {
+    const { ctx, page, r } = await visit({ locale: "ja-JP", timezoneId: "Asia/Tokyo" });
+    if (r.lang !== "ja") fail(`브라우저 언어(ja-JP) 감지 실패: ${r.lang}`);
+    await page.selectOption("#lang-select", "de");
+    const after = await page.evaluate((c) => ({
+      url: location.search,
+      stored: localStorage.getItem(c),
+      lang: document.documentElement.lang,
+      privacy: document.querySelector('a[data-doc="privacy"]').getAttribute("href"),
+    }), CHOICE_KEY);
+    if (after.url !== "?lang=de" || after.stored !== "de" || after.lang !== "de" || !after.privacy.endsWith("lang=de"))
+      fail(`언어 전환 실패 ${JSON.stringify(after)}`);
+    await page.goto(base, { waitUntil: "networkidle" });
+    const again = await page.evaluate(() => document.documentElement.lang);
+    if (again !== "de") fail(`메뉴로 고른 뒤 재방문: ${again}, 기대 de`);
+    // 법률 페이지도 직접 고른 언어를 따른다
+    await page.goto(`${base}privacy/index.html`, { waitUntil: "networkidle" });
+    const legal = await page.evaluate(() => document.documentElement.lang);
+    if (legal !== "de") fail(`메뉴로 고른 뒤 개인정보 페이지: ${legal}, 기대 de`);
+    await ctx.close();
+  }
+
+  // 법률 페이지: ?lang 링크는 저장하지 않고, 자동 결정은 지역을 따르며, 버튼으로 고른 것만 저장한다
+  {
+    const ctx = await browser.newContext({ locale: "ko-KR", timezoneId: "Asia/Seoul" });
+    const page = await ctx.newPage();
+    const errors = [];
+    page.on("pageerror", (e) => errors.push(String(e)));
+    for (const doc of ["privacy", "term", "support"]) {
+      await page.goto(`${base}${doc}/index.html`, { waitUntil: "networkidle" });
+      const auto = await page.evaluate(() => document.documentElement.lang);
+      if (auto !== "ko") fail(`${doc}: 자동 결정 ${auto}, 기대 ko`);
+    }
+    await page.goto(`${base}privacy/index.html?lang=es`, { waitUntil: "networkidle" });
+    const viaLink = await page.evaluate((c) => ({ lang: document.documentElement.lang, choice: localStorage.getItem(c) }), CHOICE_KEY);
+    if (viaLink.lang !== "es" || viaLink.choice !== null) fail(`개인정보 ?lang=es: ${JSON.stringify(viaLink)}`);
+    await page.goto(base, { waitUntil: "networkidle" });
+    const landingAfter = await page.evaluate(() => document.documentElement.lang);
+    if (landingAfter !== "ko") fail(`개인정보 ?lang=es 본 뒤 랜딩: ${landingAfter}, 기대 ko`);
+    await page.goto(`${base}support/index.html`, { waitUntil: "networkidle" });
+    await page.getByRole("button", { name: "Français" }).click();
+    const clicked = await page.evaluate((c) => localStorage.getItem(c), CHOICE_KEY);
+    if (clicked !== "fr") fail(`지원 페이지 버튼 선택 저장 실패: ${clicked}`);
+    await page.goto(base, { waitUntil: "networkidle" });
+    const landingFr = await page.evaluate(() => document.documentElement.lang);
+    if (landingFr !== "fr") fail(`법률 페이지에서 고른 뒤 랜딩: ${landingFr}, 기대 fr`);
+    for (const e of errors) fail(`법률 페이지 오류: ${e}`);
+    await ctx.close();
+  }
 
   await browser.close();
   console.log(`브라우저 검사: ${failures.length ? "실패" : "통과"}${shotsDir ? ` (스크린샷: ${shotsDir})` : ""}`);
