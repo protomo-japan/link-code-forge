@@ -1,9 +1,9 @@
 // Spot Stapler 랜딩 페이지 언어 처리.
-// 순서: ?lang= → 이전에 고른 언어(localStorage, 법률 페이지와 같은 키) → 브라우저 언어 → 영어.
+// 언어 결정 순서는 lang.js(법률 페이지와 공용): ?lang= → 메뉴에서 직접 고른 언어 → 브라우저 언어
+// → 기기 시간대·지역 → 영어.
 // 문구는 landing-content.js에서 가져와 textContent/속성으로만 넣는다(HTML 문자열로 넣지 않는다).
 (function () {
-  const SUPPORTED = ["ko", "en", "ja", "es", "zh", "zh-Hant", "de", "fr"];
-  const STORAGE_KEY = "spotStapler-lang";
+  const { SUPPORTED, matchLang, detect, saveChoice } = window.SpotStaplerLang;
   // <html lang>·hreflang에 쓰는 BCP 47 태그
   const HTML_LANG = { zh: "zh-Hans", "zh-Hant": "zh-Hant" };
   // Apple 공식 배지 파일(img/badges/<코드>.svg)
@@ -18,44 +18,6 @@
     fr: "fr-fr",
   };
   const BASE_URL = "https://link.getcodeforge.dev/spotStapler/";
-
-  // 언어 태그를 지원 언어 코드로 바꾼다. 지원하지 않으면 null.
-  function matchLang(tag) {
-    if (typeof tag !== "string" || !tag) return null;
-    const t = tag.trim().toLowerCase().replace(/_/g, "-");
-    if (/^zh-(hant|tw|hk|mo)\b/.test(t)) return "zh-Hant";
-    const code = t.split("-")[0];
-    return SUPPORTED.includes(code) ? code : null;
-  }
-
-  function readStored() {
-    try {
-      return localStorage.getItem(STORAGE_KEY);
-    } catch (e) {
-      return null;
-    }
-  }
-
-  function writeStored(lang) {
-    try {
-      localStorage.setItem(STORAGE_KEY, lang);
-    } catch (e) {
-      /* 저장 불가(사파리 개인 정보 보호 모드 등)면 무시 */
-    }
-  }
-
-  function detectLang() {
-    const fromQuery = matchLang(new URLSearchParams(window.location.search).get("lang"));
-    if (fromQuery) return fromQuery;
-    const stored = matchLang(readStored());
-    if (stored) return stored;
-    const browser = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language];
-    for (const tag of browser) {
-      const lang = matchLang(tag);
-      if (lang) return lang;
-    }
-    return "en";
-  }
 
   function lookup(obj, path) {
     return path.split(".").reduce((node, key) => (node == null ? undefined : node[key]), obj);
@@ -122,7 +84,7 @@
   function setLanguage(lang) {
     const next = matchLang(lang);
     if (!next) return;
-    writeStored(next);
+    saveChoice(next); // 직접 고른 언어만 저장
     const url = new URL(window.location.href);
     url.searchParams.set("lang", next);
     window.history.replaceState(null, "", url);
@@ -132,7 +94,7 @@
   document.addEventListener("DOMContentLoaded", () => {
     const select = document.getElementById("lang-select");
     if (select) select.addEventListener("change", () => setLanguage(select.value));
-    render(detectLang());
+    render(detect());
   });
 
   // 테스트용으로 순수 함수만 노출

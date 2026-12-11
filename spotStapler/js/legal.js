@@ -11,18 +11,8 @@
     fr: "Français",
   };
 
-  const params = new URLSearchParams(window.location.search);
-  const storedLang = localStorage.getItem("spotStapler-lang");
-  let currentLang = normalizeLang(
-    params.get("lang") || storedLang || navigator.language || "en"
-  );
-
-  function normalizeLang(lang) {
-    const tag = lang.toLowerCase();
-    if (/^zh-(hant|tw|hk|mo)/.test(tag)) return "zh-Hant";
-    const code = tag.split("-")[0];
-    return SUPPORTED_LANGS.includes(code) ? code : "en";
-  }
+  // 언어 결정은 lang.js(랜딩과 공용): ?lang= → 메뉴에서 직접 고른 언어 → 브라우저 언어 → 시간대·지역 → 영어.
+  let currentLang = window.SpotStaplerLang.detect();
 
   function getDocType() {
     const path = window.location.pathname;
@@ -61,7 +51,7 @@
 
   function setLanguage(lang) {
     currentLang = lang;
-    localStorage.setItem("spotStapler-lang", lang);
+    window.SpotStaplerLang.saveChoice(lang); // 직접 고른 언어만 저장
 
     const url = new URL(window.location.href);
     url.searchParams.set("lang", lang);
