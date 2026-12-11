@@ -1,22 +1,26 @@
 (function () {
-  const SUPPORTED_LANGS = ["ko", "en", "ja", "zh", "es"];
+  const SUPPORTED_LANGS = ["ko", "en", "ja", "zh", "zh-Hant", "es", "de", "fr"];
   const LANG_LABELS = {
     ko: "한국어",
     en: "English",
     ja: "日本語",
-    zh: "中文",
+    zh: "简体中文",
+    "zh-Hant": "繁體中文",
     es: "Español",
+    de: "Deutsch",
+    fr: "Français",
   };
 
   const params = new URLSearchParams(window.location.search);
   const storedLang = localStorage.getItem("spotStapler-lang");
-  let currentLang =
-    params.get("lang") ||
-    storedLang ||
-    normalizeLang(navigator.language || "en");
+  let currentLang = normalizeLang(
+    params.get("lang") || storedLang || navigator.language || "en"
+  );
 
   function normalizeLang(lang) {
-    const code = lang.toLowerCase().split("-")[0];
+    const tag = lang.toLowerCase();
+    if (/^zh-(hant|tw|hk|mo)/.test(tag)) return "zh-Hant";
+    const code = tag.split("-")[0];
     return SUPPORTED_LANGS.includes(code) ? code : "en";
   }
 
@@ -68,10 +72,16 @@
     document.documentElement.lang = lang;
   }
 
+  // 번역이 없는 문서는 영어로 보여 준다(새 언어의 이용약관 등).
+  function getDoc(docType) {
+    const docs = window.SPOT_STAPLER_LEGAL?.[docType];
+    return docs?.[currentLang] || docs?.en;
+  }
+
   function renderContent() {
     const docType = getDocType();
     const contentRoot = document.getElementById("legal-content");
-    const doc = window.SPOT_STAPLER_LEGAL?.[docType]?.[currentLang];
+    const doc = getDoc(docType);
 
     if (!contentRoot || !doc) {
       if (contentRoot) {
@@ -104,9 +114,8 @@
     const otherLink = document.getElementById("other-doc-link");
     if (otherLink && (docType === "terms" || docType === "privacy")) {
       const otherType = docType === "terms" ? "privacy" : "terms";
-      const otherDoc = window.SPOT_STAPLER_LEGAL[otherType][currentLang];
       otherLink.href = getSiblingDocUrl(otherType);
-      otherLink.textContent = otherDoc.navLabel;
+      otherLink.textContent = doc.navLabel;
     }
   }
 

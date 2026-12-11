@@ -865,4 +865,523 @@ window.SPOT_STAPLER_LEGAL.privacy = {
       <p class="closing">Esta Política de privacidad entra en vigor el 10 de diciembre de 2026.</p>
     `,
   },
+  "zh-Hant": {
+    pageTitle: "隱私權政策 — Spot Stapler",
+    docLabel: "隱私權政策",
+    navLabel: "服務條款",
+    html: `
+      <h1>Spot Stapler 隱私權政策</h1>
+      <p class="effective-date"><strong>生效日期：2026 年 12 月 10 日</strong></p>
+      <p class="intro"><a href="https://getcodeforge.dev" target="_blank" rel="noopener">CodeForge</a>（以下稱「本公司」）重視你的隱私，並遵守適用的隱私權法規。本政策說明行動應用程式 <strong>Spot Stapler</strong>（以下稱「本服務」）會蒐集、使用、儲存及分享哪些個人資料。</p>
+      <hr class="divider" />
+      <h2>1. 我們蒐集的個人資料</h2>
+      <p>本服務會蒐集並處理下列資料。</p>
+      <h3>甲、位置資訊（最重要）</h3>
+      <ul>
+        <li><strong>前景（使用 App 期間）與背景（App 關閉或未使用時）的位置</strong></li>
+        <li>為了在你未使用 App 時也能偵測到你抵達已儲存的地點，本服務會使用<strong>背景位置資訊</strong>。</li>
+        <li>位置資訊僅用於偵測抵達與傳送通知。</li>
+      </ul>
+      <h3>乙、你登錄的資料</h3>
+      <ul>
+        <li>地點名稱、地址、座標（緯度／經度）、偵測範圍</li>
+        <li>通知的標題與內容、提醒條件（抵達時／離開時）</li>
+        <li>（訂閱者）每個地點的清單項目與勾選狀態</li>
+        <li>位置提醒的啟用狀態與來源（手動輸入／Google 地點）</li>
+        <li>重複方式（每次／僅一次）與完成時間</li>
+        <li>到訪記錄：位置提醒觸發的時間、條件（抵達／離開）與通知按鈕的結果（完成・30 分鐘後・全部帶齊）。不會留存座標或地址；查看記錄為訂閱功能。</li>
+      </ul>
+      <h3>丙、帳號與識別資訊</h3>
+      <ul>
+        <li>匿名使用者識別碼（自動產生）</li>
+        <li>（選用）連結 Apple 或 Google 時，該服務提供的帳號識別碼（App 中不會顯示你的電子郵件，「使用 Apple 登入」也不會要求提供）</li>
+      </ul>
+      <h3>丁、訂閱與設定</h3>
+      <ul>
+        <li>訂閱狀態、產品識別碼、開始與到期資訊</li>
+        <li>App 語言與是否完成初次導覽</li>
+        <li>上次通知的時間</li>
+      </ul>
+      <h3>戊、App 使用情形與錯誤資訊（選用；可在設定中關閉）</h3>
+      <ul>
+        <li>App 使用事件（例如瀏覽的畫面、建立的提醒數量、訂閱畫面的顯示）、裝置型號、作業系統版本、App 版本、錯誤（當機）記錄</li>
+        <li><strong>絕不會傳送</strong>位置座標、地址、地點名稱、通知文字與清單內容。</li>
+        <li>這些資訊以匿名方式蒐集，不會與你的使用者識別碼連結。</li>
+      </ul>
+      <p class="note">本服務不會另外蒐集姓名、電話號碼或身分證字號等身分資料。</p>
+      <h2>2. 蒐集方式</h2>
+      <ul>
+        <li>你在本服務中輸入資料或選擇位置時</li>
+        <li>你在裝置上允許位置權限後，於偵測位置時自動蒐集</li>
+        <li>你同意連結 Google 帳號時</li>
+      </ul>
+      <h2>3. 使用目的</h2>
+      <ol>
+        <li>提供抵達地點的通知</li>
+        <li>在 App 關閉時偵測位置並傳送通知</li>
+        <li>儲存、同步位置提醒，並在重新安裝後復原</li>
+        <li>確認免費／付費訂閱狀態並管理功能限制</li>
+        <li>提供多國語言與使用者設定</li>
+        <li>營運、改善本服務並回覆詢問</li>
+        <li>透過錯誤分析與匿名使用統計改善本服務</li>
+      </ol>
+      <h2>4. 保存與刪除</h2>
+      <ol>
+        <li>位置提醒、設定與訂閱狀態會在提供本服務期間保存。</li>
+        <li>你刪除位置提醒時，相關的位置資料也會一併刪除。</li>
+        <li>若你要求刪除帳號或資料，除法令要求保存者外，我們會立即刪除。</li>
+        <li>若已連結帳號，可在 App 的<strong>設定 &gt; 帳號 &gt; 刪除帳號</strong>立即刪除你的提醒、清單、到訪記錄、設定與訂閱狀態。商店的訂閱須另外在各商店取消。</li>
+        <li>到訪記錄會與對應的位置提醒一併刪除。</li>
+      </ol>
+      <h2>5. 提供給第三方與委託處理</h2>
+      <p>為提供本服務，我們會將資料委託或傳送給下列外部服務。</p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>受託者／第三方</th>
+              <th>目的</th>
+              <th>資料項目</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Supabase</strong></td>
+              <td>儲存與同步提醒、到訪記錄、設定與訂閱資料；連結帳號</td>
+              <td>登錄的資料、到訪記錄、識別碼、訂閱與設定</td>
+            </tr>
+            <tr>
+              <td><strong>Apple</strong>（使用 Apple 登入）</td>
+              <td>連結與復原帳號（選用）</td>
+              <td>Apple 帳號識別碼</td>
+            </tr>
+            <tr>
+              <td><strong>Google</strong> (Places / Geocoding API)</td>
+              <td>搜尋地點、座標與地址互相轉換</td>
+              <td>搜尋字詞、座標</td>
+            </tr>
+            <tr>
+              <td><strong>RevenueCat</strong></td>
+              <td>管理與驗證 App 內訂閱</td>
+              <td>訂閱識別碼與狀態</td>
+            </tr>
+            <tr>
+              <td><strong>Sentry</strong> (Functional Software, Inc., USA)</td>
+              <td>分析 App 錯誤（當機）</td>
+              <td>錯誤記錄、裝置與 App 資訊</td>
+            </tr>
+            <tr>
+              <td><strong>Google Firebase Analytics</strong> (Google LLC, USA)</td>
+              <td>匿名使用統計</td>
+              <td>App 使用事件、App 實例 ID、裝置與 App 資訊（不蒐集廣告識別碼）</td>
+            </tr>
+            <tr>
+              <td><strong>Apple App Store / Google Play</strong></td>
+              <td>處理 App 內付款</td>
+              <td>付款資訊（由各商店處理）</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <ul>
+        <li><strong>國際傳輸：</strong>傳送至 Sentry 與 Google（Firebase Analytics）的資訊可能儲存在位於美國的伺服器。傳輸會在你使用 App 期間不定時以加密網路進行，資料依各受託者的政策保存（最長 1 年）。你可以關閉 App 的<strong>設定 &gt; 隱私權 &gt; 傳送使用統計資料</strong>來拒絕傳輸。</li>
+      </ul>
+      <ul>
+        <li>付款資訊由 Apple 與 Google 直接處理，我們不會保存卡號或其他付款方式資料。</li>
+        <li>我們不會將你的位置資訊販售給第三方，也不會用於廣告目的。</li>
+      </ul>
+      <h2>6. 位置資訊說明</h2>
+      <ol>
+        <li>位置資訊僅為了提供以位置為基礎的通知而處理。</li>
+        <li><strong>背景位置資訊</strong>用於在你未使用 App 時偵測你是否抵達已儲存的地點，不會用於其他目的。</li>
+        <li>你可以隨時在裝置設定中變更或撤回位置權限。撤回權限後，位置提醒功能可能會受限。</li>
+      </ol>
+      <h2>7. 你的權利</h2>
+      <p>你可以隨時行使下列權利：</p>
+      <ol>
+        <li>查閱、更正或刪除你的位置提醒與登錄的資料</li>
+        <li>允許或撤回位置與通知權限（裝置設定）</li>
+        <li>解除 Google 帳號的連結</li>
+        <li>撤回同意或要求停止處理</li>
+        <li>拒絕傳送 App 使用情形與錯誤資訊（App 內的設定 &gt; 隱私權 &gt; 傳送使用統計資料）</li>
+      </ol>
+      <p>你可以透過 App 內的功能或下列聯絡方式行使上述權利。</p>
+      <h2>8. 安全措施</h2>
+      <ol>
+        <li>採用 Row Level Security（RLS），讓使用者只能存取自己的資料。</li>
+        <li>與外部服務的通訊皆使用加密連線（HTTPS）。</li>
+      </ol>
+      <h2>9. 隱私權負責人</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>項目</th>
+              <th>內容</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>負責人</td>
+              <td>CodeForge</td>
+            </tr>
+            <tr>
+              <td>電子郵件</td>
+              <td><a href="mailto:admin@getcodeforge.dev">admin@getcodeforge.dev</a></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p>如有隱私權相關的詢問、申訴或救濟需求，請透過上述方式與我們聯絡。</p>
+      <h2>10. 政策變更</h2>
+      <p>本政策如有變更，我們會事先透過本服務或本公司決定的其他方式通知。</p>
+      <p class="closing">本隱私權政策自 2026 年 12 月 10 日起生效。</p>
+    `,
+  },
+  "de": {
+    pageTitle: "Datenschutzerklärung — Spot Stapler",
+    docLabel: "Datenschutzerklärung",
+    navLabel: "Nutzungsbedingungen",
+    html: `
+      <h1>Datenschutzerklärung von Spot Stapler</h1>
+      <p class="effective-date"><strong>Gültig ab: 10. Dezember 2026</strong></p>
+      <p class="intro"><a href="https://getcodeforge.dev" target="_blank" rel="noopener">CodeForge</a> („Unternehmen“) nimmt den Schutz deiner Daten ernst und hält die geltenden Datenschutzgesetze ein. Diese Erklärung beschreibt, welche personenbezogenen Daten die mobile App <strong>Spot Stapler</strong> („Dienst“) erhebt, verwendet, speichert und weitergibt.</p>
+      <hr class="divider" />
+      <h2>1. Welche personenbezogenen Daten wir erheben</h2>
+      <p>Der Dienst erhebt und verarbeitet die folgenden Daten.</p>
+      <h3>A. Standortdaten (am wichtigsten)</h3>
+      <ul>
+        <li><strong>Standort im Vordergrund (während der Nutzung der App) und im Hintergrund (wenn die App geschlossen oder nicht in Gebrauch ist)</strong></li>
+        <li>Der Dienst verwendet den <strong>Hintergrundstandort</strong>, um die Ankunft an gespeicherten Orten auch dann zu erkennen, wenn du die App gerade nicht nutzt.</li>
+        <li>Standortdaten werden nur verwendet, um die Ankunft zu erkennen und Mitteilungen zu senden.</li>
+      </ul>
+      <h3>B. Von dir eingegebene Daten</h3>
+      <ul>
+        <li>Name des Ortes, Adresse, Koordinaten (Breiten- und Längengrad), Erkennungsradius</li>
+        <li>Titel und Text der Mitteilung, Bedingung der Erinnerung (bei Ankunft / beim Verlassen)</li>
+        <li>(Mit Abo) Checklisteneinträge für jeden Ort und ihr Häkchenstatus</li>
+        <li>Aktivierungsstatus der Ortserinnerung und Quelle (manuelle Eingabe / Google Places)</li>
+        <li>Wiederholung (jedes Mal / nur einmal) und Zeitpunkt der Erledigung</li>
+        <li>Besuchsverlauf: wann eine Ortserinnerung ausgelöst wurde, ihre Bedingung (Ankunft/Verlassen) und das Ergebnis der Mitteilungstasten (Erledigt · In 30 Min. · Alles dabei). Koordinaten oder Adressen werden dabei nicht gespeichert; das Ansehen ist eine Abo-Funktion.</li>
+      </ul>
+      <h3>C. Konto und Kennungen</h3>
+      <ul>
+        <li>Anonyme Nutzerkennung (automatisch erzeugt)</li>
+        <li>(Optional) Kontokennung des Anbieters, wenn du Apple oder Google verknüpfst (deine E-Mail-Adresse wird in der App nicht angezeigt, und „Mit Apple anmelden“ fragt sie nicht ab)</li>
+      </ul>
+      <h3>D. Abo und Einstellungen</h3>
+      <ul>
+        <li>Abostatus, Produktkennung, Angaben zu Beginn und Ablauf</li>
+        <li>App-Sprache und Abschluss der Einführung</li>
+        <li>Zeitpunkt der letzten Mitteilung</li>
+      </ul>
+      <h3>E. App-Nutzung und Fehlerdaten (optional; in den Einstellungen abschaltbar)</h3>
+      <ul>
+        <li>Nutzungsereignisse (z. B. Bildschirmaufrufe, Anzahl erstellter Erinnerungen, Aufrufe der Abo-Seite), Gerätemodell, Betriebssystemversion, App-Version, Fehlerprotokolle (Abstürze)</li>
+        <li>Standortkoordinaten, Adressen, Ortsnamen, Mitteilungstexte und Checklisteninhalte werden <strong>nie gesendet</strong>.</li>
+        <li>Diese Daten werden anonym erhoben und nicht mit deiner Nutzerkennung verknüpft.</li>
+      </ul>
+      <p class="note">Der Dienst erhebt keine weiteren Angaben zu deiner Person wie Name, Telefonnummer oder Ausweisnummer.</p>
+      <h2>2. Wie wir Daten erheben</h2>
+      <ul>
+        <li>Wenn du im Dienst Angaben eingibst oder einen Ort auswählst</li>
+        <li>Automatisch bei der Standorterkennung, nachdem du den Standortzugriff auf deinem Gerät erlaubt hast</li>
+        <li>Beim Verknüpfen eines Google-Kontos, wenn du zustimmst</li>
+      </ul>
+      <h2>3. Zwecke der Nutzung</h2>
+      <ol>
+        <li>Mitteilungen bei der Ankunft an einem Ort</li>
+        <li>Standorterkennung und Mitteilungen bei geschlossener App</li>
+        <li>Speicherung und Synchronisierung deiner Ortserinnerungen und Wiederherstellung nach einer Neuinstallation</li>
+        <li>Prüfung des Abostatus (kostenlos/kostenpflichtig) und Verwaltung der Funktionsgrenzen</li>
+        <li>Mehrsprachigkeit und Nutzereinstellungen</li>
+        <li>Betrieb und Verbesserung des Dienstes sowie Beantwortung von Anfragen</li>
+        <li>Verbesserung des Dienstes durch Fehleranalyse und anonyme Nutzungsstatistik</li>
+      </ol>
+      <h2>4. Speicherung und Löschung</h2>
+      <ol>
+        <li>Ortserinnerungen, Einstellungen und Abostatus werden gespeichert, solange der Dienst bereitgestellt wird.</li>
+        <li>Wenn du eine Ortserinnerung löschst, werden auch die zugehörigen Standortdaten gelöscht.</li>
+        <li>Wenn du die Löschung deines Kontos oder deiner Daten verlangst, löschen wir sie unverzüglich, sofern keine gesetzliche Aufbewahrungspflicht besteht.</li>
+        <li>Wenn du ein Konto verknüpft hast, löschst du mit <strong>Einstellungen &gt; Konto &gt; Konto löschen</strong> in der App sofort deine Erinnerungen, Checklisten, deinen Besuchsverlauf, deine Einstellungen und deinen Abostatus. Abos im Store musst du im jeweiligen Store separat kündigen.</li>
+        <li>Der Besuchsverlauf wird zusammen mit der zugehörigen Ortserinnerung gelöscht.</li>
+      </ol>
+      <h2>5. Weitergabe an Dritte und Auftragsverarbeiter</h2>
+      <p>Zur Bereitstellung des Dienstes beauftragen wir die folgenden externen Dienste oder übermitteln ihnen Daten.</p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Auftragsverarbeiter / Dritter</th>
+              <th>Zweck</th>
+              <th>Daten</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Supabase</strong></td>
+              <td>Speicherung und Synchronisierung von Erinnerungen, Besuchsverlauf, Einstellungen und Abodaten; Kontoverknüpfung</td>
+              <td>Eingegebene Daten, Besuchsverlauf, Kennungen, Abo und Einstellungen</td>
+            </tr>
+            <tr>
+              <td><strong>Apple</strong> (Mit Apple anmelden)</td>
+              <td>Kontoverknüpfung und Wiederherstellung (optional)</td>
+              <td>Apple-Kontokennung</td>
+            </tr>
+            <tr>
+              <td><strong>Google</strong> (Places / Geocoding API)</td>
+              <td>Ortssuche und Umwandlung von Koordinaten ↔ Adressen</td>
+              <td>Suchbegriffe, Koordinaten</td>
+            </tr>
+            <tr>
+              <td><strong>RevenueCat</strong></td>
+              <td>Verwaltung und Prüfung von In-App-Abos</td>
+              <td>Abokennungen und -status</td>
+            </tr>
+            <tr>
+              <td><strong>Sentry</strong> (Functional Software, Inc., USA)</td>
+              <td>Analyse von App-Fehlern (Abstürzen)</td>
+              <td>Fehlerprotokolle, Geräte- und App-Informationen</td>
+            </tr>
+            <tr>
+              <td><strong>Google Firebase Analytics</strong> (Google LLC, USA)</td>
+              <td>Anonyme Nutzungsstatistik</td>
+              <td>Nutzungsereignisse, App-Instanz-ID, Geräte- und App-Informationen (keine Werbekennung)</td>
+            </tr>
+            <tr>
+              <td><strong>Apple App Store / Google Play</strong></td>
+              <td>Abwicklung von In-App-Zahlungen</td>
+              <td>Zahlungsdaten (vom jeweiligen Store verarbeitet)</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <ul>
+        <li><strong>Übermittlung ins Ausland:</strong> An Sentry und Google (Firebase Analytics) gesendete Daten können auf Servern in den USA gespeichert werden. Die Übermittlung erfolgt während der Nutzung der App über verschlüsselte Verbindungen; die Daten werden gemäß der Richtlinie des jeweiligen Auftragsverarbeiters aufbewahrt (höchstens 1 Jahr). Du kannst die Übermittlung ablehnen, indem du in der App <strong>Einstellungen &gt; Datenschutz &gt; Nutzungsstatistik teilen</strong> ausschaltest.</li>
+      </ul>
+      <ul>
+        <li>Zahlungsdaten werden direkt von Apple und Google verarbeitet. Wir speichern keine Kartennummern oder andere Zahlungsmittel.</li>
+        <li>Wir verkaufen deine Standortdaten nicht an Dritte und geben sie nicht zu Werbezwecken weiter.</li>
+      </ul>
+      <h2>6. Hinweise zu Standortdaten</h2>
+      <ol>
+        <li>Standortdaten werden ausschließlich für ortsbasierte Mitteilungen verarbeitet.</li>
+        <li>Der <strong>Hintergrundstandort</strong> wird verwendet, um die Ankunft an gespeicherten Orten zu erkennen, während du die App nicht nutzt, und für keine anderen Zwecke.</li>
+        <li>Du kannst den Standortzugriff jederzeit in den Geräteeinstellungen ändern oder widerrufen. Ohne Zugriff sind die Ortserinnerungen möglicherweise eingeschränkt.</li>
+      </ol>
+      <h2>7. Deine Rechte</h2>
+      <p>Du kannst jederzeit die folgenden Rechte ausüben:</p>
+      <ol>
+        <li>Deine Ortserinnerungen und eingegebenen Daten ansehen, berichtigen oder löschen</li>
+        <li>Standort- und Mitteilungszugriff erlauben oder widerrufen (Geräteeinstellungen)</li>
+        <li>Die Verknüpfung mit dem Google-Konto aufheben</li>
+        <li>Deine Einwilligung widerrufen oder die Einschränkung der Verarbeitung verlangen</li>
+        <li>Das Senden von Nutzungs- und Fehlerdaten ablehnen (in der App: Einstellungen &gt; Datenschutz &gt; Nutzungsstatistik teilen)</li>
+      </ol>
+      <p>Du kannst diese Rechte über die Funktionen der App oder die unten genannte Kontaktadresse ausüben.</p>
+      <h2>8. Sicherheitsmaßnahmen</h2>
+      <ol>
+        <li>Durch Row Level Security (RLS) können Nutzer nur auf ihre eigenen Daten zugreifen.</li>
+        <li>Die Kommunikation mit externen Diensten erfolgt über verschlüsselte Verbindungen (HTTPS).</li>
+      </ol>
+      <h2>9. Verantwortlich für den Datenschutz</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Funktion</th>
+              <th>Angaben</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Verantwortlich</td>
+              <td>CodeForge</td>
+            </tr>
+            <tr>
+              <td>E-Mail</td>
+              <td><a href="mailto:admin@getcodeforge.dev">admin@getcodeforge.dev</a></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Bei Fragen, Beschwerden oder Anliegen zum Datenschutz wende dich bitte an die oben genannte Adresse.</p>
+      <h2>10. Änderungen dieser Erklärung</h2>
+      <p>Wenn sich diese Erklärung ändert, informieren wir dich vorab über den Dienst oder auf andere vom Unternehmen bestimmte Weise.</p>
+      <p class="closing">Diese Datenschutzerklärung gilt ab dem 10. Dezember 2026.</p>
+    `,
+  },
+  "fr": {
+    pageTitle: "Politique de confidentialité — Spot Stapler",
+    docLabel: "Politique de confidentialité",
+    navLabel: "Conditions d’utilisation",
+    html: `
+      <h1>Politique de confidentialité de Spot Stapler</h1>
+      <p class="effective-date"><strong>Date d’entrée en vigueur : 10 décembre 2026</strong></p>
+      <p class="intro"><a href="https://getcodeforge.dev" target="_blank" rel="noopener">CodeForge</a> (la « Société ») attache une grande importance à votre vie privée et respecte les lois applicables en matière de protection des données. Cette politique explique quelles données personnelles l’application mobile <strong>Spot Stapler</strong> (le « Service ») collecte, utilise, conserve et partage.</p>
+      <hr class="divider" />
+      <h2>1. Données personnelles collectées</h2>
+      <p>Le Service collecte et traite les données suivantes.</p>
+      <h3>A. Données de localisation (les plus importantes)</h3>
+      <ul>
+        <li><strong>Position au premier plan (pendant l’utilisation de l’app) et en arrière-plan (lorsque l’app est fermée ou inutilisée)</strong></li>
+        <li>Le Service utilise la <strong>position en arrière-plan</strong> pour détecter votre arrivée dans les lieux enregistrés, même lorsque vous n’utilisez pas l’app.</li>
+        <li>Les données de localisation servent uniquement à détecter les arrivées et à envoyer des notifications.</li>
+      </ul>
+      <h3>B. Données que vous saisissez</h3>
+      <ul>
+        <li>Nom du lieu, adresse, coordonnées (latitude/longitude), rayon de détection</li>
+        <li>Titre et texte de la notification, condition du rappel (à l’arrivée / au départ)</li>
+        <li>(Abonnés) Éléments des listes de chaque lieu et leur état (cochés ou non)</li>
+        <li>État d’activation du rappel et source du lieu (saisie manuelle / Google Places)</li>
+        <li>Répétition (à chaque fois / une seule fois) et heure d’achèvement</li>
+        <li>Historique des visites : heure de déclenchement du rappel, condition (arrivée/départ) et résultat du bouton de notification (fait · dans 30 min · tout est pris). Aucune coordonnée ni adresse n’est conservée dans l’historique ; sa consultation est une fonction réservée aux abonnés.</li>
+      </ul>
+      <h3>C. Compte et identifiants</h3>
+      <ul>
+        <li>Identifiant utilisateur anonyme (généré automatiquement)</li>
+        <li>(Facultatif) Identifiant de compte du fournisseur lorsque vous associez Apple ou Google (votre adresse e-mail n’est pas affichée dans l’app, et « Se connecter avec Apple » ne la demande pas)</li>
+      </ul>
+      <h3>D. Abonnement et réglages</h3>
+      <ul>
+        <li>État de l’abonnement, identifiant du produit, dates de début et d’expiration</li>
+        <li>Langue de l’app et fin de la présentation initiale</li>
+        <li>Heure de la dernière notification</li>
+      </ul>
+      <h3>E. Utilisation de l’app et erreurs (facultatif ; désactivable dans les réglages)</h3>
+      <ul>
+        <li>Événements d’utilisation (par ex. écrans consultés, nombre de rappels créés, affichages de l’écran d’abonnement), modèle d’appareil, version du système, version de l’app, journaux d’erreurs (plantages)</li>
+        <li>Les coordonnées, adresses, noms de lieux, textes de notification et contenus des listes ne sont <strong>jamais envoyés</strong>.</li>
+        <li>Ces informations sont collectées de manière anonyme et ne sont pas associées à votre identifiant utilisateur.</li>
+      </ul>
+      <p class="note">Le Service ne collecte pas d’autres données d’identité telles que votre nom, votre numéro de téléphone ou un numéro d’identification national.</p>
+      <h2>2. Modes de collecte</h2>
+      <ul>
+        <li>Lorsque vous saisissez des informations ou choisissez un lieu dans le Service</li>
+        <li>Automatiquement lors de la détection de position, après que vous avez autorisé l’accès à la position sur votre appareil</li>
+        <li>Lors de l’association d’un compte Google, avec votre accord</li>
+      </ul>
+      <h2>3. Finalités</h2>
+      <ol>
+        <li>Envoyer des notifications à l’arrivée dans un lieu</li>
+        <li>Détecter la position et envoyer des notifications lorsque l’app est fermée</li>
+        <li>Enregistrer et synchroniser vos rappels, et les restaurer après une réinstallation</li>
+        <li>Vérifier l’état de l’abonnement (gratuit/payant) et gérer les limites des fonctions</li>
+        <li>Proposer plusieurs langues et vos réglages personnels</li>
+        <li>Exploiter et améliorer le Service, et répondre aux demandes</li>
+        <li>Améliorer le Service grâce à l’analyse des erreurs et à des statistiques d’utilisation anonymes</li>
+      </ol>
+      <h2>4. Conservation et suppression</h2>
+      <ol>
+        <li>Les rappels, les réglages et l’état de l’abonnement sont conservés tant que le Service est fourni.</li>
+        <li>Lorsque vous supprimez un rappel, les données de localisation correspondantes sont également supprimées.</li>
+        <li>Si vous demandez la suppression de votre compte ou de vos données, nous les supprimons sans délai, sauf obligation légale de conservation.</li>
+        <li>Si vous avez associé un compte, <strong>Réglages &gt; Compte &gt; Supprimer le compte</strong> dans l’app supprime immédiatement vos rappels, vos listes, votre historique des visites, vos réglages et l’état de votre abonnement. Les abonnements doivent être résiliés séparément dans chaque store.</li>
+        <li>L’historique des visites est supprimé en même temps que le rappel correspondant.</li>
+      </ol>
+      <h2>5. Partage avec des tiers et sous-traitants</h2>
+      <p>Pour fournir le Service, nous confions ou transmettons des données aux services externes suivants.</p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Sous-traitant / tiers</th>
+              <th>Finalité</th>
+              <th>Données</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Supabase</strong></td>
+              <td>Stockage et synchronisation des rappels, de l’historique des visites, des réglages et des données d’abonnement ; association de compte</td>
+              <td>Données saisies, historique des visites, identifiants, abonnement et réglages</td>
+            </tr>
+            <tr>
+              <td><strong>Apple</strong> (Se connecter avec Apple)</td>
+              <td>Association et restauration du compte (facultatif)</td>
+              <td>Identifiant de compte Apple</td>
+            </tr>
+            <tr>
+              <td><strong>Google</strong> (Places / Geocoding API)</td>
+              <td>Recherche de lieux et conversion coordonnées ↔ adresse</td>
+              <td>Termes de recherche, coordonnées</td>
+            </tr>
+            <tr>
+              <td><strong>RevenueCat</strong></td>
+              <td>Gestion et vérification des abonnements intégrés</td>
+              <td>Identifiants et état de l’abonnement</td>
+            </tr>
+            <tr>
+              <td><strong>Sentry</strong> (Functional Software, Inc., USA)</td>
+              <td>Analyse des erreurs (plantages) de l’app</td>
+              <td>Journaux d’erreurs, informations sur l’appareil et l’app</td>
+            </tr>
+            <tr>
+              <td><strong>Google Firebase Analytics</strong> (Google LLC, USA)</td>
+              <td>Statistiques d’utilisation anonymes</td>
+              <td>Événements d’utilisation, identifiant d’instance de l’app, informations sur l’appareil et l’app (identifiant publicitaire non collecté)</td>
+            </tr>
+            <tr>
+              <td><strong>Apple App Store / Google Play</strong></td>
+              <td>Traitement des paiements intégrés</td>
+              <td>Informations de paiement (traitées par chaque store)</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <ul>
+        <li><strong>Transfert international :</strong> les informations envoyées à Sentry et à Google (Firebase Analytics) peuvent être conservées sur des serveurs situés aux États-Unis. Les transferts ont lieu pendant l’utilisation de l’app, par connexion chiffrée, et les données sont conservées selon la politique de chaque sous-traitant (1 an au maximum). Vous pouvez refuser ce transfert en désactivant <strong>Réglages &gt; Confidentialité &gt; Partager les statistiques</strong> dans l’app.</li>
+      </ul>
+      <ul>
+        <li>Les paiements sont traités directement par Apple et Google. Nous ne conservons ni numéro de carte ni autre moyen de paiement.</li>
+        <li>Nous ne vendons pas vos données de localisation à des tiers et ne les transmettons pas à des fins publicitaires.</li>
+      </ul>
+      <h2>6. Informations sur les données de localisation</h2>
+      <ol>
+        <li>Les données de localisation sont traitées uniquement pour fournir des notifications liées aux lieux.</li>
+        <li>La <strong>position en arrière-plan</strong> sert à détecter votre arrivée dans les lieux enregistrés lorsque vous n’utilisez pas l’app, et à rien d’autre.</li>
+        <li>Vous pouvez modifier ou retirer l’accès à la position à tout moment dans les réglages de l’appareil. Sans cet accès, les rappels de lieux peuvent être limités.</li>
+      </ol>
+      <h2>7. Vos droits</h2>
+      <p>Vous pouvez exercer à tout moment les droits suivants :</p>
+      <ol>
+        <li>Consulter, rectifier ou supprimer vos rappels et les données saisies</li>
+        <li>Accorder ou retirer l’accès à la position et aux notifications (réglages de l’appareil)</li>
+        <li>Dissocier votre compte Google</li>
+        <li>Retirer votre consentement ou demander la suspension du traitement</li>
+        <li>Refuser l’envoi des données d’utilisation et d’erreurs (dans l’app : Réglages &gt; Confidentialité &gt; Partager les statistiques)</li>
+      </ol>
+      <p>Vous pouvez exercer ces droits dans l’app ou à l’adresse de contact ci-dessous.</p>
+      <h2>8. Mesures de sécurité</h2>
+      <ol>
+        <li>Grâce à la Row Level Security (RLS), chaque utilisateur ne peut accéder qu’à ses propres données.</li>
+        <li>Les communications avec les services externes passent par des connexions chiffrées (HTTPS).</li>
+      </ol>
+      <h2>9. Responsable de la protection des données</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Fonction</th>
+              <th>Détails</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Responsable</td>
+              <td>CodeForge</td>
+            </tr>
+            <tr>
+              <td>E-mail</td>
+              <td><a href="mailto:admin@getcodeforge.dev">admin@getcodeforge.dev</a></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Pour toute question, réclamation ou demande relative à la confidentialité, contactez-nous à l’adresse ci-dessus.</p>
+      <h2>10. Modification de cette politique</h2>
+      <p>En cas de modification de cette politique, nous vous en informerons à l’avance dans le Service ou par un autre moyen choisi par la Société.</p>
+      <p class="closing">Cette politique de confidentialité s’applique à compter du 10 décembre 2026.</p>
+    `,
+  },
 };
