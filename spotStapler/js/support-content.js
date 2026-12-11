@@ -220,4 +220,136 @@ window.SPOT_STAPLER_LEGAL.support = {
       </ul>
     `,
   },
+  "zh-Hant": {
+    pageTitle: "支援 — Spot Stapler",
+    docLabel: "支援",
+    navLabel: "支援",
+    html: `
+      <h1>Spot Stapler 支援</h1>
+      <p class="intro"><strong>Spot Stapler</strong> 是以位置為基礎的提醒 App，會在你抵達已儲存的地點時通知你。如有任何疑問或遇到問題，歡迎與我們聯絡。</p>
+      <hr class="divider" />
+      <h2>聯絡我們</h2>
+      <p>請寄電子郵件給我們，我們會儘快回覆。</p>
+      <ul class="contact-list">
+        <li>營運者：CodeForge</li>
+        <li>電子郵件：<a href="mailto:admin@getcodeforge.dev">admin@getcodeforge.dev</a></li>
+      </ul>
+      <p class="note">若能附上裝置（例如 iPhone 15、Galaxy S24）、作業系統版本與問題說明，我們就能更快協助你。</p>
+      <h2>常見問題</h2>
+      <h3>收不到通知。</h3>
+      <p>抵達通知會使用裝置作業系統（iOS／Android）的位置與通知功能。請確認：</p>
+      <ul>
+        <li>App 的位置權限已設為<strong>「永遠」</strong></li>
+        <li>已允許通知權限</li>
+        <li>App 未受電池最佳化或省電模式限制</li>
+        <li>裝置的定位服務（GPS）已開啟</li>
+      </ul>
+      <h3>免費可以建立幾個提醒？</h3>
+      <p>可以免費啟用<strong>一個</strong>位置提醒。若要同時使用兩個以上，需要付費訂閱。</p>
+      <h3>如何取消訂閱？</h3>
+      <p>請在購買訂閱的商店中管理或取消。</p>
+      <ul>
+        <li><strong>iOS</strong>：設定 → 你的姓名 → 訂閱項目</li>
+        <li><strong>Android</strong>：Google Play → 個人資料 → 付款與訂閱 → 訂閱</li>
+      </ul>
+      <p>取消訂閱不會刪除已儲存的提醒，只有超過免費上限（一個）的提醒會停用。</p>
+      <h3>如何申請退款？</h3>
+      <p>商店付款的退款依 Apple 與 Google 的退款政策辦理。請在該商店的購買記錄中申請退款。</p>
+      <h3>支援哪些語言？</h3>
+      <p>韓文、英文、日文、中文（簡體與繁體）、西班牙文、德文與法文。</p>
+      <h2>相關文件</h2>
+      <ul>
+        <li><a href="../term/index.html?lang=en">服務條款（英文）</a></li>
+        <li><a href="../privacy/index.html?lang=zh-Hant">隱私權政策</a></li>
+      </ul>
+    `,
+  },
+  "de": {
+    pageTitle: "Support — Spot Stapler",
+    docLabel: "Support",
+    navLabel: "Support",
+    html: `
+      <h1>Spot Stapler Support</h1>
+      <p class="intro"><strong>Spot Stapler</strong> ist eine ortsbasierte Erinnerungs-App, die dich benachrichtigt, wenn du an gespeicherten Orten ankommst. Wenn du Fragen hast oder etwas nicht funktioniert, melde dich gern bei uns.</p>
+      <hr class="divider" />
+      <h2>Kontakt</h2>
+      <p>Schreib uns eine E-Mail. Wir antworten so schnell wie möglich.</p>
+      <ul class="contact-list">
+        <li>Betreiber: CodeForge</li>
+        <li>E-Mail: <a href="mailto:admin@getcodeforge.dev">admin@getcodeforge.dev</a></li>
+      </ul>
+      <p class="note">Wenn du Gerät (z. B. iPhone 15, Galaxy S24), Betriebssystemversion und eine Beschreibung des Problems angibst, können wir schneller helfen.</p>
+      <h2>Häufige Fragen</h2>
+      <h3>Ich bekomme keine Mitteilungen.</h3>
+      <p>Mitteilungen bei der Ankunft nutzen die Standort- und Mitteilungsfunktionen deines Geräts (iOS/Android). Bitte prüfe Folgendes:</p>
+      <ul>
+        <li>Der Standortzugriff der App steht auf <strong>„Immer“</strong></li>
+        <li>Mitteilungen sind erlaubt</li>
+        <li>Die App wird nicht durch Akkuoptimierung oder den Stromsparmodus eingeschränkt</li>
+        <li>Die Ortungsdienste (GPS) des Geräts sind eingeschaltet</li>
+      </ul>
+      <h3>Wie viele Erinnerungen sind kostenlos?</h3>
+      <p><strong>Eine</strong> Ortserinnerung kannst du kostenlos aktivieren. Für zwei oder mehr gleichzeitig brauchst du ein Abo.</p>
+      <h3>Wie kündige ich mein Abo?</h3>
+      <p>Verwalte oder kündige dein Abo in dem Store, in dem du es gekauft hast.</p>
+      <ul>
+        <li><strong>iOS</strong>: Einstellungen → dein Name → Abonnements</li>
+        <li><strong>Android</strong>: Google Play → Profil → Zahlungen und Abos → Abos</li>
+      </ul>
+      <p>Durch die Kündigung werden deine gespeicherten Erinnerungen nicht gelöscht; nur die Erinnerungen über der kostenlosen Grenze (eine) werden deaktiviert.</p>
+      <h3>Wie bekomme ich eine Erstattung?</h3>
+      <p>Für Zahlungen im Store gelten die Erstattungsrichtlinien von Apple und Google. Bitte beantrage die Erstattung über den Kaufverlauf im jeweiligen Store.</p>
+      <h3>Welche Sprachen werden unterstützt?</h3>
+      <p>Koreanisch, Englisch, Japanisch, Chinesisch (vereinfacht und traditionell), Spanisch, Deutsch und Französisch.</p>
+      <h2>Weitere Dokumente</h2>
+      <ul>
+        <li><a href="../term/index.html?lang=en">Nutzungsbedingungen (Englisch)</a></li>
+        <li><a href="../privacy/index.html?lang=de">Datenschutzerklärung</a></li>
+      </ul>
+    `,
+  },
+  "fr": {
+    pageTitle: "Assistance — Spot Stapler",
+    docLabel: "Assistance",
+    navLabel: "Assistance",
+    html: `
+      <h1>Assistance Spot Stapler</h1>
+      <p class="intro"><strong>Spot Stapler</strong> est une app de rappels liés aux lieux, qui vous prévient lorsque vous arrivez dans un lieu enregistré. Pour toute question ou en cas de problème, n’hésitez pas à nous contacter.</p>
+      <hr class="divider" />
+      <h2>Nous contacter</h2>
+      <p>Envoyez-nous un e-mail, nous vous répondrons dès que possible.</p>
+      <ul class="contact-list">
+        <li>Éditeur : CodeForge</li>
+        <li>E-mail : <a href="mailto:admin@getcodeforge.dev">admin@getcodeforge.dev</a></li>
+      </ul>
+      <p class="note">Précisez votre appareil (par ex. iPhone 15, Galaxy S24), la version du système et une description du problème : nous pourrons vous aider plus vite.</p>
+      <h2>Questions fréquentes</h2>
+      <h3>Je ne reçois pas de notifications.</h3>
+      <p>Les notifications à l’arrivée dépendent des fonctions de localisation et de notification de votre appareil (iOS/Android). Vérifiez que :</p>
+      <ul>
+        <li>L’accès à la position de l’app est réglé sur <strong>« Toujours »</strong></li>
+        <li>Les notifications sont autorisées</li>
+        <li>L’app n’est pas limitée par l’optimisation de la batterie ou le mode économie d’énergie</li>
+        <li>Le service de localisation (GPS) de l’appareil est activé</li>
+      </ul>
+      <h3>Combien de rappels puis-je créer gratuitement ?</h3>
+      <p>Vous pouvez activer <strong>un</strong> rappel de lieu gratuitement. Un abonnement est nécessaire pour en utiliser deux ou plus en même temps.</p>
+      <h3>Comment résilier mon abonnement ?</h3>
+      <p>Gérez ou résiliez votre abonnement dans le store où vous l’avez acheté.</p>
+      <ul>
+        <li><strong>iOS</strong> : Réglages → votre nom → Abonnements</li>
+        <li><strong>Android</strong> : Google Play → profil → Paiements et abonnements → Abonnements</li>
+      </ul>
+      <p>La résiliation ne supprime pas vos rappels enregistrés ; seuls ceux qui dépassent la limite gratuite (un) sont désactivés.</p>
+      <h3>Comment obtenir un remboursement ?</h3>
+      <p>Les remboursements suivent les politiques d’Apple et de Google. Faites la demande depuis l’historique des achats du store concerné.</p>
+      <h3>Quelles langues sont disponibles ?</h3>
+      <p>Coréen, anglais, japonais, chinois (simplifié et traditionnel), espagnol, allemand et français.</p>
+      <h2>Documents associés</h2>
+      <ul>
+        <li><a href="../term/index.html?lang=en">Conditions d’utilisation (en anglais)</a></li>
+        <li><a href="../privacy/index.html?lang=fr">Politique de confidentialité</a></li>
+      </ul>
+    `,
+  },
 };
