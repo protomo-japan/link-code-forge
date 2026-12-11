@@ -37,7 +37,7 @@ window.SPOT_STAPLER_LEGAL.terms = {
             <li>위치 기반 알림의 등록·수정·삭제</li>
             <li>앱 종료 상태에서의 위치 도착 감지 및 알림(기기 OS의 위치 감지 기능 사용)</li>
             <li>장소 검색 및 주소 변환</li>
-            <li>다국어 지원(한국어·영어·일본어·스페인어·중국어)</li>
+            <li>다국어 지원(한국어·영어·일본어·스페인어·중국어 간체·중국어 번체·독일어·프랑스어, 총 8개 언어)</li>
           </ul>
         </li>
         <li>회사는 서비스의 내용을 변경하거나, 운영상·기술상 필요에 따라 서비스의 전부 또는 일부를 중단할 수 있습니다.</li>
@@ -46,7 +46,13 @@ window.SPOT_STAPLER_LEGAL.terms = {
       <ol>
         <li><strong>무료 이용</strong>: 이용자는 무료로 위치 알림 <strong>1개</strong>를 활성화하여 이용할 수 있습니다.</li>
         <li><strong>유료 구독</strong>: 2개 이상의 위치 알림을 활성화하려면 유료 구독이 필요합니다.</li>
-        <li><strong>구독 상품</strong>: 월 정기 구독(약 <strong>월 3,000원</strong>, 정확한 금액은 각 스토어에 표시된 현지 가격을 따릅니다).</li>
+        <li><strong>구독 상품</strong>
+          <ul>
+            <li>월 정기 구독: <strong>월 US$1.99</strong>(한국 ₩3,300, 일본 ¥300, 유로권 €1.99)</li>
+            <li>연 정기 구독: <strong>연 US$13.99</strong>(한국 ₩23,500, 일본 ¥2,100, 유로권 €14.00). 연 정기 구독은 <strong>7일 무료 체험</strong>을 제공하며, 체험 기간 종료 <strong>24시간 전</strong>까지 해지하지 않으면 유료 구독으로 자동 전환됩니다.</li>
+            <li>가격은 지역·통화에 따라 다르며, 각 스토어(App Store 등)에 표시된 금액이 우선합니다.</li>
+          </ul>
+        </li>
         <li><strong>결제 및 자동 갱신</strong>
           <ul>
             <li>결제는 Apple App Store 또는 Google Play의 인앱 결제를 통해 이루어집니다.</li>
@@ -134,7 +140,7 @@ window.SPOT_STAPLER_LEGAL.terms = {
             <li>Create, edit, and delete location-based reminders</li>
             <li>Detect arrivals and send notifications while the app is closed (using the device OS location features)</li>
             <li>Place search and address conversion</li>
-            <li>Multilingual support (Korean, English, Japanese, Spanish, Chinese)</li>
+            <li>Multilingual support in 8 languages (Korean, English, Japanese, Spanish, Simplified Chinese, Traditional Chinese, German, French)</li>
           </ul>
         </li>
         <li>The Company may change or suspend all or part of the Service for operational or technical reasons.</li>
@@ -143,7 +149,13 @@ window.SPOT_STAPLER_LEGAL.terms = {
       <ol>
         <li><strong>Free use</strong>: You may activate <strong>one</strong> location reminder for free.</li>
         <li><strong>Paid subscription</strong>: A paid subscription is required to activate two or more location reminders.</li>
-        <li><strong>Subscription product</strong>: Monthly auto-renewing subscription (approximately <strong>KRW 3,000/month</strong>; the exact price follows the local price shown in each store).</li>
+        <li><strong>Subscription products</strong>
+          <ul>
+            <li>Monthly auto-renewing subscription: <strong>US$1.99/month</strong> (KRW 3,300 in Korea, JPY 300 in Japan, €1.99 in the eurozone)</li>
+            <li>Annual auto-renewing subscription: <strong>US$13.99/year</strong> (KRW 23,500 in Korea, JPY 2,100 in Japan, €14.00 in the eurozone). The annual subscription includes a <strong>7-day free trial</strong>; unless canceled at least <strong>24 hours</strong> before the trial ends, it automatically converts to a paid subscription.</li>
+            <li>Prices vary by region and currency, and the price shown in each store (such as the App Store) prevails.</li>
+          </ul>
+        </li>
         <li><strong>Payment and auto-renewal</strong>
           <ul>
             <li>Payments are processed through in-app purchases on the Apple App Store or Google Play.</li>
@@ -231,7 +243,7 @@ window.SPOT_STAPLER_LEGAL.terms = {
             <li>位置ベースリマインダーの登録・編集・削除</li>
             <li>アプリ終了状態での到着検知および通知（端末OSの位置情報機能を使用）</li>
             <li>場所検索および住所変換</li>
-            <li>多言語対応（韓国語・英語・日本語・スペイン語・中国語）</li>
+            <li>多言語対応（韓国語・英語・日本語・スペイン語・中国語簡体字・中国語繁体字・ドイツ語・フランス語の8言語）</li>
           </ul>
         </li>
         <li>当社は、運営上・技術上の必要に応じ、本サービスの内容を変更し、または全部もしくは一部を停止できます。</li>
@@ -240,7 +252,13 @@ window.SPOT_STAPLER_LEGAL.terms = {
       <ol>
         <li><strong>無料利用</strong>: 利用者は無料で位置リマインダーを <strong>1件</strong> 有効化して利用できます。</li>
         <li><strong>有料サブスクリプション</strong>: 2件以上の位置リマインダーを有効化するには有料サブスクリプションが必要です。</li>
-        <li><strong>サブスクリプション商品</strong>: 月額自動更新（約 <strong>月額3,000ウォン</strong>。正確な金額は各ストアに表示される現地価格に従います）。</li>
+        <li><strong>サブスクリプション商品</strong>
+          <ul>
+            <li>月額自動更新: <strong>月額US$1.99</strong>（日本 ¥300、韓国 ₩3,300、ユーロ圏 €1.99）</li>
+            <li>年額自動更新: <strong>年額US$13.99</strong>（日本 ¥2,100、韓国 ₩23,500、ユーロ圏 €14.00）。年額プランには <strong>7日間の無料トライアル</strong> があり、トライアル終了の <strong>24時間前</strong> までに解約しない場合、有料サブスクリプションに自動的に移行します。</li>
+            <li>価格は地域・通貨によって異なり、各ストア（App Storeなど）に表示される金額が優先されます。</li>
+          </ul>
+        </li>
         <li><strong>支払いおよび自動更新</strong>
           <ul>
             <li>支払いはApple App StoreまたはGoogle Playのアプリ内課金を通じて行われます。</li>
@@ -328,7 +346,7 @@ window.SPOT_STAPLER_LEGAL.terms = {
             <li>位置提醒的创建、编辑和删除</li>
             <li>应用关闭状态下的到达检测和通知（使用设备操作系统位置功能）</li>
             <li>地点搜索和地址转换</li>
-            <li>多语言支持（韩语、英语、日语、西班牙语、中文）</li>
+            <li>多语言支持（韩语、英语、日语、西班牙语、简体中文、繁体中文、德语、法语，共 8 种语言）</li>
           </ul>
         </li>
         <li>公司可因运营或技术需要变更或暂停全部或部分服务。</li>
@@ -337,7 +355,13 @@ window.SPOT_STAPLER_LEGAL.terms = {
       <ol>
         <li><strong>免费使用</strong>：用户可免费启用 <strong>1个</strong> 位置提醒。</li>
         <li><strong>付费订阅</strong>：启用 2 个及以上位置提醒需要付费订阅。</li>
-        <li><strong>订阅产品</strong>：按月自动续订（约 <strong>每月 3,000 韩元</strong>，实际价格以各商店显示的当地价格为准）。</li>
+        <li><strong>订阅产品</strong>
+          <ul>
+            <li>按月自动续订：<strong>每月 1.99 美元</strong>（韩国 ₩3,300，日本 ¥300，欧元区 €1.99）</li>
+            <li>按年自动续订：<strong>每年 13.99 美元</strong>（韩国 ₩23,500，日本 ¥2,100，欧元区 €14.00）。年度订阅提供 <strong>7天免费试用</strong>，如未在试用期结束前至少 <strong>24小时</strong> 取消，将自动转为付费订阅。</li>
+            <li>价格因地区和货币而异，以各商店（如 App Store）显示的金额为准。</li>
+          </ul>
+        </li>
         <li><strong>付款及自动续订</strong>
           <ul>
             <li>付款通过 Apple App Store 或 Google Play 应用内购买完成。</li>
@@ -425,7 +449,7 @@ window.SPOT_STAPLER_LEGAL.terms = {
             <li>Crear, editar y eliminar recordatorios basados en ubicación</li>
             <li>Detectar llegadas y enviar notificaciones con la app cerrada (usando las funciones de ubicación del SO del dispositivo)</li>
             <li>Búsqueda de lugares y conversión de direcciones</li>
-            <li>Soporte multilingüe (coreano, inglés, japonés, español, chino)</li>
+            <li>Soporte en 8 idiomas (coreano, inglés, japonés, español, chino simplificado, chino tradicional, alemán, francés)</li>
           </ul>
         </li>
         <li>La Compañía puede modificar o suspender total o parcialmente el Servicio por razones operativas o técnicas.</li>
@@ -434,7 +458,13 @@ window.SPOT_STAPLER_LEGAL.terms = {
       <ol>
         <li><strong>Uso gratuito</strong>: Puede activar <strong>un</strong> recordatorio de ubicación de forma gratuita.</li>
         <li><strong>Suscripción de pago</strong>: Se requiere una suscripción de pago para activar dos o más recordatorios.</li>
-        <li><strong>Producto de suscripción</strong>: Suscripción mensual con renovación automática (aproximadamente <strong>3.000 KRW/mes</strong>; el precio exacto sigue el precio local mostrado en cada tienda).</li>
+        <li><strong>Productos de suscripción</strong>
+          <ul>
+            <li>Suscripción mensual con renovación automática: <strong>1,99 US$/mes</strong> (1,99 € en la zona euro, 3.300 KRW en Corea, 300 JPY en Japón)</li>
+            <li>Suscripción anual con renovación automática: <strong>13,99 US$/año</strong> (14,00 € en la zona euro, 23.500 KRW en Corea, 2.100 JPY en Japón). La suscripción anual incluye una <strong>prueba gratuita de 7 días</strong>; si no se cancela al menos <strong>24 horas</strong> antes de que termine la prueba, se convierte automáticamente en una suscripción de pago.</li>
+            <li>Los precios varían según la región y la moneda, y prevalece el precio mostrado en cada tienda (como la App Store).</li>
+          </ul>
+        </li>
         <li><strong>Pago y renovación automática</strong>
           <ul>
             <li>Los pagos se procesan mediante compras dentro de la app en Apple App Store o Google Play.</li>
