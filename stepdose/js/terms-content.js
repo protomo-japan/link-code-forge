@@ -1,14 +1,14 @@
-window.CADENCE_LEGAL = window.CADENCE_LEGAL || {};
-window.CADENCE_LEGAL.terms = {
+window.STEPDOSE_LEGAL = window.STEPDOSE_LEGAL || {};
+window.STEPDOSE_LEGAL.terms = {
   ko: {
-    pageTitle: "이용약관 — Cadence",
+    pageTitle: "이용약관 — Stepdose",
     docLabel: "이용약관",
     navLabel: "개인정보 처리방침",
     html: `
-      <h1>케이던스 이용약관</h1>
+      <h1>Stepdose 이용약관</h1>
       <p class="effective-date"><strong>시행일자: 2026년 6월 30일</strong></p>
-      <p class="intro">본 약관은 <a href="https://getcodeforge.dev" target="_blank" rel="noopener">CodeForge</a>(이하 "회사" 또는 "당사")이 제공하는 모바일 애플리케이션 <strong>케이던스(Cadence)</strong>(이하 "서비스")의 이용과 관련하여, 회사와 이용자 간의 권리·의무 및 책임사항을 규정합니다.</p>
-      <p class="notice"><strong>의학적 조언이 아닙니다.</strong> 케이던스는 이용자가 스스로 기록을 남기는 <strong>기록 도구</strong>이며, 진단·치료·처방을 하지 않습니다. 앱에 표시되는 증량(titration) 일정은 공개된 표준 사다리를 근거로 한 <strong>예시</strong>이며, 실제 용량은 반드시 의료진과 확인해야 합니다.</p>
+      <p class="intro">본 약관은 <a href="https://getcodeforge.dev" target="_blank" rel="noopener">CodeForge</a>(이하 "회사" 또는 "당사")이 제공하는 모바일 애플리케이션 <strong>Stepdose</strong>(이하 "서비스")의 이용과 관련하여, 회사와 이용자 간의 권리·의무 및 책임사항을 규정합니다.</p>
+      <p class="notice"><strong>의학적 조언이 아닙니다.</strong> Stepdose는 이용자가 스스로 기록을 남기는 <strong>기록 도구</strong>이며, 진단·치료·처방을 하지 않습니다. 앱에 표시되는 증량(titration) 일정은 공개된 표준 사다리를 근거로 한 <strong>예시</strong>이며, 실제 용량은 반드시 의료진과 확인해야 합니다.</p>
       <hr class="divider" />
       <h2>제1조 (목적)</h2>
       <p>본 약관은 이용자가 서비스를 이용함에 있어 필요한 조건 및 절차, 회사와 이용자의 권리·의무·책임사항을 정함을 목적으로 합니다.</p>
@@ -129,14 +129,14 @@ window.CADENCE_LEGAL.terms = {
     `,
   },
   en: {
-    pageTitle: "Terms of Service — Cadence",
+    pageTitle: "Terms of Service — Stepdose",
     docLabel: "Terms of Service",
     navLabel: "Privacy Policy",
     html: `
-      <h1>Cadence Terms of Service</h1>
+      <h1>Stepdose Terms of Service</h1>
       <p class="effective-date"><strong>Effective date: June 30, 2026</strong></p>
-      <p class="intro">These Terms govern your use of the mobile application <strong>Cadence</strong> (the "Service") provided by <a href="https://getcodeforge.dev" target="_blank" rel="noopener">CodeForge</a> ("Company," "we," or "us"), and set forth the rights, obligations, and responsibilities between the Company and users.</p>
-      <p class="notice"><strong>Not medical advice.</strong> Cadence is a <strong>logging tool</strong> that records what you enter. It does not diagnose, treat, or prescribe. Titration schedules shown in the app are <strong>examples</strong> based on published standard ladders and must be confirmed with your healthcare provider.</p>
+      <p class="intro">These Terms govern your use of the mobile application <strong>Stepdose</strong> (the "Service") provided by <a href="https://getcodeforge.dev" target="_blank" rel="noopener">CodeForge</a> ("Company," "we," or "us"), and set forth the rights, obligations, and responsibilities between the Company and users.</p>
+      <p class="notice"><strong>Not medical advice.</strong> Stepdose is a <strong>logging tool</strong> that records what you enter. It does not diagnose, treat, or prescribe. Titration schedules shown in the app are <strong>examples</strong> based on published standard ladders and must be confirmed with your healthcare provider.</p>
       <hr class="divider" />
       <h2>Article 1 (Purpose)</h2>
       <p>These Terms define the conditions, procedures, and the rights, obligations, and responsibilities of the Company and users in connection with use of the Service.</p>
@@ -257,14 +257,14 @@ window.CADENCE_LEGAL.terms = {
     `,
   },
   ja: {
-    pageTitle: "利用規約 — Cadence",
+    pageTitle: "利用規約 — Stepdose",
     docLabel: "利用規約",
     navLabel: "プライバシーポリシー",
     html: `
-      <h1>ケイデンス利用規約</h1>
+      <h1>Stepdose 利用規約</h1>
       <p class="effective-date"><strong>施行日: 2026年6月30日</strong></p>
-      <p class="intro">本規約は、<a href="https://getcodeforge.dev" target="_blank" rel="noopener">CodeForge</a>（以下「当社」）が提供するモバイルアプリケーション <strong>ケイデンス（Cadence）</strong>（以下「本サービス」）の利用に関し、当社と利用者との間の権利・義務および責任を定めるものです。</p>
-      <p class="notice"><strong>医学的助言ではありません。</strong> ケイデンスは利用者自身が記録を残す<strong>記録ツール</strong>であり、診断・治療・処方を行いません。アプリに表示される増量（タイトレーション）スケジュールは公開された標準ラダーに基づく<strong>例</strong>であり、実際の用量は必ず医療従事者にご確認ください。</p>
+      <p class="intro">本規約は、<a href="https://getcodeforge.dev" target="_blank" rel="noopener">CodeForge</a>（以下「当社」）が提供するモバイルアプリケーション <strong>Stepdose</strong>（以下「本サービス」）の利用に関し、当社と利用者との間の権利・義務および責任を定めるものです。</p>
+      <p class="notice"><strong>医学的助言ではありません。</strong> Stepdoseは利用者自身が記録を残す<strong>記録ツール</strong>であり、診断・治療・処方を行いません。アプリに表示される増量（タイトレーション）スケジュールは公開された標準ラダーに基づく<strong>例</strong>であり、実際の用量は必ず医療従事者にご確認ください。</p>
       <hr class="divider" />
       <h2>第1条（目的）</h2>
       <p>本規約は、利用者が本サービスを利用するにあたり必要な条件・手続き、および当社と利用者の権利・義務・責任を定めることを目的とします。</p>
@@ -385,14 +385,14 @@ window.CADENCE_LEGAL.terms = {
     `,
   },
   zh: {
-    pageTitle: "服务条款 — Cadence",
+    pageTitle: "服务条款 — Stepdose",
     docLabel: "服务条款",
     navLabel: "隐私政策",
     html: `
-      <h1>Cadence 服务条款</h1>
+      <h1>Stepdose 服务条款</h1>
       <p class="effective-date"><strong>生效日期：2026年6月30日</strong></p>
-      <p class="intro">本条款规范您使用 <a href="https://getcodeforge.dev" target="_blank" rel="noopener">CodeForge</a>（“公司”或“我们”）提供的移动应用程序 <strong>Cadence</strong>（“服务”）的相关事项，并规定公司与用户之间的权利、义务及责任。</p>
-      <p class="notice"><strong>本服务不构成医疗建议。</strong> Cadence 是一款由用户自行记录的<strong>记录工具</strong>，不提供诊断、治疗或处方。应用中显示的加量（滴定）计划是基于公开标准阶梯的<strong>示例</strong>，实际剂量务必与医疗专业人员确认。</p>
+      <p class="intro">本条款规范您使用 <a href="https://getcodeforge.dev" target="_blank" rel="noopener">CodeForge</a>（“公司”或“我们”）提供的移动应用程序 <strong>Stepdose</strong>（“服务”）的相关事项，并规定公司与用户之间的权利、义务及责任。</p>
+      <p class="notice"><strong>本服务不构成医疗建议。</strong> Stepdose 是一款由用户自行记录的<strong>记录工具</strong>，不提供诊断、治疗或处方。应用中显示的加量（滴定）计划是基于公开标准阶梯的<strong>示例</strong>，实际剂量务必与医疗专业人员确认。</p>
       <hr class="divider" />
       <h2>第1条（目的）</h2>
       <p>本条款旨在规定用户使用服务所需的条件和程序，以及公司与用户的权利、义务和责任。</p>
@@ -513,14 +513,14 @@ window.CADENCE_LEGAL.terms = {
     `,
   },
   es: {
-    pageTitle: "Términos de servicio — Cadence",
+    pageTitle: "Términos de servicio — Stepdose",
     docLabel: "Términos de servicio",
     navLabel: "Política de privacidad",
     html: `
-      <h1>Términos de servicio de Cadence</h1>
+      <h1>Términos de servicio de Stepdose</h1>
       <p class="effective-date"><strong>Fecha de vigencia: 30 de junio de 2026</strong></p>
-      <p class="intro">Estos Términos regulan el uso de la aplicación móvil <strong>Cadence</strong> (el "Servicio") proporcionada por <a href="https://getcodeforge.dev" target="_blank" rel="noopener">CodeForge</a> ("Compañía", "nosotros"), y establecen los derechos, obligaciones y responsabilidades entre la Compañía y los usuarios.</p>
-      <p class="notice"><strong>No es asesoramiento médico.</strong> Cadence es una <strong>herramienta de registro</strong> que guarda lo que usted introduce. No diagnostica, trata ni receta. Los calendarios de escalado (titulación) que se muestran en la app son <strong>ejemplos</strong> basados en escalas estándar publicadas y deben confirmarse con su profesional sanitario.</p>
+      <p class="intro">Estos Términos regulan el uso de la aplicación móvil <strong>Stepdose</strong> (el "Servicio") proporcionada por <a href="https://getcodeforge.dev" target="_blank" rel="noopener">CodeForge</a> ("Compañía", "nosotros"), y establecen los derechos, obligaciones y responsabilidades entre la Compañía y los usuarios.</p>
+      <p class="notice"><strong>No es asesoramiento médico.</strong> Stepdose es una <strong>herramienta de registro</strong> que guarda lo que usted introduce. No diagnostica, trata ni receta. Los calendarios de escalado (titulación) que se muestran en la app son <strong>ejemplos</strong> basados en escalas estándar publicadas y deben confirmarse con su profesional sanitario.</p>
       <hr class="divider" />
       <h2>Artículo 1 (Objeto)</h2>
       <p>Estos Términos definen las condiciones, procedimientos y los derechos, obligaciones y responsabilidades de la Compañía y los usuarios en relación con el uso del Servicio.</p>
