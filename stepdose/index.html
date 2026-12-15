@@ -1,59 +1,441 @@
 <!DOCTYPE html>
-<html lang="ko">
+<html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-    <meta name="color-scheme" content="light dark" />
-    <meta name="description" content="Stepdose 이용약관·개인정보 처리방침·고객 지원·계정 삭제 안내" />
-    <title>Stepdose — CodeForge Legal</title>
+    <!-- Stepdose 홈페이지. 정적 문구는 영어(JS를 꺼도·크롤러·링크 미리보기용) = js/content/en.js.
+         landing.js가 언어를 정해 js/content/<lang>.js를 불러와 바꾼다. Figma "Web — Stepdose home" 기준. 분석·추적 스크립트 없음. -->
+    <title>Stepdose – GLP-1 Shot Tracker: Doses, Weight &amp; Food</title>
+    <meta
+      name="description"
+      content="Log GLP-1 shots or pills, reminders, injection sites, weight, food and supplies, and bring a doctor PDF to visits. A tracking tool, not medical advice."
+    />
+    <meta name="theme-color" content="#00B29E" />
+    <meta name="color-scheme" content="light" />
+    <meta name="apple-itunes-app" content="app-id=6790291712" />
     <link rel="canonical" href="https://link.getcodeforge.dev/stepdose/" />
-    <link rel="icon" href="img/app-icon.svg" type="image/svg+xml" />
-    <link rel="stylesheet" href="../css/site.css" />
+    <link rel="alternate" hreflang="en" href="https://link.getcodeforge.dev/stepdose/?lang=en" />
+    <link rel="alternate" hreflang="ko" href="https://link.getcodeforge.dev/stepdose/?lang=ko" />
+    <link rel="alternate" hreflang="ja" href="https://link.getcodeforge.dev/stepdose/?lang=ja" />
+    <link rel="alternate" hreflang="zh-Hans" href="https://link.getcodeforge.dev/stepdose/?lang=zh" />
+    <link rel="alternate" hreflang="es" href="https://link.getcodeforge.dev/stepdose/?lang=es" />
+    <link rel="alternate" hreflang="de" href="https://link.getcodeforge.dev/stepdose/?lang=de" />
+    <link rel="alternate" hreflang="fr" href="https://link.getcodeforge.dev/stepdose/?lang=fr" />
+    <link rel="alternate" hreflang="pt" href="https://link.getcodeforge.dev/stepdose/?lang=pt" />
+    <link rel="alternate" hreflang="it" href="https://link.getcodeforge.dev/stepdose/?lang=it" />
+    <link rel="alternate" hreflang="x-default" href="https://link.getcodeforge.dev/stepdose/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Stepdose" />
+    <meta property="og:title" content="Stepdose — Your GLP-1 routine, all in one place" />
+    <meta
+      property="og:description"
+      content="Log GLP-1 shots or pills, reminders, injection sites, weight, food and supplies, and bring a doctor PDF to visits. A tracking tool, not medical advice."
+    />
+    <meta property="og:url" content="https://link.getcodeforge.dev/stepdose/" />
+    <meta property="og:image" content="https://link.getcodeforge.dev/stepdose/img/og-en.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Stepdose app screens: next dose countdown and weight trend" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:locale:alternate" content="ko_KR" />
+    <meta property="og:locale:alternate" content="ja_JP" />
+    <meta property="og:locale:alternate" content="zh_CN" />
+    <meta property="og:locale:alternate" content="es_ES" />
+    <meta property="og:locale:alternate" content="de_DE" />
+    <meta property="og:locale:alternate" content="fr_FR" />
+    <meta property="og:locale:alternate" content="pt_BR" />
+    <meta property="og:locale:alternate" content="it_IT" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Stepdose — Your GLP-1 routine, all in one place" />
+    <meta
+      name="twitter:description"
+      content="Log GLP-1 shots or pills, reminders, injection sites, weight, food and supplies, and bring a doctor PDF to visits. A tracking tool, not medical advice."
+    />
+    <meta name="twitter:image" content="https://link.getcodeforge.dev/stepdose/img/og-en.png" />
+    <meta name="twitter:image:alt" content="Stepdose app screens: next dose countdown and weight trend" />
+    <link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png" />
+    <link rel="apple-touch-icon" href="img/apple-touch-icon.png" />
+    <link rel="stylesheet" href="css/landing.css?v=1" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "MobileApplication",
+        "name": "Stepdose",
+        "operatingSystem": "iOS",
+        "applicationCategory": "HealthApplication",
+        "description": "GLP-1 shot and pill tracker: dose log and reminders, injection site rotation, weight trend, food and supplies, and a doctor PDF report. A tracking tool, not medical advice.",
+        "url": "https://link.getcodeforge.dev/stepdose/",
+        "downloadUrl": "https://apps.apple.com/app/id6790291712",
+        "image": "https://link.getcodeforge.dev/stepdose/img/app-icon-512.png",
+        "inLanguage": ["en", "ko", "ja", "zh-Hans", "es", "de", "fr", "pt", "it"],
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD", "description": "Free to start" },
+        "publisher": { "@type": "Organization", "name": "CodeForge" }
+      }
+    </script>
   </head>
   <body>
-    <div class="page">
-      <header class="header">
-        <div class="header-inner">
-          <h1 class="site-title">Stepdose</h1>
-          <p class="site-desc">이용약관 · 개인정보 처리방침 · 고객 지원 · 계정 삭제</p>
+    <a class="skip-link" href="#main" data-i18n="a11y.skip">Skip to content</a>
+
+    <header class="nav">
+      <div class="container nav-inner">
+        <a class="logo" href="./">
+          <img src="img/app-icon.png" width="36" height="36" alt="" />
+          <span>Stepdose</span>
+        </a>
+        <nav class="nav-links" aria-label="Sections" data-i18n-aria="a11y.sections">
+          <a href="#features" data-i18n="nav.features">Features</a>
+          <a href="#how" data-i18n="nav.how">How it works</a>
+          <a href="#pricing" data-i18n="nav.pricing">Pricing</a>
+          <a href="#faq" data-i18n="nav.faq">FAQ</a>
+        </nav>
+        <div class="nav-actions">
+          <!-- 보이는 알약(지구 아이콘·언어 이름) 위에 투명한 <select>를 겹친다: 키보드·스크린리더는 기본 select를 쓴다. -->
+          <div class="lang">
+            <img src="img/icons/globe.svg" width="18" height="18" alt="" />
+            <span class="lang-name" id="lang-name" aria-hidden="true">English</span>
+            <span class="lang-code" id="lang-code" aria-hidden="true">EN</span>
+            <img class="lang-down" src="img/icons/down.svg" width="16" height="16" alt="" />
+            <label class="sr-only" for="lang-select" data-i18n="nav.language">Language</label>
+            <select id="lang-select">
+              <option value="ko" lang="ko">한국어</option>
+              <option value="en" lang="en" selected>English</option>
+              <option value="ja" lang="ja">日本語</option>
+              <option value="zh" lang="zh-Hans">简体中文</option>
+              <option value="es" lang="es">Español</option>
+              <option value="de" lang="de">Deutsch</option>
+              <option value="fr" lang="fr">Français</option>
+              <option value="pt" lang="pt">Português</option>
+              <option value="it" lang="it">Italiano</option>
+            </select>
+          </div>
+          <a class="btn" href="https://apps.apple.com/app/id6790291712" data-i18n="nav.getApp">Get the app</a>
         </div>
-      </header>
+      </div>
+    </header>
 
-      <main class="main">
-        <a class="back-link" href="../index.html">← 전체 제품</a>
-        <section class="product-card">
-          <div class="product-header">
-            <div class="product-icon" style="background: none; overflow: hidden" aria-hidden="true">
-              <img src="img/app-icon.svg" width="44" height="44" alt="" style="display: block" />
+    <main id="main">
+      <section class="hero">
+        <div class="container hero-inner">
+          <div class="hero-copy">
+            <p class="pill pill-white" data-i18n="hero.eyebrow">GLP-1 shot &amp; pill tracker</p>
+            <h1 class="hero-title" data-i18n="hero.title">Your GLP-1 routine,
+all in one place</h1>
+            <p class="hero-sub" data-i18n="hero.sub">Log shots or pills, your step-up schedule, weight, food and supplies — so you always know what's next.</p>
+            <div class="badge-row">
+              <a class="store-badge" href="https://apps.apple.com/app/id6790291712">
+                <img id="store-badge" src="img/badges/en-us.svg" width="120" height="40" alt="Download on the App Store" data-i18n-alt="hero.badgeAlt" />
+              </a>
+              <p class="hero-meta" data-i18n="hero.playLine">Android: coming soon on Google Play</p>
             </div>
-            <div>
-              <h1 class="product-name">Stepdose</h1>
-              <p class="product-desc">GLP-1 복약 기록 앱</p>
+            <p class="hero-meta" data-i18n="hero.note">Free to start · For iPhone · 9 languages</p>
+          </div>
+          <div class="hero-devices">
+            <figure class="device">
+              <img
+                data-shot="01-home"
+                src="img/en/01-home.webp"
+                srcset="img/en/01-home-320.webp 320w, img/en/01-home.webp 640w"
+                sizes="240px"
+                width="640"
+                height="1392"
+                alt="Home screen: 4 days until the next injection, with this week's log and reminders"
+                data-i18n-alt="features.items.0.alt"
+                fetchpriority="high"
+              />
+            </figure>
+            <figure class="device device-offset">
+              <img
+                data-shot="03-weight"
+                src="img/en/03-weight.webp"
+                srcset="img/en/03-weight-320.webp 320w, img/en/03-weight.webp 640w"
+                sizes="240px"
+                width="640"
+                height="1392"
+                alt="Weight screen: trend chart with a range to maintain"
+                data-i18n-alt="features.items.2.alt"
+              />
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <div class="facts">
+        <ul class="container facts-list">
+          <li><span class="check"><img src="img/icons/check.svg" width="20" height="20" alt="" /></span><span data-i18n="facts.0">Never changes your dose</span></li>
+          <li><span class="check"><img src="img/icons/check.svg" width="20" height="20" alt="" /></span><span data-i18n="facts.1">Records stay on your device by default</span></li>
+          <li><span class="check"><img src="img/icons/check.svg" width="20" height="20" alt="" /></span><span data-i18n="facts.2">No account needed to start</span></li>
+          <li><span class="check"><img src="img/icons/check.svg" width="20" height="20" alt="" /></span><span data-i18n="facts.3">Available in 9 languages</span></li>
+        </ul>
+      </div>
+
+      <section class="section section-gray" aria-labelledby="uc-title">
+        <div class="container">
+          <h2 class="section-title" id="uc-title" data-i18n="useCases.title">Made for the days between doses</h2>
+          <ul class="cards">
+            <li class="card"><span class="icon-circle"><img src="img/icons/cal.svg" width="24" height="24" alt="" /></span><span data-i18n="useCases.items.0">Which day is my next shot again?</span></li>
+            <li class="card"><span class="icon-circle"><img src="img/icons/target.svg" width="24" height="24" alt="" /></span><span data-i18n="useCases.items.1">Where did I inject last week?</span></li>
+            <li class="card"><span class="icon-circle"><img src="img/icons/drop.svg" width="24" height="24" alt="" /></span><span data-i18n="useCases.items.2">Did I get enough protein and water today?</span></li>
+            <li class="card"><span class="icon-circle"><img src="img/icons/doc.svg" width="24" height="24" alt="" /></span><span data-i18n="useCases.items.3">What should I ask at my next visit?</span></li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="section" id="how" aria-labelledby="how-title">
+        <div class="container">
+          <h2 class="section-title" id="how-title" data-i18n="how.title">Three steps to get going</h2>
+          <ol class="steps">
+            <li class="step">
+              <span class="step-num" aria-hidden="true">1</span>
+              <div class="step-copy">
+                <h3 data-i18n="how.steps.0.title">Add your medication</h3>
+                <p data-i18n="how.steps.0.body">Pick your medication, current dose and dose day. Not on the list? Add your own.</p>
+              </div>
+            </li>
+            <li class="step">
+              <span class="step-num" aria-hidden="true">2</span>
+              <div class="step-copy">
+                <h3 data-i18n="how.steps.1.title">Log as you go</h3>
+                <p data-i18n="how.steps.1.body">Shots or pills, weight, meals and how you feel, each in a few taps.</p>
+              </div>
+            </li>
+            <li class="step">
+              <span class="step-num" aria-hidden="true">3</span>
+              <div class="step-copy">
+                <h3 data-i18n="how.steps.2.title">Bring it to your visit</h3>
+                <p data-i18n="how.steps.2.body">Keep your questions in one place and share a doctor PDF report.</p>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="section features" id="features" aria-labelledby="features-title">
+        <div class="container">
+          <h2 class="section-title" id="features-title" data-i18n="features.title">Everything for your routine, in one app</h2>
+
+          <div class="feature">
+            <div class="feature-copy">
+              <h3 data-i18n="features.items.0.title">Know when your next shot is due</h3>
+              <p data-i18n="features.items.0.body">A countdown to your next dose, reminders, and a heads-up before each planned step-up. Stepdose never changes your dose.</p>
+            </div>
+            <figure class="device device-lg">
+              <img data-shot="01-home" src="img/en/01-home.webp" srcset="img/en/01-home-320.webp 320w, img/en/01-home.webp 640w" sizes="284px" width="640" height="1392" loading="lazy" decoding="async" alt="Home screen: 4 days until the next injection, with this week's log and reminders" data-i18n-alt="features.items.0.alt" />
+            </figure>
+          </div>
+
+          <div class="feature feature-reverse">
+            <div class="feature-copy">
+              <h3 data-i18n="features.items.1.title">Log a shot in seconds</h3>
+              <p data-i18n="features.items.1.body">Injections or tablets, skipped doses, and site rotation that remembers last week's site.</p>
+            </div>
+            <figure class="device device-lg">
+              <img data-shot="02-dose" src="img/en/02-dose.webp" srcset="img/en/02-dose-320.webp 320w, img/en/02-dose.webp 640w" sizes="284px" width="640" height="1392" loading="lazy" decoding="async" alt="Log injection screen: body map with last week's site and the next site" data-i18n-alt="features.items.1.alt" />
+            </figure>
+          </div>
+
+          <div class="feature">
+            <div class="feature-copy">
+              <h3 data-i18n="features.items.2.title">See your weight trend clearly</h3>
+              <p data-i18n="features.items.2.body">A clear trend chart, with a goal to lose or a range to maintain.</p>
+            </div>
+            <figure class="device device-lg">
+              <img data-shot="03-weight" src="img/en/03-weight.webp" srcset="img/en/03-weight-320.webp 320w, img/en/03-weight.webp 640w" sizes="284px" width="640" height="1392" loading="lazy" decoding="async" alt="Weight screen: trend chart with a range to maintain" data-i18n-alt="features.items.2.alt" />
+            </figure>
+          </div>
+
+          <div class="feature feature-reverse">
+            <div class="feature-copy">
+              <h3 data-i18n="features.items.3.title">Fiber, water and meals, daily</h3>
+              <p data-i18n="features.items.3.body">Daily protein, fiber and water with reference ranges, quick meal logs and favorites.</p>
+              <p class="premium-line">
+                <span class="pill" data-i18n="features.premiumTag">Premium</span>
+                <span data-i18n="features.items.3.premium">Photo calorie &amp; macro estimates, 20 a day</span>
+              </p>
+            </div>
+            <figure class="device device-lg">
+              <img data-shot="04-food" src="img/en/04-food.webp" srcset="img/en/04-food-320.webp 320w, img/en/04-food.webp 640w" sizes="284px" width="640" height="1392" loading="lazy" decoding="async" alt="Food screen: today's water, fiber and meals with favorites" data-i18n-alt="features.items.3.alt" />
+            </figure>
+          </div>
+
+          <div class="feature">
+            <div class="feature-copy">
+              <h3 data-i18n="features.items.4.title">Walk into your next visit ready</h3>
+              <p data-i18n="features.items.4.body">Save questions for your appointment and create a doctor PDF report. 3 free, unlimited with Premium.</p>
+            </div>
+            <figure class="device device-lg">
+              <img data-shot="05-visit" src="img/en/05-visit.webp" srcset="img/en/05-visit-320.webp 320w, img/en/05-visit.webp 640w" sizes="284px" width="640" height="1392" loading="lazy" decoding="async" alt="Visit prep screen: last 4 weeks summary and questions to ask" data-i18n-alt="features.items.4.alt" />
+            </figure>
+          </div>
+
+          <div class="more">
+            <h3 class="more-title" data-i18n="more.title">And more</h3>
+            <ul class="more-grid">
+              <li class="more-card">
+                <div class="more-head"><span class="icon-circle icon-sm"><img src="img/icons/steps.svg" width="20" height="20" alt="" /></span><h4 data-i18n="more.items.0.title">Estimated level curve</h4></div>
+                <p data-i18n="more.items.0.body">A reference view of how your doses stack up (estimate only).</p>
+              </li>
+              <li class="more-card">
+                <div class="more-head"><span class="icon-circle icon-sm"><img src="img/icons/pen.svg" width="20" height="20" alt="" /></span><h4 data-i18n="more.items.1.title">Supplies</h4></div>
+                <p data-i18n="more.items.1.body">Pens and doses left.</p>
+              </li>
+              <li class="more-card">
+                <div class="more-head"><span class="icon-circle icon-sm"><img src="img/icons/pulse.svg" width="20" height="20" alt="" /></span><h4 data-i18n="more.items.2.title">Symptoms</h4></div>
+                <p data-i18n="more.items.2.body">How you feel, with severity.</p>
+              </li>
+              <li class="more-card">
+                <div class="more-head"><span class="icon-circle icon-sm"><img src="img/icons/spark.svg" width="20" height="20" alt="" /></span><h4 data-i18n="more.items.3.title">Learn</h4></div>
+                <p data-i18n="more.items.3.body">Short guides on site rotation, common side effects and step-up schedules.</p>
+              </li>
+              <li class="more-card">
+                <div class="more-head"><span class="icon-circle icon-sm"><img src="img/icons/home.svg" width="20" height="20" alt="" /></span><h4 data-i18n="more.items.4.title">Widgets</h4><span class="pill" data-i18n="features.premiumTag">Premium</span></div>
+                <p data-i18n="more.items.4.body">Your next dose on the Home and Lock Screen.</p>
+              </li>
+              <li class="more-card">
+                <div class="more-head"><span class="icon-circle icon-sm"><img src="img/icons/scale.svg" width="20" height="20" alt="" /></span><h4 data-i18n="more.items.5.title">Apple Health</h4><span class="pill" data-i18n="features.premiumTag">Premium</span></div>
+                <p data-i18n="more.items.5.body">Read weight, steps, sleep and more for your reports.</p>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-brand" aria-labelledby="safety-title">
+        <div class="container safety">
+          <div class="safety-col">
+            <h2 class="section-title title-left" id="safety-title" data-i18n="safety.title">A tracking aid,
+not a clinician</h2>
+            <div class="callout" role="note">
+              <img src="img/icons/clock.svg" width="16" height="16" alt="" />
+              <div>
+                <p class="callout-title" data-i18n="safety.calloutTitle">Not medical advice</p>
+                <p data-i18n="safety.callout">Stepdose does not diagnose, treat or prescribe. Step-up schedules in the app are examples from product labeling, and the level curve is an estimate. Always follow your prescriber and talk to your healthcare provider before changing your dose.</p>
+              </div>
             </div>
           </div>
-          <div class="doc-links">
-            <a class="doc-link" href="term/">
-              <span>이용약관</span>
-              <span class="doc-link-arrow" aria-hidden="true">›</span>
-            </a>
-            <a class="doc-link" href="privacy/">
-              <span>개인정보 처리방침</span>
-              <span class="doc-link-arrow" aria-hidden="true">›</span>
-            </a>
-            <a class="doc-link" href="support/">
-              <span>고객 지원</span>
-              <span class="doc-link-arrow" aria-hidden="true">›</span>
-            </a>
-            <a class="doc-link" href="delete/">
-              <span>계정·데이터 삭제</span>
-              <span class="doc-link-arrow" aria-hidden="true">›</span>
-            </a>
+          <div class="privacy-col">
+            <h3 class="privacy-title" data-i18n="privacy.title">Your records, on your terms</h3>
+            <ul class="privacy-list">
+              <li><img src="img/icons/shield.svg" width="22" height="22" alt="" /><span data-i18n="privacy.items.0">Your records stay on your device by default.</span></li>
+              <li><img src="img/icons/shield.svg" width="22" height="22" alt="" /><span data-i18n="privacy.items.1">Cloud sync is optional and needs sign-in.</span></li>
+              <li><img src="img/icons/shield.svg" width="22" height="22" alt="" /><span data-i18n="privacy.items.2">Meal photos you choose to analyze are used only for the estimate and aren't stored on our servers.</span></li>
+              <li><img src="img/icons/shield.svg" width="22" height="22" alt="" /><span data-i18n="privacy.items.3">We don't sell your health data.</span></li>
+              <li><img src="img/icons/shield.svg" width="22" height="22" alt="" /><span data-i18n="privacy.items.4">Stepdose is not affiliated with any medication maker.</span></li>
+            </ul>
           </div>
-          <p class="lang-note">지원 언어: 계정·데이터 삭제 ko, en, ja, zh, es, de, fr, pt, it · 그 밖의 문서 ko, en, ja, zh, es</p>
-        </section>
-      </main>
+        </div>
+      </section>
 
-      <footer class="footer">© CodeForge</footer>
-    </div>
+      <section class="section section-gray" id="pricing" aria-labelledby="pricing-title">
+        <div class="container">
+          <h2 class="section-title" id="pricing-title" data-i18n="pricing.title">Start for free</h2>
+          <p class="section-sub" data-i18n="pricing.sub">Log your routine for free. Go Premium for full history, insights and more.</p>
+          <div class="plans">
+            <div class="plan">
+              <h3 class="plan-name" data-i18n="pricing.free.name">Free</h3>
+              <p class="plan-price" data-i18n="pricing.free.price">US$0</p>
+              <hr />
+              <ul class="benefits">
+                <li data-i18n="pricing.free.items.0">Dose log, reminders and site rotation</li>
+                <li data-i18n="pricing.free.items.1">Level curve and medication switching</li>
+                <li data-i18n="pricing.free.items.2">Weight, food, symptoms and supplies</li>
+                <li data-i18n="pricing.free.items.3">Learn guides</li>
+                <li data-i18n="pricing.free.items.4">3 doctor PDF reports</li>
+              </ul>
+            </div>
+            <div class="plan plan-premium">
+              <h3 class="plan-name" data-i18n="pricing.premium.name">Premium</h3>
+              <div class="price-line">
+                <p class="plan-price"><span aria-hidden="true" data-i18n="pricing.premium.price">US$4.99/mo</span><span class="sr-only" data-i18n="pricing.premium.priceSr">US$4.99 per month</span></p>
+                <p class="plan-alt"><span aria-hidden="true" data-i18n="pricing.premium.alt">or US$25.99/yr</span><span class="sr-only" data-i18n="pricing.premium.altSr">or US$25.99 per year</span></p>
+              </div>
+              <p class="pill" data-i18n="pricing.premium.trial">Annual plan · 7-day free trial for new subscribers</p>
+              <hr />
+              <p class="plan-lead" data-i18n="pricing.premium.lead">Everything in Free, plus</p>
+              <ul class="benefits">
+                <li data-i18n="pricing.premium.items.0">Full history &amp; trends</li>
+                <li data-i18n="pricing.premium.items.1">Step-up insights &amp; log patterns</li>
+                <li data-i18n="pricing.premium.items.2">Unlimited doctor PDF reports</li>
+                <li data-i18n="pricing.premium.items.3">Apple Health sync</li>
+                <li data-i18n="pricing.premium.items.4">Photo calorie &amp; macro estimates (20 a day)</li>
+                <li data-i18n="pricing.premium.items.5">Home &amp; Lock Screen widgets</li>
+              </ul>
+            </div>
+          </div>
+          <p class="notice" data-i18n="pricing.notice">Prices vary by region; the price shown in the App Store applies. Payment is charged to your Apple Account. Subscriptions renew automatically unless cancelled at least 24 hours before the end of the current period. Manage or cancel anytime in your App Store account settings.</p>
+        </div>
+      </section>
+
+      <section class="section" id="faq" aria-labelledby="faq-title">
+        <div class="container">
+          <h2 class="section-title title-left" id="faq-title" data-i18n="faq.title">Frequently asked questions</h2>
+          <div class="faq">
+            <div class="faq-col">
+              <details class="faq-item" open>
+                <summary data-i18n="faq.items.0.q">Is Stepdose medical advice? Does it change my dose?</summary>
+                <p data-i18n="faq.items.0.a">No. Stepdose is a tracking tool. It reminds you of your planned schedule but never changes your dose. Talk to your healthcare provider before any change.</p>
+              </details>
+              <details class="faq-item" open>
+                <summary data-i18n="faq.items.1.q">Which medications can I log?</summary>
+                <p data-i18n="faq.items.1.a">Semaglutide, tirzepatide, liraglutide, dulaglutide and exenatide, as injections or tablets, or add your own. Stepdose is not affiliated with any medication maker.</p>
+              </details>
+              <details class="faq-item">
+                <summary data-i18n="faq.items.2.q">Do I need an account?</summary>
+                <p data-i18n="faq.items.2.a">No. Continue as a guest. Signing in with Apple or Google is optional and only turns on cloud sync.</p>
+              </details>
+            </div>
+            <div class="faq-col">
+              <details class="faq-item">
+                <summary data-i18n="faq.items.3.q">Where is my data stored?</summary>
+                <p data-i18n="faq.items.3.a">On your device by default. If you sign in, your records sync to the cloud. We don't sell your health data.</p>
+              </details>
+              <details class="faq-item">
+                <summary data-i18n="faq.items.4.q">Is there an Android version?</summary>
+                <p data-i18n="faq.items.4.a">Stepdose is coming soon on Google Play. It's available on iPhone now.</p>
+              </details>
+              <details class="faq-item">
+                <summary data-i18n="faq.items.5.q">How do I cancel or delete my account?</summary>
+                <p data-i18n="faq.items.5.a">Cancel anytime in your App Store account settings. To delete your account and synced data, see Delete account.</p>
+              </details>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="cta" aria-labelledby="cta-title">
+        <div class="container cta-inner">
+          <img class="cta-icon" src="img/app-icon.png" width="80" height="80" alt="" loading="lazy" />
+          <h2 class="cta-title" id="cta-title" data-i18n="cta.title">Your GLP-1 routine,
+all in one place</h2>
+          <p class="cta-sub" data-i18n="cta.sub">Free to start on iPhone.</p>
+          <a class="cta-link" href="https://apps.apple.com/app/id6790291712" data-i18n="cta.link">Download on the App Store →</a>
+          <p class="cta-play" data-i18n="cta.play">Coming soon on Google Play</p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-row">
+          <div class="footer-brand">
+            <img src="img/app-icon.png" width="28" height="28" alt="" loading="lazy" />
+            <span class="footer-name">Stepdose</span>
+            <span class="footer-copy" data-i18n="footer.copy">© 2026 CodeForge</span>
+          </div>
+          <nav class="footer-links" aria-label="Legal" data-i18n-aria="a11y.legal">
+            <a data-doc="privacy" href="privacy/" data-i18n="footer.privacy">Privacy Policy</a>
+            <a data-doc="term" href="term/" data-i18n="footer.terms">Terms of Use</a>
+            <a data-doc="support" href="support/" data-i18n="footer.support">Support</a>
+            <a data-doc="delete" href="delete/" data-i18n="footer.delete">Delete account</a>
+            <a href="mailto:admin@getcodeforge.dev">admin@getcodeforge.dev</a>
+          </nav>
+        </div>
+        <hr />
+        <p class="disclaimer" data-i18n="footer.disclaimer">Stepdose is a tracking tool, not medical advice.</p>
+        <p class="trademark" data-i18n="footer.trademark">Apple, the Apple logo, and App Store are trademarks of Apple Inc., registered in the U.S. and other countries. Google Play and the Google Play logo are trademarks of Google LLC.</p>
+      </div>
+    </footer>
+
+    <script src="js/lang.js?v=3"></script>
+    <script src="js/landing.js?v=1"></script>
   </body>
 </html>
