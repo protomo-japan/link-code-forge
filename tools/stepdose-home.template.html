@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<!-- 생성 파일. 원본: tools/stepdose-home.template.html + stepdose/js/content/<lang>.js → node tools/build-stepdose-home.mjs. 직접 고치지 말 것. -->
+<html lang="{{HTML_LANG}}"{{ROOT_ATTR}}>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>{{t:meta.title}}</title>
+    <meta name="description" content="{{a:meta.description}}" />
+    <meta name="theme-color" content="#00B29E" />
+    <meta name="color-scheme" content="light" />
+    <meta name="apple-itunes-app" content="app-id=6790291712" />
+    <link rel="canonical" href="{{SELF_URL}}" />
+{{HREFLANG}}
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Stepdose" />
+    <meta property="og:title" content="{{a:OG_TITLE}}" />
+    <meta property="og:description" content="{{a:meta.description}}" />
+    <meta property="og:url" content="{{SELF_URL}}" />
+    <meta property="og:image" content="https://link.getcodeforge.dev/stepdose/img/og-en.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="{{a:meta.ogAlt}}" />
+{{OG_LOCALE}}
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="{{a:OG_TITLE}}" />
+    <meta name="twitter:description" content="{{a:meta.description}}" />
+    <meta name="twitter:image" content="https://link.getcodeforge.dev/stepdose/img/og-en.png" />
+    <meta name="twitter:image:alt" content="{{a:meta.ogAlt}}" />
+    <link rel="icon" type="image/png" sizes="32x32" href="{{R}}img/favicon-32.png" />
+    <link rel="apple-touch-icon" href="{{R}}img/apple-touch-icon.png" />
+    <link rel="stylesheet" href="{{R}}css/landing.css?v=2" />
+    <!-- 영어 루트에서는 옛 ?lang= 링크·저장된 선택·첫 방문 감지로 언어 주소로 보낸다(그리기 전에 실행). 분석·추적 스크립트 없음. -->
+    <script src="{{R}}js/lang.js?v=3"></script>
+    <script src="{{R}}js/landing.js?v=2"></script>
+    <script type="application/ld+json">
+{{JSON_LD}}
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main" data-i18n="a11y.skip">Skip to content</a>
+
+    <header class="nav">
+      <div class="container nav-inner">
+        <a class="logo" href="./">
+          <img src="{{R}}img/app-icon.png" width="36" height="36" alt="" />
+          <span>Stepdose</span>
+        </a>
+        <nav class="nav-links" aria-label="Sections" data-i18n-aria="a11y.sections">
+          <a href="#features" data-i18n="nav.features">Features</a>
+          <a href="#how" data-i18n="nav.how">How it works</a>
+          <a href="#pricing" data-i18n="nav.pricing">Pricing</a>
+          <a href="#faq" data-i18n="nav.faq">FAQ</a>
+        </nav>
+        <div class="nav-actions">
+          <!-- 언어마다 주소가 따로다. 링크라 JS 없이도 동작하고, 고르면 landing.js가 선택을 기억한다. -->
+          <details class="lang">
+            <summary>
+              <img src="{{R}}img/icons/globe.svg" width="18" height="18" alt="" />
+              <span class="sr-only" data-i18n="nav.language">Language</span>
+              <span class="lang-name">{{LABEL}}</span>
+              <span class="lang-code" aria-hidden="true">{{CODE}}</span>
+              <img class="lang-down" src="{{R}}img/icons/down.svg" width="16" height="16" alt="" />
+            </summary>
+            <ul class="lang-list">
+{{LANG_MENU}}
+            </ul>
+          </details>
+          <a class="btn" href="https://apps.apple.com/app/id6790291712" data-i18n="nav.getApp">Get the app</a>
+        </div>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero">
+        <div class="container hero-inner">
+          <div class="hero-copy">
+            <p class="pill pill-white" data-i18n="hero.eyebrow">GLP-1 shot &amp; pill tracker</p>
+            <h1 class="hero-title" data-i18n="hero.title">Your GLP-1 routine,
+all in one place</h1>
+            <p class="hero-sub" data-i18n="hero.sub">Log shots or pills, your step-up schedule, weight, food and supplies — so you always know what's next.</p>
+            <div class="badge-row">
+              <a class="store-badge" href="https://apps.apple.com/app/id6790291712">
+                <img src="{{R}}img/badges/{{BADGE}}.svg" width="120" height="40" alt="Download on the App Store" data-i18n-alt="hero.badgeAlt" />
+              </a>
+              <p class="hero-meta" data-i18n="hero.playLine">Android: coming soon on Google Play</p>
+            </div>
+            <p class="hero-meta" data-i18n="hero.note">Free to start · For iPhone · 9 languages</p>
+          </div>
+          <div class="hero-devices">
+            <figure class="device">
+              <img
+                src="{{R}}img/{{L}}/01-home.webp"
+                srcset="{{R}}img/{{L}}/01-home-320.webp 320w, {{R}}img/{{L}}/01-home.webp 640w"
+                sizes="240px"
+                width="640"
+                height="1392"
+                alt="Home screen: 4 days until the next injection, with this week's log and reminders"
+                data-i18n-alt="features.items.0.alt"
+                fetchpriority="high"
+              />
+            </figure>
+            <figure class="device device-offset">
+              <img
+                src="{{R}}img/{{L}}/03-weight.webp"
+                srcset="{{R}}img/{{L}}/03-weight-320.webp 320w, {{R}}img/{{L}}/03-weight.webp 640w"
+                sizes="240px"
+                width="640"
+                height="1392"
+                alt="Weight screen: trend chart with a range to maintain"
+                data-i18n-alt="features.items.2.alt"
+              />
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <div class="facts">
+        <ul class="container facts-list">
+          <li><span class="check"><img src="{{R}}img/icons/check.svg" width="20" height="20" alt="" /></span><span data-i18n="facts.0">Never changes your dose</span></li>
+          <li><span class="check"><img src="{{R}}img/icons/check.svg" width="20" height="20" alt="" /></span><span data-i18n="facts.1">Records stay on your device by default</span></li>
+          <li><span class="check"><img src="{{R}}img/icons/check.svg" width="20" height="20" alt="" /></span><span data-i18n="facts.2">No account needed to start</span></li>
+          <li><span class="check"><img src="{{R}}img/icons/check.svg" width="20" height="20" alt="" /></span><span data-i18n="facts.3">Available in 9 languages</span></li>
+        </ul>
+      </div>
+
+      <section class="section section-gray" aria-labelledby="uc-title">
+        <div class="container">
+          <h2 class="section-title" id="uc-title" data-i18n="useCases.title">Made for the days between doses</h2>
+          <ul class="cards">
+            <li class="card"><span class="icon-circle"><img src="{{R}}img/icons/cal.svg" width="24" height="24" alt="" /></span><span data-i18n="useCases.items.0">Which day is my next shot again?</span></li>
+            <li class="card"><span class="icon-circle"><img src="{{R}}img/icons/target.svg" width="24" height="24" alt="" /></span><span data-i18n="useCases.items.1">Where did I inject last week?</span></li>
+            <li class="card"><span class="icon-circle"><img src="{{R}}img/icons/drop.svg" width="24" height="24" alt="" /></span><span data-i18n="useCases.items.2">Did I get enough protein and water today?</span></li>
+            <li class="card"><span class="icon-circle"><img src="{{R}}img/icons/doc.svg" width="24" height="24" alt="" /></span><span data-i18n="useCases.items.3">What should I ask at my next visit?</span></li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="section" id="how" aria-labelledby="how-title">
+        <div class="container">
+          <h2 class="section-title" id="how-title" data-i18n="how.title">Three steps to get going</h2>
+          <ol class="steps">
+            <li class="step">
+              <span class="step-num" aria-hidden="true">1</span>
+              <div class="step-copy">
+                <h3 data-i18n="how.steps.0.title">Add your medication</h3>
+                <p data-i18n="how.steps.0.body">Pick your medication, current dose and dose day. Not on the list? Add your own.</p>
+              </div>
+            </li>
+            <li class="step">
+              <span class="step-num" aria-hidden="true">2</span>
+              <div class="step-copy">
+                <h3 data-i18n="how.steps.1.title">Log as you go</h3>
+                <p data-i18n="how.steps.1.body">Shots or pills, weight, meals and how you feel, each in a few taps.</p>
+              </div>
+            </li>
+            <li class="step">
+              <span class="step-num" aria-hidden="true">3</span>
+              <div class="step-copy">
+                <h3 data-i18n="how.steps.2.title">Bring it to your visit</h3>
+                <p data-i18n="how.steps.2.body">Keep your questions in one place and share a doctor PDF report.</p>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="section features" id="features" aria-labelledby="features-title">
+        <div class="container">
+          <h2 class="section-title" id="features-title" data-i18n="features.title">Everything for your routine, in one app</h2>
+
+          <div class="feature">
+            <div class="feature-copy">
+              <h3 data-i18n="features.items.0.title">Know when your next shot is due</h3>
+              <p data-i18n="features.items.0.body">A countdown to your next dose, reminders, and a heads-up before each planned step-up. Stepdose never changes your dose.</p>
+            </div>
+            <figure class="device device-lg">
+              <img src="{{R}}img/{{L}}/01-home.webp" srcset="{{R}}img/{{L}}/01-home-320.webp 320w, {{R}}img/{{L}}/01-home.webp 640w" sizes="284px" width="640" height="1392" loading="lazy" decoding="async" alt="Home screen: 4 days until the next injection, with this week's log and reminders" data-i18n-alt="features.items.0.alt" />
+            </figure>
+          </div>
+
+          <div class="feature feature-reverse">
+            <div class="feature-copy">
+              <h3 data-i18n="features.items.1.title">Log a shot in seconds</h3>
+              <p data-i18n="features.items.1.body">Injections or tablets, skipped doses, and site rotation that remembers last week's site.</p>
+            </div>
+            <figure class="device device-lg">
+              <img src="{{R}}img/{{L}}/02-dose.webp" srcset="{{R}}img/{{L}}/02-dose-320.webp 320w, {{R}}img/{{L}}/02-dose.webp 640w" sizes="284px" width="640" height="1392" loading="lazy" decoding="async" alt="Log injection screen: body map with last week's site and the next site" data-i18n-alt="features.items.1.alt" />
+            </figure>
+          </div>
+
+          <div class="feature">
+            <div class="feature-copy">
+              <h3 data-i18n="features.items.2.title">See your weight trend clearly</h3>
+              <p data-i18n="features.items.2.body">A clear trend chart, with a goal to lose or a range to maintain.</p>
+            </div>
+            <figure class="device device-lg">
+              <img src="{{R}}img/{{L}}/03-weight.webp" srcset="{{R}}img/{{L}}/03-weight-320.webp 320w, {{R}}img/{{L}}/03-weight.webp 640w" sizes="284px" width="640" height="1392" loading="lazy" decoding="async" alt="Weight screen: trend chart with a range to maintain" data-i18n-alt="features.items.2.alt" />
+            </figure>
+          </div>
+
+          <div class="feature feature-reverse">
+            <div class="feature-copy">
+              <h3 data-i18n="features.items.3.title">Fiber, water and meals, daily</h3>
+              <p data-i18n="features.items.3.body">Daily protein, fiber and water with reference ranges, quick meal logs and favorites.</p>
+              <p class="premium-line">
+                <span class="pill" data-i18n="features.premiumTag">Premium</span>
+                <span data-i18n="features.items.3.premium">Photo calorie &amp; macro estimates, 20 a day</span>
+              </p>
+            </div>
+            <figure class="device device-lg">
+              <img src="{{R}}img/{{L}}/04-food.webp" srcset="{{R}}img/{{L}}/04-food-320.webp 320w, {{R}}img/{{L}}/04-food.webp 640w" sizes="284px" width="640" height="1392" loading="lazy" decoding="async" alt="Food screen: today's water, fiber and meals with favorites" data-i18n-alt="features.items.3.alt" />
+            </figure>
+          </div>
+
+          <div class="feature">
+            <div class="feature-copy">
+              <h3 data-i18n="features.items.4.title">Walk into your next visit ready</h3>
+              <p data-i18n="features.items.4.body">Save questions for your appointment and create a doctor PDF report. 3 free, unlimited with Premium.</p>
+            </div>
+            <figure class="device device-lg">
+              <img src="{{R}}img/{{L}}/05-visit.webp" srcset="{{R}}img/{{L}}/05-visit-320.webp 320w, {{R}}img/{{L}}/05-visit.webp 640w" sizes="284px" width="640" height="1392" loading="lazy" decoding="async" alt="Visit prep screen: last 4 weeks summary and questions to ask" data-i18n-alt="features.items.4.alt" />
+            </figure>
+          </div>
+
+          <div class="more">
+            <h3 class="more-title" data-i18n="more.title">And more</h3>
+            <ul class="more-grid">
+              <li class="more-card">
+                <div class="more-head"><span class="icon-circle icon-sm"><img src="{{R}}img/icons/steps.svg" width="20" height="20" alt="" /></span><h4 data-i18n="more.items.0.title">Estimated level curve</h4></div>
+                <p data-i18n="more.items.0.body">A reference view of how your doses stack up (estimate only).</p>
+              </li>
+              <li class="more-card">
+                <div class="more-head"><span class="icon-circle icon-sm"><img src="{{R}}img/icons/pen.svg" width="20" height="20" alt="" /></span><h4 data-i18n="more.items.1.title">Supplies</h4></div>
+                <p data-i18n="more.items.1.body">Pens and doses left.</p>
+              </li>
+              <li class="more-card">
+                <div class="more-head"><span class="icon-circle icon-sm"><img src="{{R}}img/icons/pulse.svg" width="20" height="20" alt="" /></span><h4 data-i18n="more.items.2.title">Symptoms</h4></div>
+                <p data-i18n="more.items.2.body">How you feel, with severity.</p>
+              </li>
+              <li class="more-card">
+                <div class="more-head"><span class="icon-circle icon-sm"><img src="{{R}}img/icons/spark.svg" width="20" height="20" alt="" /></span><h4 data-i18n="more.items.3.title">Learn</h4></div>
+                <p data-i18n="more.items.3.body">Short guides on site rotation, common side effects and step-up schedules.</p>
+              </li>
+              <li class="more-card">
+                <div class="more-head"><span class="icon-circle icon-sm"><img src="{{R}}img/icons/home.svg" width="20" height="20" alt="" /></span><h4 data-i18n="more.items.4.title">Widgets</h4><span class="pill" data-i18n="features.premiumTag">Premium</span></div>
+                <p data-i18n="more.items.4.body">Your next dose on the Home and Lock Screen.</p>
+              </li>
+              <li class="more-card">
+                <div class="more-head"><span class="icon-circle icon-sm"><img src="{{R}}img/icons/scale.svg" width="20" height="20" alt="" /></span><h4 data-i18n="more.items.5.title">Apple Health</h4><span class="pill" data-i18n="features.premiumTag">Premium</span></div>
+                <p data-i18n="more.items.5.body">Read weight, steps, sleep and more for your reports.</p>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-brand" aria-labelledby="safety-title">
+        <div class="container safety">
+          <div class="safety-col">
+            <h2 class="section-title title-left" id="safety-title" data-i18n="safety.title">A tracking aid,
+not a clinician</h2>
+            <div class="callout" role="note">
+              <img src="{{R}}img/icons/clock.svg" width="16" height="16" alt="" />
+              <div>
+                <p class="callout-title" data-i18n="safety.calloutTitle">Not medical advice</p>
+                <p data-i18n="safety.callout">Stepdose does not diagnose, treat or prescribe.</p>
+              </div>
+            </div>
+          </div>
+          <div class="privacy-col">
+            <h3 class="privacy-title" data-i18n="privacy.title">Your records, on your terms</h3>
+            <ul class="privacy-list">
+              <li><img src="{{R}}img/icons/shield.svg" width="22" height="22" alt="" /><span data-i18n="privacy.items.0">-</span></li>
+              <li><img src="{{R}}img/icons/shield.svg" width="22" height="22" alt="" /><span data-i18n="privacy.items.1">-</span></li>
+              <li><img src="{{R}}img/icons/shield.svg" width="22" height="22" alt="" /><span data-i18n="privacy.items.2">-</span></li>
+              <li><img src="{{R}}img/icons/shield.svg" width="22" height="22" alt="" /><span data-i18n="privacy.items.3">-</span></li>
+              <li><img src="{{R}}img/icons/shield.svg" width="22" height="22" alt="" /><span data-i18n="privacy.items.4">-</span></li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-gray" id="pricing" aria-labelledby="pricing-title">
+        <div class="container">
+          <h2 class="section-title" id="pricing-title" data-i18n="pricing.title">Start for free</h2>
+          <p class="section-sub" data-i18n="pricing.sub">-</p>
+          <div class="plans">
+            <div class="plan">
+              <h3 class="plan-name" data-i18n="pricing.free.name">Free</h3>
+              <p class="plan-price" data-i18n="pricing.free.price">US$0</p>
+              <hr />
+              <ul class="benefits">
+                <li data-i18n="pricing.free.items.0">-</li>
+                <li data-i18n="pricing.free.items.1">-</li>
+                <li data-i18n="pricing.free.items.2">-</li>
+                <li data-i18n="pricing.free.items.3">-</li>
+                <li data-i18n="pricing.free.items.4">-</li>
+              </ul>
+            </div>
+            <div class="plan plan-premium">
+              <h3 class="plan-name" data-i18n="pricing.premium.name">Premium</h3>
+              <div class="price-line">
+                <p class="plan-price"><span aria-hidden="true" data-i18n="pricing.premium.price">-</span><span class="sr-only" data-i18n="pricing.premium.priceSr">-</span></p>
+                <p class="plan-alt"><span aria-hidden="true" data-i18n="pricing.premium.alt">-</span><span class="sr-only" data-i18n="pricing.premium.altSr">-</span></p>
+              </div>
+              <p class="pill" data-i18n="pricing.premium.trial">-</p>
+              <hr />
+              <p class="plan-lead" data-i18n="pricing.premium.lead">-</p>
+              <ul class="benefits">
+                <li data-i18n="pricing.premium.items.0">-</li>
+                <li data-i18n="pricing.premium.items.1">-</li>
+                <li data-i18n="pricing.premium.items.2">-</li>
+                <li data-i18n="pricing.premium.items.3">-</li>
+                <li data-i18n="pricing.premium.items.4">-</li>
+                <li data-i18n="pricing.premium.items.5">-</li>
+              </ul>
+            </div>
+          </div>
+          <p class="notice" data-i18n="pricing.notice">-</p>
+        </div>
+      </section>
+
+      <section class="section" id="faq" aria-labelledby="faq-title">
+        <div class="container">
+          <h2 class="section-title title-left" id="faq-title" data-i18n="faq.title">-</h2>
+          <div class="faq">
+            <div class="faq-col">
+              <details class="faq-item" open>
+                <summary data-i18n="faq.items.0.q">-</summary>
+                <p data-i18n="faq.items.0.a">-</p>
+              </details>
+              <details class="faq-item" open>
+                <summary data-i18n="faq.items.1.q">-</summary>
+                <p data-i18n="faq.items.1.a">-</p>
+              </details>
+              <details class="faq-item">
+                <summary data-i18n="faq.items.2.q">-</summary>
+                <p data-i18n="faq.items.2.a">-</p>
+              </details>
+            </div>
+            <div class="faq-col">
+              <details class="faq-item">
+                <summary data-i18n="faq.items.3.q">-</summary>
+                <p data-i18n="faq.items.3.a">-</p>
+              </details>
+              <details class="faq-item">
+                <summary data-i18n="faq.items.4.q">-</summary>
+                <p data-i18n="faq.items.4.a">-</p>
+              </details>
+              <details class="faq-item">
+                <summary data-i18n="faq.items.5.q">-</summary>
+                <p data-i18n="faq.items.5.a">-</p>
+              </details>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="cta" aria-labelledby="cta-title">
+        <div class="container cta-inner">
+          <img class="cta-icon" src="{{R}}img/app-icon.png" width="80" height="80" alt="" loading="lazy" />
+          <h2 class="cta-title" id="cta-title" data-i18n="cta.title">-</h2>
+          <p class="cta-sub" data-i18n="cta.sub">-</p>
+          <a class="cta-link" href="https://apps.apple.com/app/id6790291712" data-i18n="cta.link">-</a>
+          <p class="cta-play" data-i18n="cta.play">-</p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-row">
+          <div class="footer-brand">
+            <img src="{{R}}img/app-icon.png" width="28" height="28" alt="" loading="lazy" />
+            <span class="footer-name">Stepdose</span>
+            <span class="footer-copy" data-i18n="footer.copy">-</span>
+          </div>
+          <nav class="footer-links" aria-label="Legal" data-i18n-aria="a11y.legal">
+            <a href="{{R}}privacy/{{Q}}" data-i18n="footer.privacy">-</a>
+            <a href="{{R}}term/{{Q}}" data-i18n="footer.terms">-</a>
+            <a href="{{R}}support/{{Q}}" data-i18n="footer.support">-</a>
+            <a href="{{R}}delete/{{Q}}" data-i18n="footer.delete">-</a>
+            <a href="mailto:admin@getcodeforge.dev">admin@getcodeforge.dev</a>
+          </nav>
+        </div>
+        <hr />
+        <p class="disclaimer" data-i18n="footer.disclaimer">-</p>
+        <p class="trademark" data-i18n="footer.trademark">-</p>
+      </div>
+    </footer>
+  </body>
+</html>

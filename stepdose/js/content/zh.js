@@ -8,6 +8,7 @@ window.STEPDOSE_HOME.zh = {
     title: "Stepdose – GLP-1 注射记录：用药、体重与饮食",
     description:
       "记录 GLP-1 注射或口服药、提醒、注射部位、体重、饮食和库存，并带上医生用 PDF 去就诊。这是记录工具，不是医疗建议。",
+    ogAlt: "Stepdose 应用界面：下次用药倒计时和体重趋势",
   },
   a11y: { skip: "跳到正文", sections: "页面导航", legal: "法律信息" },
   nav: { features: "功能", how: "使用方法", pricing: "价格", faq: "常见问题", language: "语言", getApp: "获取应用" },

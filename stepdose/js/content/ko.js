@@ -1,11 +1,12 @@
 // Stepdose 홈페이지 문구 — 한국어(정본). 기준: 설계 문서 §5(ko 전문), 스토어 이미지 문구(header·shots).
-// "\n"은 CSS white-space: pre-line으로 줄바꿈된다. 문구는 textContent로만 넣는다(HTML 금지).
+// "\n"은 CSS white-space: pre-line으로 줄바꿈된다. 문구는 tools/build-stepdose-home.mjs가 이스케이프해 언어별 정적 페이지로 만든다(HTML 금지). 고친 뒤 빌드할 것.
 window.STEPDOSE_HOME = window.STEPDOSE_HOME || {};
 window.STEPDOSE_HOME.ko = {
   meta: {
     title: "Stepdose – GLP-1 주사 기록 · 체중 · 식단",
     description:
       "GLP-1 주사·먹는 약 투여, 알림, 부위, 체중, 식단, 재고를 기록하고 의사용 PDF로 진료를 준비하세요. 기록 도구이며 의학적 조언이 아닙니다.",
+    ogAlt: "Stepdose 앱 화면: 다음 투여까지 남은 날과 체중 추이",
   },
   a11y: { skip: "본문으로 건너뛰기", sections: "섹션", legal: "법률 정보" },
   nav: { features: "기능", how: "사용법", pricing: "가격", faq: "자주 묻는 질문", language: "언어", getApp: "앱 받기" },

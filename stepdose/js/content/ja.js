@@ -8,6 +8,7 @@ window.STEPDOSE_HOME.ja = {
     title: "Stepdose – GLP-1 注射記録：投与・体重・食事",
     description:
       "GLP-1の注射・飲み薬、通知、注射部位、体重、食事、在庫を記録し、医師用PDFで受診に備えます。記録ツールであり、医学的助言ではありません。",
+    ogAlt: "Stepdoseのアプリ画面：次回投与までのカウントダウンと体重の推移",
   },
   a11y: { skip: "本文へスキップ", sections: "セクション", legal: "法的情報" },
   nav: { features: "機能", how: "使い方", pricing: "料金", faq: "よくある質問", language: "言語", getApp: "アプリを入手" },
