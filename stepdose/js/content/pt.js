@@ -8,6 +8,7 @@ window.STEPDOSE_HOME.pt = {
     title: "Stepdose – Registro de aplicações GLP-1: doses, peso e refeições",
     description:
       "Registre aplicações ou comprimidos GLP-1, lembretes, locais de aplicação, peso, refeições e estoque, e leve um PDF para a consulta. Uma ferramenta de registro, não um conselho médico.",
+    ogAlt: "Telas do app Stepdose: contagem regressiva para a próxima dose e tendência de peso",
   },
   a11y: { skip: "Pular para o conteúdo", sections: "Seções", legal: "Informações legais" },
   nav: { features: "Recursos", how: "Como funciona", pricing: "Preços", faq: "Perguntas", language: "Idioma", getApp: "Baixar o app" },

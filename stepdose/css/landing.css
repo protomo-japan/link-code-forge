@@ -138,8 +138,7 @@ hr {
 }
 
 a:focus-visible,
-summary:focus-visible,
-.lang:focus-within {
+summary:focus-visible {
   outline: 2px solid var(--brand-solid);
   outline-offset: 2px;
 }
@@ -250,9 +249,11 @@ summary:focus-visible,
   flex-shrink: 0;
 }
 
-/* 언어 알약: 보이는 모양 위에 투명한 select를 겹쳐 누르면 기본 목록이 뜬다. */
+/* 언어 메뉴: <details>의 알약 버튼 + 언어 주소 링크 목록 */
 .lang {
   position: relative;
+}
+.lang summary {
   display: flex;
   align-items: center;
   gap: 6px;
@@ -263,15 +264,43 @@ summary:focus-visible,
   font-size: 0.9375rem;
   font-weight: 500;
   white-space: nowrap;
-}
-.lang select {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  opacity: 0;
+  list-style: none;
   cursor: pointer;
-  font-size: 1rem; /* iOS가 확대하지 않게 */
+}
+.lang summary::-webkit-details-marker {
+  display: none;
+}
+.lang[open] .lang-down {
+  transform: rotate(180deg);
+}
+.lang-list {
+  position: absolute;
+  right: 0;
+  top: calc(100% + 8px);
+  z-index: 20;
+  min-width: 184px;
+  padding: 6px;
+  border: 1px solid var(--stroke-weak);
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: 0 8px 24px rgba(0, 15, 51, 0.12);
+}
+.lang-list a {
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0 12px;
+  border-radius: 8px;
+  text-decoration: none;
+  white-space: nowrap;
+}
+.lang-list a:hover {
+  background: var(--bg-gray);
+}
+.lang-list a[aria-current="page"] {
+  background: var(--brand-weak);
+  color: var(--brand-deep);
+  font-weight: 700;
 }
 .lang-code {
   display: none;
@@ -966,18 +995,26 @@ summary:focus-visible,
   .nav-actions {
     gap: 8px;
   }
-  .lang {
+  .lang summary {
     gap: 4px;
     padding: 8px 11px;
     font-size: 0.875rem;
   }
-  .lang > img:first-child {
+  .lang summary > img:first-child {
     width: 16px;
     height: 16px;
   }
-  .lang-name,
   .lang-down {
     display: none;
+  }
+  /* 모바일은 코드(KO)만 보이고 언어 이름은 스크린리더에만 */
+  .lang-name {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
   }
   .lang-code {
     display: inline;

@@ -8,6 +8,7 @@ window.STEPDOSE_HOME.it = {
     title: "Stepdose – Diario delle iniezioni GLP-1: dosi, peso e pasti",
     description:
       "Registra iniezioni o compresse GLP-1, promemoria, siti di iniezione, peso, pasti e scorte, e porta un PDF alla visita. Uno strumento di registrazione, non un consiglio medico.",
+    ogAlt: "Schermate dell’app Stepdose: conto alla rovescia per la prossima dose e andamento del peso",
   },
   a11y: { skip: "Vai al contenuto", sections: "Sezioni", legal: "Note legali" },
   nav: { features: "Funzioni", how: "Come funziona", pricing: "Prezzi", faq: "Domande", language: "Lingua", getApp: "Scarica l’app" },

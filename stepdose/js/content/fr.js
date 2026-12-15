@@ -8,6 +8,7 @@ window.STEPDOSE_HOME.fr = {
     title: "Stepdose – Suivi des injections GLP-1 : doses, poids et repas",
     description:
       "Notez vos injections ou comprimés GLP-1, rappels, sites d’injection, poids, repas et stock, et apportez un PDF à votre consultation. Un outil de suivi, pas un avis médical.",
+    ogAlt: "Écrans de l’app Stepdose : compte à rebours avant la prochaine dose et évolution du poids",
   },
   a11y: { skip: "Aller au contenu", sections: "Sections", legal: "Mentions légales" },
   nav: { features: "Fonctions", how: "Comment ça marche", pricing: "Tarifs", faq: "FAQ", language: "Langue", getApp: "Obtenir l’app" },

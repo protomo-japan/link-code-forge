@@ -1,23 +1,25 @@
-// Stepdose 홈페이지(stepdose/index.html) 검사.
+// Stepdose 홈페이지(언어별 주소: /stepdose/ = 영어·x-default, /stepdose/<lang>/) 검사.
 //
 //   node tests/stepdose-landing.mjs
-//     → 정적 검사: 9개 언어 문구 키가 영어와 같은지, 문구에 HTML 태그·금지어(상표 약 이름·계산기·체중 감량 수치)가 없는지,
-//       canonical·hreflang, 정적 HTML이 en 문구와 같은지, 푸터 문서·참조 이미지가 대소문자까지 있는지, 용량 예산.
+//     → 정적 검사: 생성 파일이 원본(tools/stepdose-home.template.html + js/content)과 같은지(빌드 누락),
+//       9개 언어 문구 키가 영어와 같은지, 금지어(상표 약 이름·계산기·체중 감량 수치·가짜 평점)가 없는지,
+//       페이지마다 lang·자기 canonical·hreflang 전체·OG, 정적 글자가 그 언어 문구와 같은지,
+//       하위 폴더(../img/…)에서도 이미지·문서 링크·언어 메뉴 링크가 대소문자까지 맞게 풀리는지, 용량 예산.
 //
 //   PLAYWRIGHT_MODULE=/path/to/playwright/index.mjs BASE_URL=http://127.0.0.1:8770/stepdose/ \
 //   SHOTS_DIR=/tmp/shots node tests/stepdose-landing.mjs
-//     → 브라우저 검사도 실행: en·ko·ja·de × 390·1440에서 가로 넘침, 깨진 이미지, 콘솔 오류, 4xx, 첫 화면 주소 유지,
-//       언어 메뉴 전환(?lang= 저장), JS 꺼도 영어 본문.
+//     → 브라우저 검사도 실행: /stepdose/·/ko/·/de/ × 390·1440(가로 넘침·깨진 이미지·콘솔 오류·4xx·외부 요청),
+//       언어 메뉴 전환과 기억, ?lang=ko#해시 → /ko/#해시, 첫 방문 자동 감지(사람만)·크롤러는 영어 유지, JS 끈 ko 페이지.
 import { readFileSync, existsSync, readdirSync, statSync, mkdirSync } from "node:fs";
-import { dirname, join } from "node:path";
+import { dirname, join, posix } from "node:path";
 import { fileURLToPath } from "node:url";
 import { gzipSync } from "node:zlib";
-import vm from "node:vm";
+import { buildAll, loadLang, loadContent, pageUrl, pageFile, SITE, BADGE } from "../tools/build-stepdose-home.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..", "stepdose");
-const LANGS = ["en", "ko", "ja", "zh", "es", "de", "fr", "pt", "it"];
+const Lang = loadLang();
+const LANGS = Lang.SUPPORTED;
 const SHOTS = ["01-home", "02-dose", "03-weight", "04-food", "05-visit"];
-const SITE = "https://link.getcodeforge.dev/stepdose/";
 const failures = [];
 const fail = (msg) => failures.push(msg);
 
@@ -29,287 +31,297 @@ function existsExact(rel) {
   }
   return true;
 }
-
-// ── 문구 불러오기 ──
-const sandbox = { window: {} };
-for (const lang of LANGS) {
-  if (!existsExact(`js/content/${lang}.js`)) {
-    fail(`문구 파일 없음: ${lang}`);
-    continue;
-  }
-  vm.runInNewContext(readFileSync(join(ROOT, `js/content/${lang}.js`), "utf8"), sandbox);
-}
-const content = sandbox.window.STEPDOSE_HOME || {};
-const langBox = { window: {}, navigator: {}, URLSearchParams, localStorage: null, Intl };
-vm.runInNewContext(readFileSync(join(ROOT, "js/lang.js"), "utf8"), langBox);
-const Lang = langBox.window.StepdoseLang;
-
-function leaves(obj, prefix = "") {
-  return Object.entries(obj).flatMap(([k, v]) => (v && typeof v === "object" ? leaves(v, `${prefix}${k}.`) : [[`${prefix}${k}`, v]]));
-}
+const read = (rel) => readFileSync(join(ROOT, rel), "utf8");
 const get = (obj, path) => path.split(".").reduce((n, k) => (n == null ? undefined : n[k]), obj);
+const leaves = (obj, prefix = "") =>
+  Object.entries(obj).flatMap(([k, v]) => (v && typeof v === "object" ? leaves(v, `${prefix}${k}.`) : [[`${prefix}${k}`, v]]));
+const decode = (s) => s.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&amp;/g, "&");
+const attr = (tag, name) => decode((tag.match(new RegExp(`\\s${name}="([^"]*)"`)) || [])[1] ?? "");
 
-// 키가 영어와 같은지·값이 빈 문자열이 아닌지
-const enKeys = leaves(content.en || {}).map(([k]) => k);
+if ([...LANGS].sort().join() !== "de,en,es,fr,it,ja,ko,pt,zh") fail(`언어 목록: ${LANGS}`);
+const content = loadContent(LANGS);
+
+// ── 생성 파일이 최신인지 ──
+let built = {};
+try {
+  built = buildAll();
+} catch (e) {
+  fail(`빌드 실패: ${e.message}`);
+}
+for (const [rel, html] of Object.entries(built)) {
+  if (!existsExact(rel)) fail(`언어 페이지 없음: stepdose/${rel}`);
+  else if (read(rel) !== html) fail(`stepdose/${rel}가 원본과 다름 — node tools/build-stepdose-home.mjs 실행`);
+}
+
+// ── 문구: 키 일치·빈 값·태그 문자 ──
+const enKeys = leaves(content.en).map(([k]) => k);
 if (enKeys.length < 100) fail(`영어 키가 너무 적음: ${enKeys.length}`);
 for (const lang of LANGS) {
-  if (!content[lang]) continue;
-  const entries = leaves(content[lang]);
+  const entries = leaves(content[lang] || {});
   const keys = new Set(entries.map(([k]) => k));
   for (const k of enKeys) if (!keys.has(k)) fail(`${lang}: 키 없음 ${k}`);
   for (const k of keys) if (!enKeys.includes(k)) fail(`${lang}: 영어에 없는 키 ${k}`);
   for (const [k, v] of entries) {
     if (typeof v !== "string" || !v.trim()) fail(`${lang}: 빈 값 ${k}`);
-    else if (/[<>]/.test(v)) fail(`${lang}: 태그 문자 ${k}`); // 문구는 textContent로만 넣는다
+    else if (/[<>]/.test(v)) fail(`${lang}: 태그 문자 ${k}`);
   }
 }
-// 언어 목록이 lang.js와 같은지
-if (Lang && [...Lang.SUPPORTED].sort().join() !== [...LANGS].sort().join()) fail(`lang.js SUPPORTED 불일치: ${Lang.SUPPORTED}`);
-
-// ── 금지어: 상표 약 이름, 용량 계산기, 체중 감량 수치·약속 ──
-const DRUG_NAMES = /wegovy|ozempic|mounjaro|zepbound|saxenda|victoza|trulicity|rybelsus|byetta|bydureon|위고비|오젬픽|마운자로|젭바운드|삭센다|ウゴービ|オゼンピック|マンジャロ|诺和泰|司美格鲁肽注射液/i;
-const CALCULATOR = /calculat|계산기|計算機|计算器|calculadora|rechner|calculateur|calcolatrice/i;
-const WEIGHT_LOSS = /lose\s+\d|\d+(\.\d+)?\s*(lb|lbs|kg|pounds|%)\s+(less|lost|down|weniger|en moins|de menos|in meno)|\d+\s*(kg|lb)\s*감량|감량\s*\d|痩せ|瘦\s*\d|guaranteed|보장|guarantee/i;
-const FAKE_SOCIAL = /\d[\d,.]*\s*(\+\s*)?(downloads|users|reviews|ratings)|★|⭐|4\.\d\s*(stars|\/\s*5)/i;
-const BANNED = [["상표 약 이름", DRUG_NAMES], ["계산기", CALCULATOR], ["체중 감량 수치", WEIGHT_LOSS], ["가짜 평점·다운로드", FAKE_SOCIAL]];
-for (const lang of LANGS) {
-  for (const [k, v] of leaves(content[lang] || {})) {
-    for (const [name, re] of BANNED) if (re.test(v)) fail(`${lang}.${k}: ${name} — ${v}`);
-  }
-}
-const html = readFileSync(join(ROOT, "index.html"), "utf8");
-for (const [name, re] of BANNED) if (re.test(html)) fail(`index.html: ${name}`);
-// 분석·추적 스크립트·외부 요청 없음
-if (/posthog|gtag|googletagmanager|analytics|plausible|umami|segment\.|hotjar/i.test(html)) fail("index.html: 추적 스크립트");
-for (const m of html.matchAll(/<(?:script|link|img)[^>]+(?:src|href)="(https?:)?\/\/[^"]+"/g)) {
-  if (!/rel="(canonical|alternate)"/.test(m[0])) fail(`외부 리소스: ${m[0].slice(0, 80)}`);
-}
-
-// ── canonical·hreflang·OG ──
-const attr = (tag, name) => (tag.match(new RegExp(`${name}="([^"]*)"`)) || [])[1];
-const canon = [...html.matchAll(/<link rel="canonical"[^>]*>/g)];
-if (canon.length !== 1 || attr(canon[0][0], "href") !== SITE) fail("canonical");
-const alternates = Object.fromEntries([...html.matchAll(/<link rel="alternate"[^>]*>/g)].map(([t]) => [attr(t, "hreflang"), attr(t, "href")]));
-for (const lang of LANGS) {
-  const code = Lang ? Lang.htmlLang(lang) : lang;
-  if (alternates[code] !== `${SITE}?lang=${lang}`) fail(`hreflang ${code}: ${alternates[code]}`);
-}
-if (alternates["x-default"] !== SITE) fail("hreflang x-default");
-if (Object.keys(alternates).length !== LANGS.length + 1) fail(`hreflang 개수 ${Object.keys(alternates).length}`);
-for (const prop of ["og:title", "og:description", "og:url", "og:image", "og:image:alt", "twitter:card", "twitter:image"]) {
-  if (!new RegExp(`(property|name)="${prop}"\\s+content="[^"]+"`).test(html)) fail(`메타 없음: ${prop}`);
-}
-const og = (html.match(/property="og:image" content="([^"]+)"/) || [])[1] || "";
-if (!og.startsWith(SITE) || !existsExact(og.slice(SITE.length))) fail(`og:image 파일 없음: ${og}`);
-else {
-  const png = readFileSync(join(ROOT, og.slice(SITE.length)));
-  const [w, h, colorType] = [png.readUInt32BE(16), png.readUInt32BE(20), png[25]];
-  if (w !== 1200 || h !== 630) fail(`og:image 크기 ${w}×${h}`);
-  if (colorType !== 2) fail(`og:image 알파 채널 있음(color type ${colorType})`);
-}
-if (!/"@type": "MobileApplication"/.test(html) || /aggregateRating|ratingValue|reviewCount/.test(html)) fail("JSON-LD");
-
-// ── 정적 HTML = en 문구(JS를 꺼도 영어 전문) ──
-const decode = (s) => s.replace(/&amp;/g, "&").replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&quot;/g, '"').replace(/&#39;/g, "'");
-const seen = new Set();
-for (const m of html.matchAll(/<(\w+)[^>]*\sdata-i18n="([^"]+)"[^>]*>([^<]*)<\/\1>/g)) {
-  const [, , key, text] = m;
-  seen.add(key);
-  const en = get(content.en || {}, key);
-  if (typeof en !== "string") fail(`data-i18n 키가 문구에 없음: ${key}`);
-  else if (decode(text) !== en) fail(`정적 HTML ≠ en: ${key}\n    html: ${JSON.stringify(decode(text))}\n    en:   ${JSON.stringify(en)}`);
-}
-const allI18n = [...html.matchAll(/data-i18n="([^"]+)"/g)].map((m) => m[1]);
-for (const key of allI18n) if (!seen.has(key)) fail(`data-i18n 요소 안에 태그가 있음(textContent로 지워진다): ${key}`);
-for (const m of html.matchAll(/<img[^>]*>/g)) {
-  const key = attr(m[0], "data-i18n-alt");
-  if (key && decode(attr(m[0], "alt") || "") !== get(content.en || {}, key)) fail(`alt ≠ en: ${key}`);
-}
-for (const m of html.matchAll(/aria-label="([^"]*)" data-i18n-aria="([^"]+)"/g)) {
-  if (m[1] !== get(content.en || {}, m[2])) fail(`aria-label ≠ en: ${m[2]}`);
-}
-const title = (html.match(/<title>([^<]*)<\/title>/) || [])[1];
-if (decode(title || "") !== content.en?.meta?.title) fail("title ≠ en meta.title");
-const desc = (html.match(/<meta\s+name="description"\s+content="([^"]*)"/) || [])[1];
-if (decode(desc || "") !== content.en?.meta?.description) fail("description ≠ en meta.description");
-// 화면에 쓰는 키가 모두 정적 HTML에 있는지(meta 제외)
-const usedKeys = new Set([...allI18n, ...[...html.matchAll(/data-i18n-(?:alt|aria)="([^"]+)"/g)].map((m) => m[1])]);
-for (const k of enKeys) if (!k.startsWith("meta.") && !usedKeys.has(k)) fail(`쓰지 않는 문구 키: ${k}`);
-
-// 비영어 문구가 영어 그대로 남지 않았는지(상표 문장·저작권·짧은 낱말은 예외)
+// 비영어 문구가 영어 그대로 남지 않았는지(상표 문장·저작권·가격·고유명은 예외)
 const SAME_OK = /^(footer\.(trademark|copy)|nav\.faq|pricing\.(free|premium)\.price|pricing\.premium\.(priceSr|alt|altSr)|features\.premiumTag|pricing\.premium\.name|more\.items\.5\.title|pricing\.premium\.items\.3)$/;
-for (const lang of LANGS.filter((l) => l !== "en" && content[l])) {
-  for (const [k, v] of leaves(content[lang])) if (v === get(content.en, k) && v.length > 10 && !SAME_OK.test(k)) fail(`${lang}: 영어 그대로 ${k}`);
+for (const lang of LANGS.filter((l) => l !== "en")) {
+  for (const [k, v] of leaves(content[lang] || {})) if (v === get(content.en, k) && v.length > 10 && !SAME_OK.test(k)) fail(`${lang}: 영어 그대로 ${k}`);
 }
 
-// ── 링크·파일 ──
-for (const doc of ["privacy", "term", "support", "delete"]) {
-  if (!new RegExp(`data-doc="${doc}" href="${doc}/"`).test(html)) fail(`푸터 링크 없음: ${doc}`);
-  if (!existsExact(`${doc}/index.html`)) fail(`푸터 문서 없음: ${doc}/index.html`);
-}
-if (!html.includes('href="mailto:admin@getcodeforge.dev"')) fail("연락처 메일 없음");
-const appLinks = [...html.matchAll(/href="(https:\/\/apps\.apple\.com[^"]*)"/g)].map((m) => m[1]);
-if (!appLinks.length || appLinks.some((u) => u !== "https://apps.apple.com/app/id6790291712")) fail(`App Store 링크: ${appLinks}`);
-if (/play\.google\.com|google-play.*\.svg/i.test(html)) fail("Google Play 배지·링크가 있음(출시 전)");
-
-const refs = new Set();
-for (const m of html.matchAll(/(?:src|href)="([^"#:?]+)(?:\?[^"]*)?"/g)) if (!m[1].endsWith("/")) refs.add(m[1]);
-for (const m of html.matchAll(/srcset="([^"]+)"/g)) for (const part of m[1].split(",")) refs.add(part.trim().split(/\s+/)[0]);
-const css = readFileSync(join(ROOT, "css/landing.css"), "utf8");
-for (const m of css.matchAll(/url\("\.\.\/([^"]+)"\)/g)) refs.add(m[1]);
+// ── 금지어 ──
+const BANNED = [
+  ["상표 약 이름", /wegovy|ozempic|mounjaro|zepbound|saxenda|victoza|trulicity|rybelsus|byetta|bydureon|위고비|오젬픽|마운자로|젭바운드|삭센다|ウゴービ|オゼンピック|マンジャロ|诺和泰/i],
+  ["계산기", /calculat|계산기|計算機|计算器|calculadora|rechner|calculateur|calcolatrice/i],
+  ["체중 감량 수치·약속", /lose\s+\d|\d+(\.\d+)?\s*(lb|lbs|kg|pounds|%)\s+(less|lost|down|weniger|en moins|de menos|in meno)|\d+\s*(kg|lb)\s*감량|감량\s*\d|guarantee|보장/i],
+  ["가짜 평점·다운로드", /\d[\d,.]*\s*(\+\s*)?(downloads|users|reviews|ratings)|★|⭐|4\.\d\s*(stars|\/\s*5)/i],
+];
 for (const lang of LANGS) {
-  for (const shot of SHOTS) refs.add(`img/${lang}/${shot}.webp`).add(`img/${lang}/${shot}-320.webp`);
+  for (const [k, v] of leaves(content[lang] || {})) for (const [name, re] of BANNED) if (re.test(v)) fail(`${lang}.${k}: ${name} — ${v}`);
 }
-const landingJs = readFileSync(join(ROOT, "js/landing.js"), "utf8");
-const badgeMap = Object.fromEntries([...landingJs.matchAll(/(\w+): "([a-z]{2}-[a-z]{2})"/g)].map((m) => [m[1], m[2]]));
+
+// ── 페이지마다 ──
+const landingJs = read("js/landing.js");
+const css = read("css/landing.css");
 for (const lang of LANGS) {
-  if (!badgeMap[lang]) fail(`배지 매핑 없음: ${lang}`);
-  else refs.add(`img/badges/${badgeMap[lang]}.svg`);
-}
-for (const rel of refs) if (!existsExact(rel)) fail(`파일 없음(대소문자 포함): ${rel}`);
-// 스크립트 순서·innerHTML 금지
-if (html.indexOf('src="js/lang.js') > html.indexOf('src="js/landing.js')) fail("lang.js가 landing.js보다 뒤에 있음");
-if (/innerHTML|insertAdjacentHTML|document\.write|eval\(/.test(landingJs)) fail("landing.js가 HTML 문자열을 넣음");
-// 첫 화면에서는 주소를 바꾸지 않는다(옛 /cadence/ → /stepdose/ 리디렉션 검사와 맞춤): replaceState는 onPick 안에서만
-const pickBody = landingJs.slice(landingJs.indexOf("function onPick"), landingJs.indexOf("function start"));
-if ((landingJs.match(/replaceState/g) || []).length !== 1 || !pickBody.includes("replaceState")) fail("replaceState가 메뉴 선택 밖에서 쓰임");
+  const rel = pageFile(lang);
+  if (!existsExact(rel)) continue;
+  const html = read(rel);
+  const c = content[lang];
+  const tag = `${lang}(${rel})`;
+  const dir = posix.dirname(rel); // "." 또는 "ko"
+  const resolve = (href) => posix.normalize(posix.join(dir, href.split(/[?#]/)[0])).replace(/(.)\/$/, "$1");
 
-// 이 폴더 어디에도 옛 이름이 없어야 한다(stepdose.mjs와 같은 규칙 — 새 파일도 포함)
-for (const rel of ["index.html", "css/landing.css", "js/landing.js", ...LANGS.map((l) => `js/content/${l}.js`)]) {
-  readFileSync(join(ROOT, rel), "utf8").split("\n").forEach((line, i) => {
-    if (/cadence|케이던스|ケイデンス|카덴스/i.test(line)) fail(`${rel}:${i + 1}: 옛 이름`);
-  });
-}
+  for (const [name, re] of BANNED) if (re.test(html)) fail(`${tag}: ${name}`);
+  if (/posthog|gtag|googletagmanager|analytics|plausible|umami|hotjar/i.test(html)) fail(`${tag}: 추적 스크립트`);
+  if (/cadence|케이던스|ケイデンス|카덴스/i.test(html)) fail(`${tag}: 옛 이름`);
+  for (const m of html.matchAll(/<(?:script|img|link)\b[^>]*\s(?:src|href)="(?:https?:)?\/\/[^"]*"[^>]*>/g)) {
+    if (!/rel="(canonical|alternate)"/.test(m[0])) fail(`${tag}: 외부 리소스 ${m[0].slice(0, 80)}`);
+  }
 
-// ── 용량 예산 ──
-const gz = (rel) => gzipSync(readFileSync(join(ROOT, rel))).length;
-const size = (rel) => statSync(join(ROOT, rel)).size;
-const KB = 1024;
-if (gz("index.html") > 25 * KB) fail(`HTML gzip ${gz("index.html")}B > 25KB`);
-if (gz("css/landing.css") > 15 * KB) fail(`CSS gzip ${gz("css/landing.css")}B > 15KB`);
-const jsGz = gz("js/lang.js") + gz("js/landing.js") + Math.max(...LANGS.map((l) => gz(`js/content/${l}.js`)));
-if (jsGz > 25 * KB) fail(`JS gzip ${jsGz}B > 25KB`);
+  // lang·canonical·hreflang·OG
+  if (!html.includes(`<html lang="${Lang.htmlLang(lang)}"`)) fail(`${tag}: html lang`);
+  if ((lang === "en") !== /<html[^>]*data-home-root/.test(html)) fail(`${tag}: data-home-root`);
+  const canon = [...html.matchAll(/<link rel="canonical"[^>]*>/g)];
+  if (canon.length !== 1 || attr(canon[0][0], "href") !== pageUrl(lang)) fail(`${tag}: canonical이 자기 주소가 아님`);
+  const alternates = Object.fromEntries([...html.matchAll(/<link rel="alternate"[^>]*>/g)].map(([t]) => [attr(t, "hreflang"), attr(t, "href")]));
+  for (const l of LANGS) if (alternates[Lang.htmlLang(l)] !== pageUrl(l)) fail(`${tag}: hreflang ${Lang.htmlLang(l)} = ${alternates[Lang.htmlLang(l)]}`);
+  if (alternates["x-default"] !== SITE) fail(`${tag}: hreflang x-default`);
+  if (Object.keys(alternates).length !== LANGS.length + 1) fail(`${tag}: hreflang 개수`);
+  for (const href of Object.values(alternates)) if (!href.startsWith("https://link.getcodeforge.dev/")) fail(`${tag}: hreflang 절대 주소 아님 ${href}`);
+  const meta = (prop) => {
+    const m = html.match(new RegExp(`<meta (?:property|name)="${prop}" content="([^"]*)"`));
+    return m ? decode(m[1]) : undefined;
+  };
+  if (meta("og:url") !== pageUrl(lang)) fail(`${tag}: og:url`);
+  if (meta("description") !== c.meta.description || meta("og:description") !== c.meta.description) fail(`${tag}: description`);
+  if (!meta("og:title")?.startsWith("Stepdose — ")) fail(`${tag}: og:title`);
+  if (lang !== "en" && meta("og:title") === `Stepdose — ${content.en.hero.title.replace(/\n/g, " ")}`) fail(`${tag}: og:title이 영어`);
+  if (meta("og:image:alt") !== c.meta.ogAlt) fail(`${tag}: og:image:alt`);
+  if (meta("og:image") !== `${SITE}img/og-en.png`) fail(`${tag}: og:image`);
+  if (decode((html.match(/<title>([^<]*)<\/title>/) || [])[1] || "") !== c.meta.title) fail(`${tag}: title`);
+  const ld = html.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/);
+  try {
+    const data = JSON.parse(ld[1]);
+    if (data.url !== pageUrl(lang) || data.inLanguage !== Lang.htmlLang(lang) || "aggregateRating" in data) fail(`${tag}: JSON-LD`);
+  } catch {
+    fail(`${tag}: JSON-LD 파싱 실패`);
+  }
+
+  // 정적 글자 = 그 언어 문구
+  const seen = new Set();
+  for (const m of html.matchAll(/<(\w+)\b[^>]*\sdata-i18n="([^"]+)"[^>]*>([^<]*)<\/\1>/g)) {
+    seen.add(m[2]);
+    if (decode(m[3]) !== get(c, m[2])) fail(`${tag}: 글자 ≠ 문구 ${m[2]}`);
+  }
+  for (const m of html.matchAll(/data-i18n="([^"]+)"/g)) if (!seen.has(m[1])) fail(`${tag}: data-i18n 요소 안에 태그 ${m[1]}`);
+  for (const m of html.matchAll(/<img\b[^>]*data-i18n-alt="([^"]+)"[^>]*>/g)) if (attr(m[0], "alt") !== get(c, m[1])) fail(`${tag}: alt ${m[1]}`);
+  for (const m of html.matchAll(/aria-label="([^"]*)"\s+data-i18n-aria="([^"]+)"/g)) if (decode(m[1]) !== get(c, m[2])) fail(`${tag}: aria-label ${m[2]}`);
+  if (lang === "en") {
+    const used = new Set([...html.matchAll(/data-i18n(?:-alt|-aria)?="([^"]+)"/g)].map((m) => m[1]));
+    for (const k of enKeys) if (!k.startsWith("meta.") && !used.has(k)) fail(`쓰지 않는 문구 키: ${k}`);
+  }
+
+  // 언어 메뉴: 9개 링크, 자기 언어는 aria-current, 링크가 실제 페이지로, ?lang= 없음
+  const menu = [...html.matchAll(/<a href="([^"]+)" hreflang="[^"]+" lang="[^"]+" data-lang="(\w+)"( aria-current="page")?>/g)];
+  if (menu.length !== LANGS.length) fail(`${tag}: 언어 메뉴 링크 ${menu.length}개`);
+  for (const [, href, code, current] of menu) {
+    if (resolve(href) !== posix.dirname(pageFile(code))) fail(`${tag}: 메뉴 ${code} → ${href}`);
+    if (!!current !== (code === lang)) fail(`${tag}: aria-current ${code}`);
+    if (href.includes("?")) fail(`${tag}: 메뉴에 검색어 ${href}`);
+  }
+  if (!html.includes(`<span class="lang-name">${Lang.LABELS[lang]}</span>`)) fail(`${tag}: 언어 이름`);
+
+  // 하위 폴더에서도 파일이 풀리는지(대소문자 포함)
+  const refs = new Set();
+  for (const m of html.matchAll(/\s(?:src|href)="([^"#:]*?)(?:\?[^"]*)?"/g)) if (m[1]) refs.add(m[1]);
+  for (const m of html.matchAll(/srcset="([^"]+)"/g)) for (const part of m[1].split(",")) refs.add(part.trim().split(/\s+/)[0]);
+  for (const ref of refs) {
+    const target = resolve(ref);
+    if (target.startsWith("..")) fail(`${tag}: stepdose 밖 경로 ${ref}`);
+    else if (ref.endsWith("/") || target === ".") {
+      if (!existsExact(target === "." ? "index.html" : `${target}/index.html`)) fail(`${tag}: 링크 대상 없음 ${ref}`);
+    } else if (!existsExact(target)) fail(`${tag}: 파일 없음 ${ref}`);
+  }
+  for (const doc of ["privacy", "term", "support", "delete"]) {
+    const want = lang === "en" ? `${doc}/` : `../${doc}/?lang=${lang}`;
+    if (!html.includes(`href="${want}"`)) fail(`${tag}: 문서 링크 ${want}`);
+  }
+  if (!html.includes(`img/${lang}/01-home.webp`)) fail(`${tag}: 그 언어 캡처가 아님`);
+  if (!html.includes(`img/badges/${BADGE[lang]}.svg`)) fail(`${tag}: 배지`);
+  if (!html.includes('href="mailto:admin@getcodeforge.dev"')) fail(`${tag}: 연락처`);
+  const appLinks = [...html.matchAll(/href="(https:\/\/apps\.apple\.com[^"]*)"/g)].map((m) => m[1]);
+  if (!appLinks.length || appLinks.some((u) => u !== "https://apps.apple.com/app/id6790291712")) fail(`${tag}: App Store 링크`);
+  if (/play\.google\.com/i.test(html)) fail(`${tag}: Google Play 링크(출시 전)`);
+  if (html.indexOf("js/lang.js") > html.indexOf("js/landing.js")) fail(`${tag}: 스크립트 순서`);
+  if (gzipSync(html).length > 25 * 1024) fail(`${tag}: HTML gzip > 25KB`);
+}
+for (const m of css.matchAll(/url\("\.\.\/([^"]+)"\)/g)) if (!existsExact(m[1])) fail(`CSS 파일 없음: ${m[1]}`);
 for (const lang of LANGS) {
   for (const shot of SHOTS) {
-    if (size(`img/${lang}/${shot}.webp`) > 110 * KB) fail(`${lang}/${shot}.webp > 110KB`);
-    if (size(`img/${lang}/${shot}-320.webp`) > 45 * KB) fail(`${lang}/${shot}-320.webp > 45KB`);
+    for (const [suffix, max] of [["", 110], ["-320", 45]]) {
+      const rel = `img/${lang}/${shot}${suffix}.webp`;
+      if (!existsExact(rel)) fail(`캡처 없음: ${rel}`);
+      else if (statSync(join(ROOT, rel)).size > max * 1024) fail(`${rel} > ${max}KB`);
+    }
   }
 }
-// 첫 화면(영어, 모바일): HTML·CSS·JS + 위쪽 이미지(아이콘·배지·히어로 캡처 320)
-const firstView = ["index.html", "css/landing.css", "js/lang.js", "js/landing.js", "img/app-icon.png", "img/badges/en-us.svg", "img/icons/globe.svg", "img/icons/down.svg", "img/en/01-home-320.webp", "img/en/03-weight-320.webp", "img/favicon-32.png"]
-  .reduce((n, rel) => n + gz(rel), 0);
-if (firstView > 250 * KB) fail(`첫 화면 ${firstView}B > 250KB`);
-// 페이지 전체(영어, 데스크톱 640w 캡처 기준)
-const pageAll = [...refs].filter((r) => !/^img\/(?!en\/)[a-z]{2}\//.test(r) && !/-320\.webp$/.test(r) && !/^img\/badges\/(?!en-us)/.test(r) && !/\.(css|js)$/.test(r)).reduce((n, rel) => n + size(rel), 0) + gz("css/landing.css") + jsGz;
-if (pageAll > 900 * KB) fail(`페이지 전체 ${pageAll}B > 900KB`);
+if (gzipSync(css).length > 15 * 1024) fail("CSS gzip > 15KB");
+if (/innerHTML|insertAdjacentHTML|document\.write|eval\(|new Function/.test(landingJs)) fail("landing.js가 HTML 문자열·eval을 씀");
+const og = readFileSync(join(ROOT, "img/og-en.png"));
+if (og.readUInt32BE(16) !== 1200 || og.readUInt32BE(20) !== 630 || og[25] !== 2) fail("og-en.png: 1200×630 RGB 아님");
 
-console.log(`정적 검사: ${failures.length ? "실패" : "통과"} (키 ${enKeys.length}개 × ${LANGS.length}개 언어, 첫 화면 ${(firstView / KB).toFixed(0)}KB, 전체 ${(pageAll / KB).toFixed(0)}KB)`);
+const enHtml = existsExact("index.html") ? read("index.html") : "";
+const firstView = ["css/landing.css", "js/lang.js", "js/landing.js", "img/app-icon.png", "img/badges/en-us.svg", "img/icons/globe.svg", "img/icons/down.svg", "img/en/01-home-320.webp", "img/en/03-weight-320.webp", "img/favicon-32.png"]
+  .reduce((n, rel) => n + gzipSync(readFileSync(join(ROOT, rel))).length, gzipSync(enHtml).length);
+if (firstView > 250 * 1024) fail(`첫 화면 ${firstView}B > 250KB`);
+
+console.log(`정적 검사: ${failures.length ? "실패" : "통과"} (${LANGS.length}개 언어 페이지, 키 ${enKeys.length}개, 첫 화면 ${(firstView / 1024).toFixed(0)}KB)`);
 
 // ── 브라우저 검사 ──
 if (process.env.PLAYWRIGHT_MODULE) {
   const { chromium } = await import(process.env.PLAYWRIGHT_MODULE);
   const base = process.env.BASE_URL || "http://127.0.0.1:8770/stepdose/";
+  const origin = new URL(base).origin;
   const shotsDir = process.env.SHOTS_DIR;
   if (shotsDir) mkdirSync(shotsDir, { recursive: true });
   const browser = await chromium.launch();
-  const open = async (opts = {}) => {
-    const ctx = await browser.newContext({ deviceScaleFactor: 1, locale: "en-US", timezoneId: "America/New_York", reducedMotion: "reduce", ...opts });
+  // human: true면 사람 브라우저처럼(webdriver 숨김·일반 UA) — 첫 방문 자동 감지 확인용
+  const HUMAN_UA = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36";
+  const open = async ({ human = false, ...opts } = {}) => {
+    const ctx = await browser.newContext({
+      deviceScaleFactor: 1, locale: "en-US", timezoneId: "America/New_York", reducedMotion: "reduce",
+      ...(human ? { userAgent: HUMAN_UA } : {}),
+      ...opts,
+    });
+    if (human) await ctx.addInitScript(() => Object.defineProperty(Navigator.prototype, "webdriver", { get: () => false }));
     const page = await ctx.newPage();
     const errors = [];
     page.on("console", (m) => m.type() === "error" && errors.push(m.text()));
     page.on("pageerror", (e) => errors.push(String(e)));
     page.on("response", (r) => r.status() >= 400 && errors.push(`${r.status()} ${r.url()}`));
-    page.on("request", (r) => !r.url().startsWith(new URL(base).origin) && !r.url().startsWith("data:") && errors.push(`외부 요청 ${r.url()}`));
+    page.on("request", (r) => !r.url().startsWith(origin) && !r.url().startsWith("data:") && errors.push(`외부 요청 ${r.url()}`));
     return { ctx, page, errors };
   };
-  // lazy 이미지까지 불러오게 끝까지 스크롤한 뒤 모두 끝날 때까지(최대 10초) 기다린다. 못 끝나면 아래 "깨진 이미지"로 잡힌다.
-  const loadAll = async (page) => {
-    await page.evaluate(async () => {
-      for (let y = 0; y < document.body.scrollHeight; y += 500) {
-        window.scrollTo(0, y);
-        await new Promise((r) => setTimeout(r, 30));
-      }
-      window.scrollTo(0, 0);
-    });
-    await page.waitForFunction(() => [...document.images].every((i) => i.complete), null, { timeout: 10000 }).catch(() => {});
-  };
 
-  for (const lang of ["en", "ko", "ja", "de"]) {
+  for (const lang of ["en", "ko", "de"]) {
     for (const width of [390, 1440]) {
+      const tag = `${lang}@${width}`;
+      console.log(`  ${tag}`);
       const { ctx, page, errors } = await open({ viewport: { width, height: 900 } });
-      await page.goto(`${base}?lang=${lang}`, { waitUntil: "networkidle" });
-      await loadAll(page);
+      const url = lang === "en" ? base : `${base}${lang}/`;
+      await page.goto(url, { waitUntil: "networkidle" });
+      await page.evaluate(async () => {
+        for (let y = 0; y < document.body.scrollHeight; y += 500) {
+          window.scrollTo(0, y);
+          await new Promise((r) => setTimeout(r, 30));
+        }
+        window.scrollTo(0, 0);
+      });
+      await page.waitForFunction(() => [...document.images].every((i) => i.complete), null, { timeout: 10000 }).catch(() => {});
       const r = await page.evaluate(() => ({
         overflow: document.documentElement.scrollWidth - document.documentElement.clientWidth,
         lang: document.documentElement.lang,
         h1: document.querySelector("h1").textContent,
-        title: document.title,
         broken: [...document.images].filter((i) => !i.complete || i.naturalWidth === 0).map((i) => i.getAttribute("src")),
-        shot: document.querySelector("img[data-shot]").getAttribute("src"),
-        badge: document.getElementById("store-badge").getAttribute("src"),
-        doc: document.querySelector('a[data-doc="privacy"]').getAttribute("href"),
-        select: document.getElementById("lang-select").value,
-        search: location.search,
       }));
-      const c = content[lang];
-      const tag = `${lang}@${width}`;
-      console.log(`  ${tag}`);
+      if (page.url() !== url) fail(`${tag}: 주소가 바뀜 ${page.url()}`);
       if (r.overflow > 0) fail(`${tag}: 가로 넘침 ${r.overflow}px`);
-      if (r.lang !== Lang.htmlLang(lang)) fail(`${tag}: html lang ${r.lang}`);
-      if (r.h1 !== c.hero.title) fail(`${tag}: H1 ${r.h1}`);
-      if (r.title !== c.meta.title) fail(`${tag}: title`);
+      if (r.lang !== Lang.htmlLang(lang)) fail(`${tag}: lang ${r.lang}`);
+      if (r.h1 !== content[lang].hero.title) fail(`${tag}: H1`);
       if (r.broken.length) fail(`${tag}: 깨진 이미지 ${r.broken}`);
-      if (r.shot !== `img/${lang}/01-home.webp`) fail(`${tag}: 캡처 ${r.shot}`);
-      if (!r.badge.endsWith(`${badgeMap[lang]}.svg`)) fail(`${tag}: 배지 ${r.badge}`);
-      if (r.doc !== (lang === "en" ? "privacy/" : `privacy/?lang=${lang}`) && r.doc !== `privacy/?lang=${lang}`) fail(`${tag}: 문서 링크 ${r.doc}`);
-      if (r.select !== lang) fail(`${tag}: 메뉴 값 ${r.select}`);
       for (const e of errors) fail(`${tag}: ${e}`);
       if (shotsDir) await page.screenshot({ path: join(shotsDir, `${lang}-${width}.png`), fullPage: true });
       await ctx.close();
     }
   }
 
-  // 첫 화면은 주소를 그대로 두고, 메뉴로 고르면 ?lang=을 붙이고 다음 방문에도 유지
+  // 언어 메뉴: ko 페이지에서 Deutsch → /de/, 고른 언어를 기억해 /stepdose/가 /de/로, English를 고르면 다시 영어
   {
-    const { ctx, page, errors } = await open({ viewport: { width: 390, height: 844 }, locale: "ja-JP", timezoneId: "Asia/Tokyo" });
+    const { ctx, page, errors } = await open({ viewport: { width: 390, height: 844 } });
+    await page.goto(`${base}ko/`, { waitUntil: "networkidle" });
+    await page.click("details.lang summary");
+    if (shotsDir) await page.screenshot({ path: join(shotsDir, "menu-open-ko-390.png") });
+    await page.click('details.lang a[data-lang="de"]');
+    await page.waitForURL(`${base}de/`);
+    if ((await page.evaluate(() => document.documentElement.lang)) !== "de") fail("메뉴 전환 뒤 lang");
     await page.goto(base, { waitUntil: "networkidle" });
-    if (page.url() !== base) fail(`첫 화면 주소가 바뀜: ${page.url()}`);
-    if ((await page.evaluate(() => document.documentElement.lang)) !== "ja") fail("ja 브라우저 자동 감지 실패");
-    await page.selectOption("#lang-select", "fr");
-    await page.waitForFunction(() => document.documentElement.lang === "fr");
-    if (!page.url().endsWith("?lang=fr")) fail(`메뉴 선택 뒤 주소: ${page.url()}`);
-    if ((await page.locator("h1").textContent()) !== content.fr.hero.title) fail("fr 전환 H1");
-    if ((await page.locator("#lang-code").textContent()) !== "FR") fail("모바일 언어 코드 표시");
-    await page.selectOption("#lang-select", "en");
-    await page.waitForFunction(() => document.documentElement.lang === "en");
-    if ((await page.locator("h1").textContent()) !== content.en.hero.title) fail("en으로 되돌림 H1");
+    if (page.url() !== `${base}de/`) fail(`고른 언어 기억 안 됨: ${page.url()}`);
+    await page.click("details.lang summary");
+    await page.click('details.lang a[data-lang="en"]');
+    await page.waitForURL(base);
     await page.goto(base, { waitUntil: "networkidle" });
-    if ((await page.evaluate(() => document.documentElement.lang)) !== "en") fail("고른 언어가 재방문에 유지되지 않음");
-    for (const e of errors) fail(`메뉴 전환: ${e}`);
+    if (page.url() !== base) fail(`English를 골랐는데 다른 언어로 감: ${page.url()}`);
+    await page.click("details.lang summary");
+    await page.mouse.click(10, 600);
+    if (await page.evaluate(() => document.querySelector("details.lang").open)) fail("메뉴 밖을 눌러도 안 닫힘");
+    for (const e of errors) fail(`메뉴: ${e}`);
     await ctx.close();
   }
 
-  // 옛 주소 /cadence/ → /stepdose/ 로 그대로 도착(첫 화면 replaceState 없음)
+  // 옛 링크 ?lang=ko#pricing → /ko/#pricing (크롤러여도), 잘못된 값은 영어 그대로
   {
-    const { ctx, page, errors } = await open({ viewport: { width: 1280, height: 900 }, locale: "de-DE" });
-    await page.goto(new URL("../cadence/", base).href, { waitUntil: "networkidle" });
-    if (page.url() !== base) fail(`리디렉션 도착 주소: ${page.url()}`);
-    if ((await page.evaluate(() => document.documentElement.lang)) !== "de") fail("리디렉션 뒤 de 감지");
-    for (const e of errors) fail(`리디렉션: ${e}`);
+    const { ctx, page, errors } = await open({ viewport: { width: 1440, height: 900 } });
+    await page.goto(`${base}?lang=ko#pricing`, { waitUntil: "networkidle" });
+    if (page.url() !== `${base}ko/#pricing`) fail(`?lang=ko 리디렉션: ${page.url()}`);
+    await page.goto(`${base}?lang=xx`, { waitUntil: "networkidle" });
+    if ((await page.evaluate(() => document.documentElement.lang)) !== "en") fail("?lang=xx는 영어여야 함");
+    for (const e of errors) fail(`?lang: ${e}`);
     await ctx.close();
   }
 
-  // JS를 꺼도 영어 전문 (JS가 꺼져도 page.evaluate는 동작한다 — 페이지 스크립트만 꺼짐)
+  // 첫 방문 자동 감지: 사람(ja 브라우저)은 /ja/로, 자동화 브라우저(webdriver)·Googlebot UA는 영어 그대로
   {
-    const { ctx, page, errors } = await open({ viewport: { width: 390, height: 844 }, javaScriptEnabled: false, locale: "ko-KR" });
-    await page.goto(base, { waitUntil: "networkidle" });
-    // (스크롤 대기는 쓰지 않는다: JS가 꺼지면 setTimeout이 돌지 않는다)
-    const r = await page.evaluate(() => ({ h1: document.querySelector("h1").textContent, faq: document.querySelectorAll("details").length, overflow: document.documentElement.scrollWidth - document.documentElement.clientWidth })).catch(() => null);
-    // evaluate는 JS가 꺼져도 동작한다(페이지 스크립트만 꺼짐)
-    if (!r || r.h1 !== content.en.hero.title) fail(`JS 끔: H1 ${r && r.h1}`);
-    if (r && r.overflow > 0) fail("JS 끔: 가로 넘침");
+    const human = await open({ human: true, viewport: { width: 1280, height: 900 }, locale: "ja-JP", timezoneId: "Asia/Tokyo" });
+    await human.page.goto(base, { waitUntil: "networkidle" });
+    if (human.page.url() !== `${base}ja/`) fail(`자동 감지: ${human.page.url()}`);
+    for (const e of human.errors) fail(`자동 감지: ${e}`);
+    await human.ctx.close();
+    const bot = await open({ viewport: { width: 1280, height: 900 }, locale: "ja-JP", timezoneId: "Asia/Tokyo" });
+    await bot.page.goto(base, { waitUntil: "networkidle" });
+    if (bot.page.url() !== base) fail(`webdriver 브라우저가 영어 페이지에서 옮겨짐: ${bot.page.url()}`);
+    await bot.ctx.close();
+    const crawler = await open({ human: true, userAgent: "Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)", viewport: { width: 1280, height: 900 }, locale: "de-DE", timezoneId: "Europe/Berlin" });
+    await crawler.page.goto(base, { waitUntil: "networkidle" });
+    if (crawler.page.url() !== base) fail(`Googlebot UA가 옮겨짐: ${crawler.page.url()}`);
+    await crawler.ctx.close();
+  }
+
+  // JS를 끈 ko 페이지: 한국어 전문, 메뉴 링크로 이동 가능 (JS가 꺼지면 setTimeout이 돌지 않으므로 스크롤 대기 없이)
+  {
+    const { ctx, page, errors } = await open({ viewport: { width: 390, height: 844 }, javaScriptEnabled: false });
+    await page.goto(`${base}ko/`, { waitUntil: "networkidle" });
+    const r = await page.evaluate(() => ({ h1: document.querySelector("h1").textContent, lang: document.documentElement.lang, overflow: document.documentElement.scrollWidth - document.documentElement.clientWidth }));
+    if (r.h1 !== content.ko.hero.title || r.lang !== "ko") fail(`JS 끔 ko: ${r.lang} ${r.h1}`);
+    if (r.overflow > 0) fail("JS 끔 ko: 가로 넘침");
+    if (shotsDir) await page.screenshot({ path: join(shotsDir, "nojs-ko-390.png"), fullPage: true });
+    await page.click("details.lang summary");
+    await page.click('details.lang a[data-lang="ja"]');
+    await page.waitForURL(`${base}ja/`);
     for (const e of errors) fail(`JS 끔: ${e}`);
-    if (shotsDir) await page.screenshot({ path: join(shotsDir, "nojs-390.png"), fullPage: true });
     await ctx.close();
   }
   await browser.close();

@@ -8,6 +8,7 @@ window.STEPDOSE_HOME.de = {
     title: "Stepdose – GLP-1-Tracker: Dosen, Gewicht & Essen",
     description:
       "Erfasse GLP-1-Injektionen oder -Tabletten, Erinnerungen, Injektionsstellen, Gewicht, Essen und Vorrat und nimm ein Arzt-PDF mit zum Termin. Ein Tracking-Tool, keine medizinische Beratung.",
+    ogAlt: "Stepdose-App: Countdown bis zur nächsten Dosis und Gewichtsverlauf",
   },
   a11y: { skip: "Zum Inhalt springen", sections: "Abschnitte", legal: "Rechtliches" },
   nav: { features: "Funktionen", how: "So geht's", pricing: "Preise", faq: "FAQ", language: "Sprache", getApp: "App laden" },

@@ -8,6 +8,7 @@ window.STEPDOSE_HOME.es = {
     title: "Stepdose – Registro de inyecciones GLP-1: dosis, peso y comidas",
     description:
       "Registra inyecciones o pastillas GLP-1, recordatorios, zonas de inyección, peso, comidas y stock, y lleva un PDF a tu consulta. Herramienta de registro, no consejo médico.",
+    ogAlt: "Pantallas de Stepdose: cuenta atrás para la próxima dosis y tendencia de peso",
   },
   a11y: { skip: "Saltar al contenido", sections: "Secciones", legal: "Información legal" },
   nav: { features: "Funciones", how: "Cómo funciona", pricing: "Precios", faq: "Preguntas", language: "Idioma", getApp: "Descargar" },

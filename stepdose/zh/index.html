@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<!-- 생성 파일. 원본: tools/stepdose-home.template.html + stepdose/js/content/<lang>.js → node tools/build-stepdose-home.mjs. 직접 고치지 말 것. -->
+<html lang="zh-Hans">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Stepdose – GLP-1 注射记录：用药、体重与饮食</title>
+    <meta name="description" content="记录 GLP-1 注射或口服药、提醒、注射部位、体重、饮食和库存，并带上医生用 PDF 去就诊。这是记录工具，不是医疗建议。" />
+    <meta name="theme-color" content="#00B29E" />
+    <meta name="color-scheme" content="light" />
+    <meta name="apple-itunes-app" content="app-id=6790291712" />
+    <link rel="canonical" href="https://link.getcodeforge.dev/stepdose/zh/" />
+    <link rel="alternate" hreflang="ko" href="https://link.getcodeforge.dev/stepdose/ko/" />
+    <link rel="alternate" hreflang="en" href="https://link.getcodeforge.dev/stepdose/" />
+    <link rel="alternate" hreflang="ja" href="https://link.getcodeforge.dev/stepdose/ja/" />
+    <link rel="alternate" hreflang="zh-Hans" href="https://link.getcodeforge.dev/stepdose/zh/" />
+    <link rel="alternate" hreflang="es" href="https://link.getcodeforge.dev/stepdose/es/" />
+    <link rel="alternate" hreflang="de" href="https://link.getcodeforge.dev/stepdose/de/" />
+    <link rel="alternate" hreflang="fr" href="https://link.getcodeforge.dev/stepdose/fr/" />
+    <link rel="alternate" hreflang="pt" href="https://link.getcodeforge.dev/stepdose/pt/" />
+    <link rel="alternate" hreflang="it" href="https://link.getcodeforge.dev/stepdose/it/" />
+    <link rel="alternate" hreflang="x-default" href="https://link.getcodeforge.dev/stepdose/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Stepdose" />
+    <meta property="og:title" content="Stepdose — GLP-1 治疗记录，尽在一处" />
+    <meta property="og:description" content="记录 GLP-1 注射或口服药、提醒、注射部位、体重、饮食和库存，并带上医生用 PDF 去就诊。这是记录工具，不是医疗建议。" />
+    <meta property="og:url" content="https://link.getcodeforge.dev/stepdose/zh/" />
+    <meta property="og:image" content="https://link.getcodeforge.dev/stepdose/img/og-en.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Stepdose 应用界面：下次用药倒计时和体重趋势" />
+    <meta property="og:locale" content="zh_CN" />
+    <meta property="og:locale:alternate" content="ko_KR" />
+    <meta property="og:locale:alternate" content="en_US" />
+    <meta property="og:locale:alternate" content="ja_JP" />
+    <meta property="og:locale:alternate" content="es_ES" />
+    <meta property="og:locale:alternate" content="de_DE" />
+    <meta property="og:locale:alternate" content="fr_FR" />
+    <meta property="og:locale:alternate" content="pt_BR" />
+    <meta property="og:locale:alternate" content="it_IT" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Stepdose — GLP-1 治疗记录，尽在一处" />
+    <meta name="twitter:description" content="记录 GLP-1 注射或口服药、提醒、注射部位、体重、饮食和库存，并带上医生用 PDF 去就诊。这是记录工具，不是医疗建议。" />
+    <meta name="twitter:image" content="https://link.getcodeforge.dev/stepdose/img/og-en.png" />
+    <meta name="twitter:image:alt" content="Stepdose 应用界面：下次用药倒计时和体重趋势" />
+    <link rel="icon" type="image/png" sizes="32x32" href="../img/favicon-32.png" />
+    <link rel="apple-touch-icon" href="../img/apple-touch-icon.png" />
+    <link rel="stylesheet" href="../css/landing.css?v=2" />
+    <!-- 영어 루트에서는 옛 ?lang= 링크·저장된 선택·첫 방문 감지로 언어 주소로 보낸다(그리기 전에 실행). 분석·추적 스크립트 없음. -->
+    <script src="../js/lang.js?v=3"></script>
+    <script src="../js/landing.js?v=2"></script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "MobileApplication",
+        "name": "Stepdose",
+        "operatingSystem": "iOS",
+        "applicationCategory": "HealthApplication",
+        "description": "记录 GLP-1 注射或口服药、提醒、注射部位、体重、饮食和库存，并带上医生用 PDF 去就诊。这是记录工具，不是医疗建议。",
+        "url": "https://link.getcodeforge.dev/stepdose/zh/",
+        "downloadUrl": "https://apps.apple.com/app/id6790291712",
+        "image": "https://link.getcodeforge.dev/stepdose/img/app-icon-512.png",
+        "inLanguage": "zh-Hans",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "CodeForge"
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main" data-i18n="a11y.skip">跳到正文</a>
+
+    <header class="nav">
+      <div class="container nav-inner">
+        <a class="logo" href="./">
+          <img src="../img/app-icon.png" width="36" height="36" alt="" />
+          <span>Stepdose</span>
+        </a>
+        <nav class="nav-links" aria-label="页面导航" data-i18n-aria="a11y.sections">
+          <a href="#features" data-i18n="nav.features">功能</a>
+          <a href="#how" data-i18n="nav.how">使用方法</a>
+          <a href="#pricing" data-i18n="nav.pricing">价格</a>
+          <a href="#faq" data-i18n="nav.faq">常见问题</a>
+        </nav>
+        <div class="nav-actions">
+          <!-- 언어마다 주소가 따로다. 링크라 JS 없이도 동작하고, 고르면 landing.js가 선택을 기억한다. -->
+          <details class="lang">
+            <summary>
+              <img src="../img/icons/globe.svg" width="18" height="18" alt="" />
+              <span class="sr-only" data-i18n="nav.language">语言</span>
+              <span class="lang-name">简体中文</span>
+              <span class="lang-code" aria-hidden="true">ZH</span>
+              <img class="lang-down" src="../img/icons/down.svg" width="16" height="16" alt="" />
+            </summary>
+            <ul class="lang-list">
+              <li><a href="../ko/" hreflang="ko" lang="ko" data-lang="ko">한국어</a></li>
+              <li><a href="../" hreflang="en" lang="en" data-lang="en">English</a></li>
+              <li><a href="../ja/" hreflang="ja" lang="ja" data-lang="ja">日本語</a></li>
+              <li><a href="./" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh" aria-current="page">简体中文</a></li>
+              <li><a href="../es/" hreflang="es" lang="es" data-lang="es">Español</a></li>
+              <li><a href="../de/" hreflang="de" lang="de" data-lang="de">Deutsch</a></li>
+              <li><a href="../fr/" hreflang="fr" lang="fr" data-lang="fr">Français</a></li>
+              <li><a href="../pt/" hreflang="pt" lang="pt" data-lang="pt">Português</a></li>
+              <li><a href="../it/" hreflang="it" lang="it" data-lang="it">Italiano</a></li>
+            </ul>
+          </details>
+          <a class="btn" href="https://apps.apple.com/app/id6790291712" data-i18n="nav.getApp">获取应用</a>
+        </div>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero">
+        <div class="container hero-inner">
+          <div class="hero-copy">
+            <p class="pill pill-white" data-i18n="hero.eyebrow">GLP-1 注射与口服药记录</p>
+            <h1 class="hero-title" data-i18n="hero.title">GLP-1 治疗记录，
+尽在一处</h1>
+            <p class="hero-sub" data-i18n="hero.sub">注射或口服药、增量计划、体重、饮食和库存都在一处记录，下一步该做什么不再错过。</p>
+            <div class="badge-row">
+              <a class="store-badge" href="https://apps.apple.com/app/id6790291712">
+                <img src="../img/badges/zh-cn.svg" width="120" height="40" alt="在 App Store 下载" data-i18n-alt="hero.badgeAlt" />
+              </a>
+              <p class="hero-meta" data-i18n="hero.playLine">Android：即将登陆 Google Play</p>
+            </div>
+            <p class="hero-meta" data-i18n="hero.note">免费开始 · 适用于 iPhone · 9 种语言</p>
+          </div>
+          <div class="hero-devices">
+            <figure class="device">
+              <img
+                src="../img/zh/01-home.webp"
+                srcset="../img/zh/01-home-320.webp 320w, ../img/zh/01-home.webp 640w"
+                sizes="240px"
+                width="640"
+                height="1392"
+                alt="首页：距下次注射还有 4 天，本周记录与提醒"
+                data-i18n-alt="features.items.0.alt"
+                fetchpriority="high"
+              />
+            </figure>
+            <figure class="device device-offset">
+              <img
+                src="../img/zh/03-weight.webp"
+                srcset="../img/zh/03-weight-320.webp 320w, ../img/zh/03-weight.webp 640w"
+                sizes="240px"
+                width="640"
+                height="1392"
+                alt="体重界面：标出保持范围的趋势图"
+                data-i18n-alt="features.items.2.alt"
+              />
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <div class="facts">
+        <ul class="container facts-list">
+          <li><span class="check"><img src="../img/icons/check.svg" width="20" height="20" alt="" /></span><span data-i18n="facts.0">绝不更改你的剂量</span></li>
+          <li><span class="check"><img src="../img/icons/check.svg" width="20" height="20" alt="" /></span><span data-i18n="facts.1">记录默认只保存在设备上</span></li>
+          <li><span class="check"><img src="../img/icons/check.svg" width="20" height="20" alt="" /></span><span data-i18n="facts.2">无需注册即可开始</span></li>
+          <li><span class="check"><img src="../img/icons/check.svg" width="20" height="20" alt="" /></span><span data-i18n="facts.3">支持 9 种语言</span></li>
+        </ul>
+      </div>
+
+      <section class="section section-gray" aria-labelledby="uc-title">
+        <div class="container">
+          <h2 class="section-title" id="uc-title" data-i18n="useCases.title">为两次用药之间的日子而设计</h2>
+          <ul class="cards">
+            <li class="card"><span class="icon-circle"><img src="../img/icons/cal.svg" width="24" height="24" alt="" /></span><span data-i18n="useCases.items.0">下次注射是星期几来着？</span></li>
+            <li class="card"><span class="icon-circle"><img src="../img/icons/target.svg" width="24" height="24" alt="" /></span><span data-i18n="useCases.items.1">上周打在哪个部位了？</span></li>
+            <li class="card"><span class="icon-circle"><img src="../img/icons/drop.svg" width="24" height="24" alt="" /></span><span data-i18n="useCases.items.2">今天蛋白质和水分够了吗？</span></li>
+            <li class="card"><span class="icon-circle"><img src="../img/icons/doc.svg" width="24" height="24" alt="" /></span><span data-i18n="useCases.items.3">下次就诊要问什么？</span></li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="section" id="how" aria-labelledby="how-title">
+        <div class="container">
+          <h2 class="section-title" id="how-title" data-i18n="how.title">三步即可开始</h2>
+          <ol class="steps">
+            <li class="step">
+              <span class="step-num" aria-hidden="true">1</span>
+              <div class="step-copy">
+                <h3 data-i18n="how.steps.0.title">添加药物</h3>
+                <p data-i18n="how.steps.0.body">选择你的药物、当前剂量和用药日。列表里没有？可以自己添加。</p>
+              </div>
+            </li>
+            <li class="step">
+              <span class="step-num" aria-hidden="true">2</span>
+              <div class="step-copy">
+                <h3 data-i18n="how.steps.1.title">随时记录</h3>
+                <p data-i18n="how.steps.1.body">注射或口服药、体重、饮食和身体感受，轻点几下即可。</p>
+              </div>
+            </li>
+            <li class="step">
+              <span class="step-num" aria-hidden="true">3</span>
+              <div class="step-copy">
+                <h3 data-i18n="how.steps.2.title">带去就诊</h3>
+                <p data-i18n="how.steps.2.body">把想问的问题集中在一处，并分享医生用 PDF 报告。</p>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="section features" id="features" aria-labelledby="features-title">
+        <div class="container">
+          <h2 class="section-title" id="features-title" data-i18n="features.title">治疗记录所需，尽在一个应用</h2>
+
+          <div class="feature">
+            <div class="feature-copy">
+              <h3 data-i18n="features.items.0.title">离下次注射还有几天</h3>
+              <p data-i18n="features.items.0.body">下次用药倒计时、提醒，以及每次计划增量前的预告。Stepdose 绝不更改你的剂量。</p>
+            </div>
+            <figure class="device device-lg">
+              <img src="../img/zh/01-home.webp" srcset="../img/zh/01-home-320.webp 320w, ../img/zh/01-home.webp 640w" sizes="284px" width="640" height="1392" loading="lazy" decoding="async" alt="首页：距下次注射还有 4 天，本周记录与提醒" data-i18n-alt="features.items.0.alt" />
+            </figure>
+          </div>
+
+          <div class="feature feature-reverse">
+            <div class="feature-copy">
+              <h3 data-i18n="features.items.1.title">记录注射只需几秒</h3>
+              <p data-i18n="features.items.1.body">注射或口服片剂、跳过的用药，以及记住上周部位的部位轮换。</p>
+            </div>
+            <figure class="device device-lg">
+              <img src="../img/zh/02-dose.webp" srcset="../img/zh/02-dose-320.webp 320w, ../img/zh/02-dose.webp 640w" sizes="284px" width="640" height="1392" loading="lazy" decoding="async" alt="注射记录界面：标出上周部位和下次部位的人体图" data-i18n-alt="features.items.1.alt" />
+            </figure>
+          </div>
+
+          <div class="feature">
+            <div class="feature-copy">
+              <h3 data-i18n="features.items.2.title">体重趋势一目了然</h3>
+              <p data-i18n="features.items.2.body">清晰的趋势图，可设定减重目标或保持范围。</p>
+            </div>
+            <figure class="device device-lg">
+              <img src="../img/zh/03-weight.webp" srcset="../img/zh/03-weight-320.webp 320w, ../img/zh/03-weight.webp 640w" sizes="284px" width="640" height="1392" loading="lazy" decoding="async" alt="体重界面：标出保持范围的趋势图" data-i18n-alt="features.items.2.alt" />
+            </figure>
+          </div>
+
+          <div class="feature feature-reverse">
+            <div class="feature-copy">
+              <h3 data-i18n="features.items.3.title">膳食纤维、水分、饮食每天记录</h3>
+              <p data-i18n="features.items.3.body">每天的蛋白质、膳食纤维和水分附参考范围，还有快速饮食记录和常吃食物。</p>
+              <p class="premium-line">
+                <span class="pill" data-i18n="features.premiumTag">高级版</span>
+                <span data-i18n="features.items.3.premium">拍照估算热量与三大营养素（每天20张）</span>
+              </p>
+            </div>
+            <figure class="device device-lg">
+              <img src="../img/zh/04-food.webp" srcset="../img/zh/04-food-320.webp 320w, ../img/zh/04-food.webp 640w" sizes="284px" width="640" height="1392" loading="lazy" decoding="async" alt="饮食界面：今天的水分、膳食纤维、饮食与常吃食物" data-i18n-alt="features.items.3.alt" />
+            </figure>
+          </div>
+
+          <div class="feature">
+            <div class="feature-copy">
+              <h3 data-i18n="features.items.4.title">下次就诊提前准备好</h3>
+              <p data-i18n="features.items.4.body">记下就诊时想问的问题，并生成医生用 PDF 报告。免费 3 次，高级版无限次。</p>
+            </div>
+            <figure class="device device-lg">
+              <img src="../img/zh/05-visit.webp" srcset="../img/zh/05-visit-320.webp 320w, ../img/zh/05-visit.webp 640w" sizes="284px" width="640" height="1392" loading="lazy" decoding="async" alt="就诊准备界面：最近 4 周摘要与想问的问题" data-i18n-alt="features.items.4.alt" />
+            </figure>
+          </div>
+
+          <div class="more">
+            <h3 class="more-title" data-i18n="more.title">更多功能</h3>
+            <ul class="more-grid">
+              <li class="more-card">
+                <div class="more-head"><span class="icon-circle icon-sm"><img src="../img/icons/steps.svg" width="20" height="20" alt="" /></span><h4 data-i18n="more.items.0.title">药物水平曲线（估算）</h4></div>
+                <p data-i18n="more.items.0.body">查看各次用药如何叠加的参考视图（仅为估算）。</p>
+              </li>
+              <li class="more-card">
+                <div class="more-head"><span class="icon-circle icon-sm"><img src="../img/icons/pen.svg" width="20" height="20" alt="" /></span><h4 data-i18n="more.items.1.title">库存</h4></div>
+                <p data-i18n="more.items.1.body">笔和剩余用药次数。</p>
+              </li>
+              <li class="more-card">
+                <div class="more-head"><span class="icon-circle icon-sm"><img src="../img/icons/pulse.svg" width="20" height="20" alt="" /></span><h4 data-i18n="more.items.2.title">症状</h4></div>
+                <p data-i18n="more.items.2.body">记录感受和严重程度。</p>
+              </li>
+              <li class="more-card">
+                <div class="more-head"><span class="icon-circle icon-sm"><img src="../img/icons/spark.svg" width="20" height="20" alt="" /></span><h4 data-i18n="more.items.3.title">学习</h4></div>
+                <p data-i18n="more.items.3.body">部位轮换、常见副作用和增量计划的简短指南。</p>
+              </li>
+              <li class="more-card">
+                <div class="more-head"><span class="icon-circle icon-sm"><img src="../img/icons/home.svg" width="20" height="20" alt="" /></span><h4 data-i18n="more.items.4.title">小组件</h4><span class="pill" data-i18n="features.premiumTag">高级版</span></div>
+                <p data-i18n="more.items.4.body">在主屏幕和锁定屏幕查看下次用药。</p>
+              </li>
+              <li class="more-card">
+                <div class="more-head"><span class="icon-circle icon-sm"><img src="../img/icons/scale.svg" width="20" height="20" alt="" /></span><h4 data-i18n="more.items.5.title">Apple 健康</h4><span class="pill" data-i18n="features.premiumTag">高级版</span></div>
+                <p data-i18n="more.items.5.body">读取体重、步数、睡眠等数据，用于你的报告。</p>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-brand" aria-labelledby="safety-title">
+        <div class="container safety">
+          <div class="safety-col">
+            <h2 class="section-title title-left" id="safety-title" data-i18n="safety.title">记录辅助工具，
+不能代替医生</h2>
+            <div class="callout" role="note">
+              <img src="../img/icons/clock.svg" width="16" height="16" alt="" />
+              <div>
+                <p class="callout-title" data-i18n="safety.calloutTitle">不是医疗建议</p>
+                <p data-i18n="safety.callout">Stepdose 不提供诊断、治疗或处方。应用中的增量步骤是根据药品说明书给出的示例，药物水平曲线是估算值。更改剂量前，请务必遵从处方医生的指示并咨询医疗专业人员。</p>
+              </div>
+            </div>
+          </div>
+          <div class="privacy-col">
+            <h3 class="privacy-title" data-i18n="privacy.title">你的记录，由你做主</h3>
+            <ul class="privacy-list">
+              <li><img src="../img/icons/shield.svg" width="22" height="22" alt="" /><span data-i18n="privacy.items.0">记录默认只保存在你的设备上。</span></li>
+              <li><img src="../img/icons/shield.svg" width="22" height="22" alt="" /><span data-i18n="privacy.items.1">云同步为可选功能，需要登录。</span></li>
+              <li><img src="../img/icons/shield.svg" width="22" height="22" alt="" /><span data-i18n="privacy.items.2">你选择分析的餐食照片仅用于估算，不会保存在我们的服务器上。</span></li>
+              <li><img src="../img/icons/shield.svg" width="22" height="22" alt="" /><span data-i18n="privacy.items.3">我们不会出售你的健康数据。</span></li>
+              <li><img src="../img/icons/shield.svg" width="22" height="22" alt="" /><span data-i18n="privacy.items.4">Stepdose 与任何制药公司均无关联。</span></li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-gray" id="pricing" aria-labelledby="pricing-title">
+        <div class="container">
+          <h2 class="section-title" id="pricing-title" data-i18n="pricing.title">免费开始</h2>
+          <p class="section-sub" data-i18n="pricing.sub">免费记录日常用药。升级高级版可查看完整记录、洞察等。</p>
+          <div class="plans">
+            <div class="plan">
+              <h3 class="plan-name" data-i18n="pricing.free.name">免费</h3>
+              <p class="plan-price" data-i18n="pricing.free.price">US$0</p>
+              <hr />
+              <ul class="benefits">
+                <li data-i18n="pricing.free.items.0">用药记录、提醒和部位轮换</li>
+                <li data-i18n="pricing.free.items.1">药物水平曲线和换药</li>
+                <li data-i18n="pricing.free.items.2">体重、饮食、症状和库存</li>
+                <li data-i18n="pricing.free.items.3">学习指南</li>
+                <li data-i18n="pricing.free.items.4">3 次医生用 PDF 报告</li>
+              </ul>
+            </div>
+            <div class="plan plan-premium">
+              <h3 class="plan-name" data-i18n="pricing.premium.name">高级版</h3>
+              <div class="price-line">
+                <p class="plan-price"><span aria-hidden="true" data-i18n="pricing.premium.price">US$4.99/月</span><span class="sr-only" data-i18n="pricing.premium.priceSr">每月 US$4.99</span></p>
+                <p class="plan-alt"><span aria-hidden="true" data-i18n="pricing.premium.alt">或 US$25.99/年</span><span class="sr-only" data-i18n="pricing.premium.altSr">或每年 US$25.99</span></p>
+              </div>
+              <p class="pill" data-i18n="pricing.premium.trial">年度方案 · 新订阅用户可免费试用 7 天</p>
+              <hr />
+              <p class="plan-lead" data-i18n="pricing.premium.lead">包含免费版全部功能，另有</p>
+              <ul class="benefits">
+                <li data-i18n="pricing.premium.items.0">完整记录与趋势</li>
+                <li data-i18n="pricing.premium.items.1">增量洞察与记录规律</li>
+                <li data-i18n="pricing.premium.items.2">无限次医生用 PDF 报告</li>
+                <li data-i18n="pricing.premium.items.3">Apple 健康同步</li>
+                <li data-i18n="pricing.premium.items.4">拍照估算热量与三大营养素（每天20张）</li>
+                <li data-i18n="pricing.premium.items.5">主屏幕与锁定屏幕小组件</li>
+              </ul>
+            </div>
+          </div>
+          <p class="notice" data-i18n="pricing.notice">价格因地区而异，以 App Store 显示的价格为准。费用将从你的 Apple 账户扣除。除非在当前订阅期结束前至少 24 小时取消，否则订阅将自动续订。你可以随时在 App Store 账户设置中管理或取消订阅。</p>
+        </div>
+      </section>
+
+      <section class="section" id="faq" aria-labelledby="faq-title">
+        <div class="container">
+          <h2 class="section-title title-left" id="faq-title" data-i18n="faq.title">常见问题</h2>
+          <div class="faq">
+            <div class="faq-col">
+              <details class="faq-item" open>
+                <summary data-i18n="faq.items.0.q">Stepdose 是医疗建议吗？它会更改我的剂量吗？</summary>
+                <p data-i18n="faq.items.0.a">不是。Stepdose 是记录工具。它会提醒你既定的计划，但绝不更改你的剂量。任何更改前请咨询医疗专业人员。</p>
+              </details>
+              <details class="faq-item" open>
+                <summary data-i18n="faq.items.1.q">可以记录哪些药物？</summary>
+                <p data-i18n="faq.items.1.a">司美格鲁肽、替尔泊肽、利拉鲁肽、度拉糖肽和艾塞那肽，注射或口服片剂均可，也可以自己添加。Stepdose 与任何制药公司均无关联。</p>
+              </details>
+              <details class="faq-item">
+                <summary data-i18n="faq.items.2.q">需要注册账户吗？</summary>
+                <p data-i18n="faq.items.2.a">不需要。可以以访客身份继续使用。使用 Apple 或 Google 登录是可选的，只用于开启云同步。</p>
+              </details>
+            </div>
+            <div class="faq-col">
+              <details class="faq-item">
+                <summary data-i18n="faq.items.3.q">我的数据保存在哪里？</summary>
+                <p data-i18n="faq.items.3.a">默认保存在你的设备上。登录后，你的记录会同步到云端。我们不会出售你的健康数据。</p>
+              </details>
+              <details class="faq-item">
+                <summary data-i18n="faq.items.4.q">有 Android 版本吗？</summary>
+                <p data-i18n="faq.items.4.a">Stepdose 即将登陆 Google Play。目前可在 iPhone 上使用。</p>
+              </details>
+              <details class="faq-item">
+                <summary data-i18n="faq.items.5.q">如何取消订阅或删除账户？</summary>
+                <p data-i18n="faq.items.5.a">可随时在 App Store 账户设置中取消订阅。如需删除账户和已同步的数据，请参阅“删除账户”页面。</p>
+              </details>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="cta" aria-labelledby="cta-title">
+        <div class="container cta-inner">
+          <img class="cta-icon" src="../img/app-icon.png" width="80" height="80" alt="" loading="lazy" />
+          <h2 class="cta-title" id="cta-title" data-i18n="cta.title">GLP-1 治疗记录，
+尽在一处</h2>
+          <p class="cta-sub" data-i18n="cta.sub">在 iPhone 上免费开始。</p>
+          <a class="cta-link" href="https://apps.apple.com/app/id6790291712" data-i18n="cta.link">在 App Store 下载 →</a>
+          <p class="cta-play" data-i18n="cta.play">即将登陆 Google Play</p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-row">
+          <div class="footer-brand">
+            <img src="../img/app-icon.png" width="28" height="28" alt="" loading="lazy" />
+            <span class="footer-name">Stepdose</span>
+            <span class="footer-copy" data-i18n="footer.copy">© 2026 CodeForge</span>
+          </div>
+          <nav class="footer-links" aria-label="法律信息" data-i18n-aria="a11y.legal">
+            <a href="../privacy/?lang=zh" data-i18n="footer.privacy">隐私政策</a>
+            <a href="../term/?lang=zh" data-i18n="footer.terms">使用条款</a>
+            <a href="../support/?lang=zh" data-i18n="footer.support">支持</a>
+            <a href="../delete/?lang=zh" data-i18n="footer.delete">删除账户</a>
+            <a href="mailto:admin@getcodeforge.dev">admin@getcodeforge.dev</a>
+          </nav>
+        </div>
+        <hr />
+        <p class="disclaimer" data-i18n="footer.disclaimer">Stepdose 是记录工具，不是医疗建议。</p>
+        <p class="trademark" data-i18n="footer.trademark">Apple, the Apple logo, and App Store are trademarks of Apple Inc., registered in the U.S. and other countries. Google Play and the Google Play logo are trademarks of Google LLC.</p>
+      </div>
+    </footer>
+  </body>
+</html>

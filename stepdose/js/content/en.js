@@ -1,12 +1,13 @@
 // Stepdose 홈페이지 문구 — English(정본). index.html의 정적 영어와 같아야 한다(tests/stepdose-landing.mjs가 검사).
 // 기준: 설계 문서 §4(en 전문), 스토어 이미지 문구(header·shots).
-// "\n"은 CSS white-space: pre-line으로 줄바꿈된다. 문구는 textContent로만 넣는다(HTML 금지).
+// "\n"은 CSS white-space: pre-line으로 줄바꿈된다. 문구는 tools/build-stepdose-home.mjs가 이스케이프해 언어별 정적 페이지로 만든다(HTML 금지). 고친 뒤 빌드할 것.
 window.STEPDOSE_HOME = window.STEPDOSE_HOME || {};
 window.STEPDOSE_HOME.en = {
   meta: {
     title: "Stepdose – GLP-1 Shot Tracker: Doses, Weight & Food",
     description:
       "Log GLP-1 shots or pills, reminders, injection sites, weight, food and supplies, and bring a doctor PDF to visits. A tracking tool, not medical advice.",
+    ogAlt: "Stepdose app screens: next dose countdown and weight trend",
   },
   a11y: { skip: "Skip to content", sections: "Sections", legal: "Legal" },
   nav: { features: "Features", how: "How it works", pricing: "Pricing", faq: "FAQ", language: "Language", getApp: "Get the app" },
