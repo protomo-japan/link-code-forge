@@ -1,12 +1,12 @@
-window.CADENCE_LEGAL = window.CADENCE_LEGAL || {};
-window.CADENCE_LEGAL.support = {
+window.STEPDOSE_LEGAL = window.STEPDOSE_LEGAL || {};
+window.STEPDOSE_LEGAL.support = {
   ko: {
-    pageTitle: "고객 지원 — Cadence",
+    pageTitle: "고객 지원 — Stepdose",
     docLabel: "고객 지원",
     navLabel: "고객 지원",
     html: `
-      <h1>케이던스 고객 지원</h1>
-      <p class="intro"><strong>케이던스(Cadence)</strong>는 GLP-1 약물의 투여를 기록하고, 증량 일정을 따라가며, 증상과 체중을 남기고, 진료 시 공유할 리포트를 만들 수 있는 <strong>기록 도구</strong>입니다. 이용 중 궁금한 점이나 문제가 있으면 언제든 문의해 주세요.</p>
+      <h1>Stepdose 고객 지원</h1>
+      <p class="intro"><strong>Stepdose</strong>는 GLP-1 약물의 투여를 기록하고, 증량 일정을 따라가며, 증상과 체중을 남기고, 진료 시 공유할 리포트를 만들 수 있는 <strong>기록 도구</strong>입니다. 이용 중 궁금한 점이나 문제가 있으면 언제든 문의해 주세요.</p>
       <p class="notice"><strong>의학적 조언이 아닙니다.</strong> 앱이 보여주는 증량 제안과 추정 곡선은 참고용이며, 용량 변경을 포함한 모든 의학적 결정은 반드시 의료진과 상의하세요.</p>
       <hr class="divider" />
       <h2>문의하기</h2>
@@ -18,7 +18,7 @@ window.CADENCE_LEGAL.support = {
       <p class="note">문의 시 사용 중인 기기(예: iPhone 15, Galaxy S24)와 OS 버전, 문제 상황을 함께 적어주시면 더 빠른 해결에 도움이 됩니다. <strong>건강 관련 개인 기록은 문의 메일에 포함하지 않으셔도 됩니다.</strong></p>
       <h2>자주 묻는 질문</h2>
       <h3>앱이 제 용량을 바꾸나요?</h3>
-      <p>아니요. 케이던스는 <strong>용량을 자동으로 바꾸지 않습니다.</strong> 앱에 표시되는 증량 사다리는 공개된 표준 일정을 근거로 한 예시이며, 실제 용량 변경은 반드시 의료진과 확인하셔야 합니다.</p>
+      <p>아니요. Stepdose는 <strong>용량을 자동으로 바꾸지 않습니다.</strong> 앱에 표시되는 증량 사다리는 공개된 표준 일정을 근거로 한 예시이며, 실제 용량 변경은 반드시 의료진과 확인하셔야 합니다.</p>
       <h3>알림이 오지 않아요.</h3>
       <p>복용·증량 알림은 기기 운영체제(iOS/Android)의 로컬 알림 기능에 의존합니다. 다음을 확인해 주세요.</p>
       <ul>
@@ -29,11 +29,13 @@ window.CADENCE_LEGAL.support = {
       </ul>
       <p><strong>중요한 복약 일정은 별도의 수단으로도 관리해 주세요.</strong> 회사는 알림의 적시성을 보장하지 않습니다.</p>
       <h3>기록한 데이터는 어디에 저장되나요?</h3>
-      <p>모든 기록은 기본적으로 <strong>기기 내부에 저장</strong>됩니다. 로그인하지 않고 <strong>게스트로 사용하면 데이터가 서버로 전송되지 않습니다.</strong> Apple·Google·이메일로 로그인하면 여러 기기 간 클라우드 동기화가 켜집니다.</p>
+      <p>모든 기록은 기본적으로 <strong>기기 내부에 저장</strong>됩니다. 로그인하지 않고 <strong>게스트로 사용하면 데이터가 서버로 전송되지 않습니다.</strong> Google 또는 Apple로 로그인하면 여러 기기 간 클라우드 동기화가 켜집니다.</p>
       <h3>기기를 두 대 쓰는데 기록이 덮어써졌어요.</h3>
       <p>동기화 충돌은 <strong>마지막 쓰기 우선(last-write-wins)</strong> 방식으로 해결됩니다. 같은 항목을 두 기기에서 각각 수정하면 나중에 저장된 값이 남습니다. 중요한 기록은 리포트 내보내기로 별도 보관하시길 권장합니다.</p>
       <h3>앱을 지우면 기록이 사라지나요?</h3>
       <p>앱을 삭제하면 기기에 저장된 데이터도 함께 삭제됩니다. 로그인해서 동기화를 사용 중이었다면 같은 계정으로 다시 로그인해 복원할 수 있습니다. 게스트로 사용 중이었다면 복원할 수 없으니, 미리 리포트를 내보내 두세요.</p>
+      <h3>계정이나 데이터를 지우려면 어떻게 하나요?</h3>
+      <p>앱에서 오른쪽 위 사람 아이콘 › <strong>개인정보 및 데이터</strong> › <strong>계정 삭제</strong>를 누르면 바로 삭제됩니다. 앱이 없어도 이메일로 삭제를 요청할 수 있으며, 계정은 유지하고 일부 기록만 지울 수도 있습니다. 자세한 방법과 보관되는 데이터는 <a href="../delete/" data-keep-lang>계정·데이터 삭제</a> 안내를 확인해 주세요.</p>
       <h3>의료진에게 기록을 어떻게 전달하나요?</h3>
       <p>앱 내 <strong>의사용 내보내기</strong> 기능으로 지정한 기간의 투여·체중·증상 기록을 PDF 리포트로 만들어 인쇄하거나 공유할 수 있습니다.</p>
       <h3>Apple 건강 / Health Connect 연동은 필수인가요?</h3>
@@ -53,18 +55,19 @@ window.CADENCE_LEGAL.support = {
       <p>한국어·영어·일본어·중국어·스페인어를 지원하며, 기기 언어에 따라 자동으로 선택됩니다.</p>
       <h2>관련 문서</h2>
       <ul>
-        <li><a href="../term/index.html">이용약관</a></li>
-        <li><a href="../privacy/index.html">개인정보 처리방침</a></li>
+        <li><a href="../term/" data-keep-lang>이용약관</a></li>
+        <li><a href="../privacy/" data-keep-lang>개인정보 처리방침</a></li>
+        <li><a href="../delete/" data-keep-lang>계정·데이터 삭제</a></li>
       </ul>
     `,
   },
   en: {
-    pageTitle: "Support — Cadence",
+    pageTitle: "Support — Stepdose",
     docLabel: "Support",
     navLabel: "Support",
     html: `
-      <h1>Cadence Support</h1>
-      <p class="intro"><strong>Cadence</strong> is a <strong>logging tool</strong> for GLP-1 medications: log your doses, follow your titration schedule, record symptoms and weight, and export a report to share at appointments. If you have any questions or run into an issue, feel free to reach out.</p>
+      <h1>Stepdose Support</h1>
+      <p class="intro"><strong>Stepdose</strong> is a <strong>logging tool</strong> for GLP-1 medications: log your doses, follow your titration schedule, record symptoms and weight, and export a report to share at appointments. If you have any questions or run into an issue, feel free to reach out.</p>
       <p class="notice"><strong>Not medical advice.</strong> The escalation suggestions and estimated curves shown in the app are for reference only. Always consult your healthcare provider for any medical decision, including dose changes.</p>
       <hr class="divider" />
       <h2>Contact us</h2>
@@ -76,7 +79,7 @@ window.CADENCE_LEGAL.support = {
       <p class="note">Including your device (e.g., iPhone 15, Galaxy S24), OS version, and a description of the problem helps us resolve it faster. <strong>You do not need to include personal health records in your email.</strong></p>
       <h2>Frequently asked questions</h2>
       <h3>Does the app change my dose?</h3>
-      <p>No. Cadence <strong>never changes your dose automatically.</strong> The titration ladder shown in the app is an example based on published standard schedules, and any actual dose change must be confirmed with your healthcare provider.</p>
+      <p>No. Stepdose <strong>never changes your dose automatically.</strong> The titration ladder shown in the app is an example based on published standard schedules, and any actual dose change must be confirmed with your healthcare provider.</p>
       <h3>I'm not receiving notifications.</h3>
       <p>Dose and escalation reminders rely on your device's local notification features (iOS/Android). Please check that:</p>
       <ul>
@@ -87,11 +90,13 @@ window.CADENCE_LEGAL.support = {
       </ul>
       <p><strong>Please manage important medication schedules through other means as well.</strong> We cannot guarantee the timeliness of notifications.</p>
       <h3>Where is my logged data stored?</h3>
-      <p>All records are stored <strong>on your device</strong> by default. If you use the app <strong>as a guest without signing in, your data is never sent to our servers.</strong> Signing in with Apple, Google, or email enables cloud sync across your devices.</p>
+      <p>All records are stored <strong>on your device</strong> by default. If you use the app <strong>as a guest without signing in, your data is never sent to our servers.</strong> Signing in with Google or Apple enables cloud sync across your devices.</p>
       <h3>I use two devices and a record got overwritten.</h3>
       <p>Sync conflicts are resolved on a <strong>last-write-wins</strong> basis. If the same item is edited on two devices, the most recently saved value wins. We recommend exporting a report to keep important records separately.</p>
       <h3>If I delete the app, do I lose my records?</h3>
       <p>Deleting the app also deletes the data stored on your device. If you were signed in with sync enabled, you can restore by signing in again with the same account. If you were using the app as a guest, the data cannot be restored — so export a report in advance.</p>
+      <h3>How do I delete my account or data?</h3>
+      <p>In the app, tap the person icon at the top right › <strong>Privacy &amp; data</strong> › <strong>Delete account</strong>. You can also request deletion by email without the app, or delete only some records and keep your account. See <a href="../delete/" data-keep-lang>Account &amp; data deletion</a> for the steps and what we keep.</p>
       <h3>How do I share records with my healthcare provider?</h3>
       <p>Use the in-app <strong>provider export</strong> feature to generate a printable PDF report of your doses, weight, and symptoms for a selected period, then print or share it.</p>
       <h3>Is Apple Health / Health Connect integration required?</h3>
@@ -111,18 +116,19 @@ window.CADENCE_LEGAL.support = {
       <p>Korean, English, Japanese, Chinese, and Spanish, selected automatically based on your device language.</p>
       <h2>Related documents</h2>
       <ul>
-        <li><a href="../term/index.html">Terms of Service</a></li>
-        <li><a href="../privacy/index.html">Privacy Policy</a></li>
+        <li><a href="../term/" data-keep-lang>Terms of Service</a></li>
+        <li><a href="../privacy/" data-keep-lang>Privacy Policy</a></li>
+        <li><a href="../delete/" data-keep-lang>Account &amp; data deletion</a></li>
       </ul>
     `,
   },
   ja: {
-    pageTitle: "サポート — Cadence",
+    pageTitle: "サポート — Stepdose",
     docLabel: "サポート",
     navLabel: "サポート",
     html: `
-      <h1>ケイデンス サポート</h1>
-      <p class="intro"><strong>ケイデンス（Cadence）</strong>は、GLP-1薬剤の投与を記録し、増量スケジュールを追い、症状と体重を残し、受診時に共有できるレポートを作成するための<strong>記録ツール</strong>です。ご不明な点や問題がありましたら、お気軽にお問い合わせください。</p>
+      <h1>Stepdose サポート</h1>
+      <p class="intro"><strong>Stepdose</strong>は、GLP-1薬剤の投与を記録し、増量スケジュールを追い、症状と体重を残し、受診時に共有できるレポートを作成するための<strong>記録ツール</strong>です。ご不明な点や問題がありましたら、お気軽にお問い合わせください。</p>
       <p class="notice"><strong>医学的助言ではありません。</strong> アプリが示す増量の提案や推定カーブは参考情報です。用量変更を含むすべての医学的判断は、必ず医療従事者にご相談ください。</p>
       <hr class="divider" />
       <h2>お問い合わせ</h2>
@@ -134,7 +140,7 @@ window.CADENCE_LEGAL.support = {
       <p class="note">ご使用の端末（例: iPhone 15、Galaxy S24）、OSバージョン、問題の状況を添えていただくと、より迅速な解決に役立ちます。<strong>健康に関する個人の記録をお問い合わせメールに含める必要はありません。</strong></p>
       <h2>よくある質問</h2>
       <h3>アプリが用量を変更しますか？</h3>
-      <p>いいえ。ケイデンスが<strong>用量を自動的に変更することはありません。</strong> アプリに表示される増量ラダーは公開された標準スケジュールに基づく例であり、実際の用量変更は必ず医療従事者にご確認ください。</p>
+      <p>いいえ。Stepdoseが<strong>用量を自動的に変更することはありません。</strong> アプリに表示される増量ラダーは公開された標準スケジュールに基づく例であり、実際の用量変更は必ず医療従事者にご確認ください。</p>
       <h3>通知が届きません。</h3>
       <p>投与・増量の通知は端末OS（iOS/Android）のローカル通知機能に依存します。次の点をご確認ください。</p>
       <ul>
@@ -145,11 +151,13 @@ window.CADENCE_LEGAL.support = {
       </ul>
       <p><strong>重要な服薬スケジュールは別手段でも管理してください。</strong> 当社は通知の適時性を保証しません。</p>
       <h3>記録したデータはどこに保存されますか？</h3>
-      <p>すべての記録は既定で<strong>端末内に保存</strong>されます。ログインせずに<strong>ゲストとして使用する場合、データがサーバーへ送信されることはありません。</strong> Apple・Google・メールでログインすると、複数端末間のクラウド同期が有効になります。</p>
+      <p>すべての記録は既定で<strong>端末内に保存</strong>されます。ログインせずに<strong>ゲストとして使用する場合、データがサーバーへ送信されることはありません。</strong> GoogleまたはAppleでログインすると、複数端末間のクラウド同期が有効になります。</p>
       <h3>端末を2台使っていますが、記録が上書きされました。</h3>
       <p>同期の競合は<strong>最終書き込み優先（last-write-wins）</strong>で解決されます。同じ項目を2台の端末でそれぞれ編集すると、後から保存された値が残ります。重要な記録はレポート書き出しで別途保管することをおすすめします。</p>
       <h3>アプリを削除すると記録は消えますか？</h3>
       <p>アプリを削除すると端末内のデータも削除されます。ログインして同期を利用していた場合は、同じアカウントで再ログインすると復元できます。ゲストで使用していた場合は復元できませんので、事前にレポートを書き出しておいてください。</p>
+      <h3>アカウントやデータを削除するには？</h3>
+      <p>アプリ右上の人物アイコン › <strong>プライバシーとデータ</strong> › <strong>アカウント削除</strong>から削除できます。アプリがなくてもメールで削除を依頼でき、アカウントを残して一部の記録だけを削除することもできます。手順と保持されるデータは<a href="../delete/" data-keep-lang>アカウントとデータの削除</a>をご覧ください。</p>
       <h3>医療従事者へ記録をどう渡せばよいですか？</h3>
       <p>アプリ内の<strong>医療従事者向け書き出し</strong>機能で、指定期間の投与・体重・症状の記録をPDFレポートとして作成し、印刷または共有できます。</p>
       <h3>Appleヘルスケア / Health Connect の連携は必須ですか？</h3>
@@ -169,18 +177,19 @@ window.CADENCE_LEGAL.support = {
       <p>韓国語・英語・日本語・中国語・スペイン語に対応しており、端末の言語に応じて自動的に選択されます。</p>
       <h2>関連文書</h2>
       <ul>
-        <li><a href="../term/index.html">利用規約</a></li>
-        <li><a href="../privacy/index.html">プライバシーポリシー</a></li>
+        <li><a href="../term/" data-keep-lang>利用規約</a></li>
+        <li><a href="../privacy/" data-keep-lang>プライバシーポリシー</a></li>
+        <li><a href="../delete/" data-keep-lang>アカウントとデータの削除</a></li>
       </ul>
     `,
   },
   zh: {
-    pageTitle: "支持 — Cadence",
+    pageTitle: "支持 — Stepdose",
     docLabel: "支持",
     navLabel: "支持",
     html: `
-      <h1>Cadence 支持</h1>
-      <p class="intro"><strong>Cadence</strong> 是一款用于 GLP-1 药物的<strong>记录工具</strong>：记录给药、跟进加量计划、记录症状与体重，并生成可在就诊时分享的报告。如有任何疑问或遇到问题，欢迎随时联系我们。</p>
+      <h1>Stepdose 支持</h1>
+      <p class="intro"><strong>Stepdose</strong> 是一款用于 GLP-1 药物的<strong>记录工具</strong>：记录给药、跟进加量计划、记录症状与体重，并生成可在就诊时分享的报告。如有任何疑问或遇到问题，欢迎随时联系我们。</p>
       <p class="notice"><strong>本服务不构成医疗建议。</strong> 应用中显示的加量建议和估算曲线仅供参考。包括剂量调整在内的所有医疗决定，请务必咨询医疗专业人员。</p>
       <hr class="divider" />
       <h2>联系我们</h2>
@@ -192,7 +201,7 @@ window.CADENCE_LEGAL.support = {
       <p class="note">请附上您使用的设备（例如 iPhone 15、Galaxy S24）、系统版本及问题描述，有助于我们更快解决。<strong>您无需在咨询邮件中附上个人健康记录。</strong></p>
       <h2>常见问题</h2>
       <h3>应用会更改我的剂量吗？</h3>
-      <p>不会。Cadence <strong>绝不会自动更改您的剂量。</strong> 应用中显示的加量阶梯是基于公开标准计划的示例，实际剂量调整务必与医疗专业人员确认。</p>
+      <p>不会。Stepdose <strong>绝不会自动更改您的剂量。</strong> 应用中显示的加量阶梯是基于公开标准计划的示例，实际剂量调整务必与医疗专业人员确认。</p>
       <h3>我收不到通知。</h3>
       <p>给药与加量提醒依赖设备操作系统（iOS/Android）的本地通知功能。请检查：</p>
       <ul>
@@ -203,11 +212,13 @@ window.CADENCE_LEGAL.support = {
       </ul>
       <p><strong>请通过其他方式另行管理重要的用药计划。</strong> 我们无法保证通知的及时性。</p>
       <h3>我记录的数据保存在哪里？</h3>
-      <p>所有记录默认<strong>保存在您的设备本地</strong>。若您不登录、<strong>以访客身份使用，数据不会发送至我们的服务器。</strong> 使用 Apple、Google 或电子邮件登录后，将启用多设备云端同步。</p>
+      <p>所有记录默认<strong>保存在您的设备本地</strong>。若您不登录、<strong>以访客身份使用，数据不会发送至我们的服务器。</strong> 使用 Google 或 Apple 登录后，将启用多设备云端同步。</p>
       <h3>我用两台设备，记录被覆盖了。</h3>
       <p>同步冲突按<strong>最后写入优先（last-write-wins）</strong>方式解决。若同一条目在两台设备上分别被修改，最后保存的数值将保留。建议通过导出报告另行保存重要记录。</p>
       <h3>卸载应用后记录会丢失吗？</h3>
       <p>卸载应用会一并删除设备本地数据。若您此前已登录并启用同步，可使用同一账户重新登录以恢复。若以访客身份使用，则无法恢复，请提前导出报告。</p>
+      <h3>如何删除我的账户或数据？</h3>
+      <p>在应用中点按右上角的人像图标 › <strong>隐私与数据</strong> › <strong>删除账户</strong>。没有应用也可以通过电子邮件申请删除，或保留账户、只删除部分记录。具体步骤和保留的数据请参阅<a href="../delete/" data-keep-lang>删除账户和数据</a>。</p>
       <h3>如何把记录提供给医疗专业人员？</h3>
       <p>使用应用内的<strong>医疗报告导出</strong>功能，可将指定时间段的给药、体重和症状记录生成 PDF 报告，并进行打印或分享。</p>
       <h3>必须接入 Apple 健康 / Health Connect 吗？</h3>
@@ -227,18 +238,19 @@ window.CADENCE_LEGAL.support = {
       <p>支持韩语、英语、日语、中文和西班牙语，并根据设备语言自动选择。</p>
       <h2>相关文档</h2>
       <ul>
-        <li><a href="../term/index.html">服务条款</a></li>
-        <li><a href="../privacy/index.html">隐私政策</a></li>
+        <li><a href="../term/" data-keep-lang>服务条款</a></li>
+        <li><a href="../privacy/" data-keep-lang>隐私政策</a></li>
+        <li><a href="../delete/" data-keep-lang>删除账户和数据</a></li>
       </ul>
     `,
   },
   es: {
-    pageTitle: "Soporte — Cadence",
+    pageTitle: "Soporte — Stepdose",
     docLabel: "Soporte",
     navLabel: "Soporte",
     html: `
-      <h1>Soporte de Cadence</h1>
-      <p class="intro"><strong>Cadence</strong> es una <strong>herramienta de registro</strong> para medicamentos GLP-1: registra tus dosis, sigue tu calendario de titulación, anota síntomas y peso, y exporta un informe para compartir en tus citas. Si tienes alguna pregunta o problema, no dudes en escribirnos.</p>
+      <h1>Soporte de Stepdose</h1>
+      <p class="intro"><strong>Stepdose</strong> es una <strong>herramienta de registro</strong> para medicamentos GLP-1: registra tus dosis, sigue tu calendario de titulación, anota síntomas y peso, y exporta un informe para compartir en tus citas. Si tienes alguna pregunta o problema, no dudes en escribirnos.</p>
       <p class="notice"><strong>No es asesoramiento médico.</strong> Las sugerencias de escalado y las curvas estimadas que muestra la app son solo de referencia. Consulta siempre a tu profesional sanitario para cualquier decisión médica, incluidos los cambios de dosis.</p>
       <hr class="divider" />
       <h2>Contáctanos</h2>
@@ -250,7 +262,7 @@ window.CADENCE_LEGAL.support = {
       <p class="note">Incluir tu dispositivo (por ejemplo, iPhone 15, Galaxy S24), la versión del sistema y una descripción del problema nos ayuda a resolverlo más rápido. <strong>No necesitas incluir registros personales de salud en tu correo.</strong></p>
       <h2>Preguntas frecuentes</h2>
       <h3>¿La app cambia mi dosis?</h3>
-      <p>No. Cadence <strong>nunca cambia tu dosis automáticamente.</strong> La escala de titulación que se muestra es un ejemplo basado en calendarios estándar publicados, y cualquier cambio real de dosis debe confirmarse con tu profesional sanitario.</p>
+      <p>No. Stepdose <strong>nunca cambia tu dosis automáticamente.</strong> La escala de titulación que se muestra es un ejemplo basado en calendarios estándar publicados, y cualquier cambio real de dosis debe confirmarse con tu profesional sanitario.</p>
       <h3>No recibo notificaciones.</h3>
       <p>Los recordatorios de dosis y escalado dependen de las notificaciones locales del sistema operativo (iOS/Android). Comprueba que:</p>
       <ul>
@@ -261,11 +273,13 @@ window.CADENCE_LEGAL.support = {
       </ul>
       <p><strong>Gestiona también tu calendario de medicación por otros medios.</strong> No podemos garantizar la puntualidad de las notificaciones.</p>
       <h3>¿Dónde se guardan mis registros?</h3>
-      <p>Todos los registros se guardan <strong>en tu dispositivo</strong> de forma predeterminada. Si usas la app <strong>como invitado sin iniciar sesión, tus datos nunca se envían a nuestros servidores.</strong> Al iniciar sesión con Apple, Google o correo, se activa la sincronización en la nube entre tus dispositivos.</p>
+      <p>Todos los registros se guardan <strong>en tu dispositivo</strong> de forma predeterminada. Si usas la app <strong>como invitado sin iniciar sesión, tus datos nunca se envían a nuestros servidores.</strong> Al iniciar sesión con Google o Apple, se activa la sincronización en la nube entre tus dispositivos.</p>
       <h3>Uso dos dispositivos y se sobrescribió un registro.</h3>
       <p>Los conflictos de sincronización se resuelven por <strong>última escritura ganadora (last-write-wins)</strong>. Si el mismo elemento se edita en dos dispositivos, prevalece el valor guardado más recientemente. Recomendamos exportar un informe para conservar aparte los registros importantes.</p>
       <h3>Si desinstalo la app, ¿pierdo mis registros?</h3>
       <p>Desinstalar la app también elimina los datos guardados en el dispositivo. Si habías iniciado sesión con la sincronización activada, puedes restaurarlos volviendo a iniciar sesión con la misma cuenta. Si usabas la app como invitado, no podrán restaurarse: exporta un informe con antelación.</p>
+      <h3>¿Cómo elimino mi cuenta o mis datos?</h3>
+      <p>En la app, toca el icono de persona arriba a la derecha › <strong>Privacidad y datos</strong> › <strong>Eliminar cuenta</strong>. También puedes solicitar la eliminación por correo sin la app, o eliminar solo algunos registros y conservar tu cuenta. Consulta <a href="../delete/" data-keep-lang>Eliminar tu cuenta y datos</a> para ver los pasos y qué conservamos.</p>
       <h3>¿Cómo comparto los registros con mi profesional sanitario?</h3>
       <p>Usa la función de <strong>exportación para profesionales</strong> de la app para generar un informe PDF imprimible con tus dosis, peso y síntomas de un período determinado, y luego imprímelo o compártelo.</p>
       <h3>¿Es obligatoria la integración con Apple Salud / Health Connect?</h3>
@@ -285,8 +299,9 @@ window.CADENCE_LEGAL.support = {
       <p>Coreano, inglés, japonés, chino y español, seleccionados automáticamente según el idioma de tu dispositivo.</p>
       <h2>Documentos relacionados</h2>
       <ul>
-        <li><a href="../term/index.html">Términos de servicio</a></li>
-        <li><a href="../privacy/index.html">Política de privacidad</a></li>
+        <li><a href="../term/" data-keep-lang>Términos de servicio</a></li>
+        <li><a href="../privacy/" data-keep-lang>Política de privacidad</a></li>
+        <li><a href="../delete/" data-keep-lang>Eliminar tu cuenta y datos</a></li>
       </ul>
     `,
   },

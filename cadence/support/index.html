@@ -1,39 +1,18 @@
 <!DOCTYPE html>
-<html lang="ko">
+<html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <!-- 옛 주소(/cadence/…) → /stepdose/support/. 출시된 iOS 앱·스토어 양식이 이 주소를 쓰므로 지우지 않는다.
+         ?lang=·#data 등 검색어와 해시를 그대로 넘긴다. 대상 경로는 고정 값(주소에서 읽지 않는다). -->
+    <script>location.replace("/stepdose/support/" + location.search + location.hash);</script>
+    <noscript><meta http-equiv="refresh" content="0; url=/stepdose/support/" /></noscript>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="color-scheme" content="light dark" />
-    <meta name="theme-color" content="#f8f9fb" media="(prefers-color-scheme: light)" />
-    <meta name="theme-color" content="#0f1117" media="(prefers-color-scheme: dark)" />
-    <title>고객 지원 — Cadence</title>
-    <link rel="stylesheet" href="../css/legal.css" />
+    <title>Moved — Stepdose</title>
+    <link rel="canonical" href="https://link.getcodeforge.dev/stepdose/support/" />
   </head>
-  <body>
-    <div class="page">
-      <header class="header">
-        <div class="header-inner">
-          <div class="brand">
-            <div class="brand-icon" aria-hidden="true">CD</div>
-            <div class="brand-text">
-              <p class="brand-name">Cadence</p>
-              <p class="doc-type" id="doc-type-label">고객 지원</p>
-            </div>
-          </div>
-          <nav class="lang-switcher" id="lang-switcher" aria-label="Language"></nav>
-        </div>
-      </header>
-
-      <main class="main">
-        <article class="article" id="legal-content" aria-live="polite"></article>
-      </main>
-
-      <footer class="footer">
-        <p class="footer-copy">© CodeForge</p>
-      </footer>
-    </div>
-
-    <script src="../js/support-content.js?v=1"></script>
-    <script src="../js/legal.js?v=1"></script>
+  <body style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; padding: 24px; line-height: 1.6">
+    <p>Moved to <a id="moved-link" href="/stepdose/support/">link.getcodeforge.dev/stepdose/support/</a></p>
+    <script>document.getElementById("moved-link").href = "/stepdose/support/" + location.search + location.hash;</script>
   </body>
 </html>

@@ -1,13 +1,13 @@
-window.CADENCE_LEGAL = window.CADENCE_LEGAL || {};
-window.CADENCE_LEGAL.privacy = {
+window.STEPDOSE_LEGAL = window.STEPDOSE_LEGAL || {};
+window.STEPDOSE_LEGAL.privacy = {
   ko: {
-    pageTitle: "개인정보 처리방침 — Cadence",
+    pageTitle: "개인정보 처리방침 — Stepdose",
     docLabel: "개인정보 처리방침",
     navLabel: "이용약관",
     html: `
-      <h1>케이던스 개인정보 처리방침</h1>
+      <h1>Stepdose 개인정보 처리방침</h1>
       <p class="effective-date"><strong>시행일자: 2026년 6월 30일</strong></p>
-      <p class="intro"><a href="https://getcodeforge.dev" target="_blank" rel="noopener">CodeForge</a>(이하 "회사")은 이용자의 개인정보를 중요하게 생각하며, 「개인정보 보호법」 등 관련 법령을 준수합니다. 본 처리방침은 모바일 애플리케이션 <strong>케이던스(Cadence)</strong>(이하 "서비스")가 어떤 개인정보를 수집·이용·보관·제공하는지 설명합니다.</p>
+      <p class="intro"><a href="https://getcodeforge.dev" target="_blank" rel="noopener">CodeForge</a>(이하 "회사")은 이용자의 개인정보를 중요하게 생각하며, 「개인정보 보호법」 등 관련 법령을 준수합니다. 본 처리방침은 모바일 애플리케이션 <strong>Stepdose</strong>(이하 "서비스")가 어떤 개인정보를 수집·이용·보관·제공하는지 설명합니다.</p>
       <p class="notice"><strong>건강 정보에 관한 고지.</strong> 서비스가 다루는 복약·증상·체중 기록은 「개인정보 보호법」상 <strong>민감정보(건강에 관한 정보)</strong>에 해당합니다. 회사는 이를 <strong>이용자의 별도 동의</strong>에 따라 서비스 제공 목적으로만 처리하며, <strong>광고·마케팅 목적으로 이용하거나 제3자에게 판매하지 않습니다.</strong></p>
       <hr class="divider" />
       <h2>1. 수집하는 개인정보 항목</h2>
@@ -153,13 +153,13 @@ window.CADENCE_LEGAL.privacy = {
     `,
   },
   en: {
-    pageTitle: "Privacy Policy — Cadence",
+    pageTitle: "Privacy Policy — Stepdose",
     docLabel: "Privacy Policy",
     navLabel: "Terms of Service",
     html: `
-      <h1>Cadence Privacy Policy</h1>
+      <h1>Stepdose Privacy Policy</h1>
       <p class="effective-date"><strong>Effective date: June 30, 2026</strong></p>
-      <p class="intro"><a href="https://getcodeforge.dev" target="_blank" rel="noopener">CodeForge</a> (the "Company") takes your privacy seriously and complies with applicable data protection laws. This Policy explains what personal information the mobile application <strong>Cadence</strong> (the "Service") collects, uses, stores, and shares.</p>
+      <p class="intro"><a href="https://getcodeforge.dev" target="_blank" rel="noopener">CodeForge</a> (the "Company") takes your privacy seriously and complies with applicable data protection laws. This Policy explains what personal information the mobile application <strong>Stepdose</strong> (the "Service") collects, uses, stores, and shares.</p>
       <p class="notice"><strong>Notice about health information.</strong> The dose, symptom, and weight records handled by the Service constitute <strong>sensitive information (health data)</strong>. The Company processes it <strong>only with your separate consent</strong> and solely to provide the Service. We <strong>never use it for advertising or marketing, and never sell it to third parties.</strong></p>
       <hr class="divider" />
       <h2>1. Information We Collect</h2>
@@ -305,13 +305,13 @@ window.CADENCE_LEGAL.privacy = {
     `,
   },
   ja: {
-    pageTitle: "プライバシーポリシー — Cadence",
+    pageTitle: "プライバシーポリシー — Stepdose",
     docLabel: "プライバシーポリシー",
     navLabel: "利用規約",
     html: `
-      <h1>ケイデンス プライバシーポリシー</h1>
+      <h1>Stepdose プライバシーポリシー</h1>
       <p class="effective-date"><strong>施行日: 2026年6月30日</strong></p>
-      <p class="intro"><a href="https://getcodeforge.dev" target="_blank" rel="noopener">CodeForge</a>（以下「当社」）は利用者の個人情報を重要視し、関連法令を遵守します。本ポリシーは、モバイルアプリケーション <strong>ケイデンス（Cadence）</strong>（以下「本サービス」）がどのような個人情報を収集・利用・保管・提供するかを説明します。</p>
+      <p class="intro"><a href="https://getcodeforge.dev" target="_blank" rel="noopener">CodeForge</a>（以下「当社」）は利用者の個人情報を重要視し、関連法令を遵守します。本ポリシーは、モバイルアプリケーション <strong>Stepdose</strong>（以下「本サービス」）がどのような個人情報を収集・利用・保管・提供するかを説明します。</p>
       <p class="notice"><strong>健康情報に関する告知。</strong> 本サービスが扱う投与・症状・体重の記録は<strong>要配慮個人情報（健康に関する情報）</strong>に該当します。当社はこれを<strong>利用者の個別の同意</strong>に基づき、本サービスの提供目的のみで処理し、<strong>広告・マーケティング目的で利用したり第三者に販売したりすることはありません。</strong></p>
       <hr class="divider" />
       <h2>1. 収集する個人情報の項目</h2>
@@ -457,13 +457,13 @@ window.CADENCE_LEGAL.privacy = {
     `,
   },
   zh: {
-    pageTitle: "隐私政策 — Cadence",
+    pageTitle: "隐私政策 — Stepdose",
     docLabel: "隐私政策",
     navLabel: "服务条款",
     html: `
-      <h1>Cadence 隐私政策</h1>
+      <h1>Stepdose 隐私政策</h1>
       <p class="effective-date"><strong>生效日期：2026年6月30日</strong></p>
-      <p class="intro"><a href="https://getcodeforge.dev" target="_blank" rel="noopener">CodeForge</a>（以下称“公司”）高度重视用户的个人信息，并遵守相关法律法规。本政策说明移动应用程序 <strong>Cadence</strong>（以下称“服务”）收集、使用、保存和提供哪些个人信息。</p>
+      <p class="intro"><a href="https://getcodeforge.dev" target="_blank" rel="noopener">CodeForge</a>（以下称“公司”）高度重视用户的个人信息，并遵守相关法律法规。本政策说明移动应用程序 <strong>Stepdose</strong>（以下称“服务”）收集、使用、保存和提供哪些个人信息。</p>
       <p class="notice"><strong>关于健康信息的声明。</strong> 服务处理的用药、症状和体重记录属于<strong>敏感信息（健康相关信息）</strong>。公司仅在获得<strong>用户单独同意</strong>的前提下，为提供服务之目的处理这些信息，<strong>绝不用于广告或营销，也绝不向第三方出售。</strong></p>
       <hr class="divider" />
       <h2>1. 收集的个人信息项目</h2>
@@ -609,13 +609,13 @@ window.CADENCE_LEGAL.privacy = {
     `,
   },
   es: {
-    pageTitle: "Política de privacidad — Cadence",
+    pageTitle: "Política de privacidad — Stepdose",
     docLabel: "Política de privacidad",
     navLabel: "Términos de servicio",
     html: `
-      <h1>Política de privacidad de Cadence</h1>
+      <h1>Política de privacidad de Stepdose</h1>
       <p class="effective-date"><strong>Fecha de vigencia: 30 de junio de 2026</strong></p>
-      <p class="intro"><a href="https://getcodeforge.dev" target="_blank" rel="noopener">CodeForge</a> (la "Compañía") se toma en serio su privacidad y cumple con la normativa de protección de datos aplicable. Esta Política explica qué información personal recopila, usa, almacena y comparte la aplicación móvil <strong>Cadence</strong> (el "Servicio").</p>
+      <p class="intro"><a href="https://getcodeforge.dev" target="_blank" rel="noopener">CodeForge</a> (la "Compañía") se toma en serio su privacidad y cumple con la normativa de protección de datos aplicable. Esta Política explica qué información personal recopila, usa, almacena y comparte la aplicación móvil <strong>Stepdose</strong> (el "Servicio").</p>
       <p class="notice"><strong>Aviso sobre información de salud.</strong> Los registros de dosis, síntomas y peso que maneja el Servicio constituyen <strong>información sensible (datos de salud)</strong>. La Compañía los trata <strong>únicamente con su consentimiento específico</strong> y solo para prestar el Servicio. <strong>Nunca los usamos con fines publicitarios o de marketing, ni los vendemos a terceros.</strong></p>
       <hr class="divider" />
       <h2>1. Información que recopilamos</h2>
