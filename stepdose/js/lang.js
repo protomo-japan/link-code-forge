@@ -188,5 +188,5 @@
     });
   }
 
-  window.StepdoseLang = { SUPPORTED, LABELS, CHOICE_KEY, LEGACY_KEYS, matchLang, htmlLang, autoLang, detect, saveChoice, urlWithLang, renderChips };
+  window.StepdoseLang = { SUPPORTED, LABELS, CHOICE_KEY, LEGACY_KEYS, matchLang, htmlLang, autoLang, detect, readChoice, saveChoice, urlWithLang, renderChips };
 })();

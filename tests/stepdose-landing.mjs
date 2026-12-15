@@ -14,7 +14,7 @@ import { readFileSync, existsSync, readdirSync, statSync, mkdirSync } from "node
 import { dirname, join, posix } from "node:path";
 import { fileURLToPath } from "node:url";
 import { gzipSync } from "node:zlib";
-import { buildAll, loadLang, loadContent, pageUrl, pageFile, SITE, BADGE } from "../tools/build-stepdose-home.mjs";
+import { buildAll, loadLang, loadContent, pageUrl, pageFile, get, escText, escAttr, SITE, BADGE } from "../tools/build-stepdose-home.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..", "stepdose");
 const Lang = loadLang();
@@ -32,7 +32,6 @@ function existsExact(rel) {
   return true;
 }
 const read = (rel) => readFileSync(join(ROOT, rel), "utf8");
-const get = (obj, path) => path.split(".").reduce((n, k) => (n == null ? undefined : n[k]), obj);
 const leaves = (obj, prefix = "") =>
   Object.entries(obj).flatMap(([k, v]) => (v && typeof v === "object" ? leaves(v, `${prefix}${k}.`) : [[`${prefix}${k}`, v]]));
 const decode = (s) => s.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&amp;/g, "&");
@@ -55,12 +54,17 @@ for (const [rel, html] of Object.entries(built)) {
 
 // ── 문구: 키 일치·빈 값·태그 문자 ──
 const enKeys = leaves(content.en).map(([k]) => k);
+const enKeySet = new Set(enKeys);
+// 템플릿이 쓰는 문구 키({{t:키}}·{{a:키}}). 문구 파일의 키는 모두 쓰여야 한다.
+const TEMPLATE_KEYS = new Set([...readFileSync(join(ROOT, "..", "tools/stepdose-home.template.html"), "utf8").matchAll(/\{\{[ta]:([\w.]+)\}\}/g)].map((m) => m[1]));
+for (const k of enKeys) if (!TEMPLATE_KEYS.has(k)) fail(`쓰지 않는 문구 키: ${k}`);
+for (const k of TEMPLATE_KEYS) if (!enKeySet.has(k)) fail(`템플릿에 있는데 문구에 없는 키: ${k}`);
 if (enKeys.length < 100) fail(`영어 키가 너무 적음: ${enKeys.length}`);
 for (const lang of LANGS) {
   const entries = leaves(content[lang] || {});
   const keys = new Set(entries.map(([k]) => k));
   for (const k of enKeys) if (!keys.has(k)) fail(`${lang}: 키 없음 ${k}`);
-  for (const k of keys) if (!enKeys.includes(k)) fail(`${lang}: 영어에 없는 키 ${k}`);
+  for (const k of keys) if (!enKeySet.has(k)) fail(`${lang}: 영어에 없는 키 ${k}`);
   for (const [k, v] of entries) {
     if (typeof v !== "string" || !v.trim()) fail(`${lang}: 빈 값 ${k}`);
     else if (/[<>]/.test(v)) fail(`${lang}: 태그 문자 ${k}`);
@@ -131,19 +135,14 @@ for (const lang of LANGS) {
     fail(`${tag}: JSON-LD 파싱 실패`);
   }
 
-  // 정적 글자 = 그 언어 문구
-  const seen = new Set();
-  for (const m of html.matchAll(/<(\w+)\b[^>]*\sdata-i18n="([^"]+)"[^>]*>([^<]*)<\/\1>/g)) {
-    seen.add(m[2]);
-    if (decode(m[3]) !== get(c, m[2])) fail(`${tag}: 글자 ≠ 문구 ${m[2]}`);
+  // 정적 글자 = 그 언어 문구: 템플릿이 쓰는 문구가 모두 이 페이지에 이스케이프된 채 들어 있고, 영어 페이지가 아니면 영어 문장이 섞이지 않았다
+  for (const key of TEMPLATE_KEYS) {
+    const v = get(c, key);
+    if (typeof v !== "string" || !(html.includes(escText(v)) || html.includes(escAttr(v)))) fail(`${tag}: 문구가 페이지에 없음 ${key}`);
+    const en = get(content.en, key);
+    if (lang !== "en" && en !== v && en.length > 20 && html.includes(escText(en))) fail(`${tag}: 영어 문장이 남음 ${key}`);
   }
-  for (const m of html.matchAll(/data-i18n="([^"]+)"/g)) if (!seen.has(m[1])) fail(`${tag}: data-i18n 요소 안에 태그 ${m[1]}`);
-  for (const m of html.matchAll(/<img\b[^>]*data-i18n-alt="([^"]+)"[^>]*>/g)) if (attr(m[0], "alt") !== get(c, m[1])) fail(`${tag}: alt ${m[1]}`);
-  for (const m of html.matchAll(/aria-label="([^"]*)"\s+data-i18n-aria="([^"]+)"/g)) if (decode(m[1]) !== get(c, m[2])) fail(`${tag}: aria-label ${m[2]}`);
-  if (lang === "en") {
-    const used = new Set([...html.matchAll(/data-i18n(?:-alt|-aria)?="([^"]+)"/g)].map((m) => m[1]));
-    for (const k of enKeys) if (!k.startsWith("meta.") && !used.has(k)) fail(`쓰지 않는 문구 키: ${k}`);
-  }
+  if (/data-i18n|\{\{|\}\}/.test(html)) fail(`${tag}: 남은 자리표시·옛 data-i18n`);
 
   // 언어 메뉴: 9개 링크, 자기 언어는 aria-current, 링크가 실제 페이지로, ?lang= 없음
   const menu = [...html.matchAll(/<a href="([^"]+)" hreflang="[^"]+" lang="[^"]+" data-lang="(\w+)"( aria-current="page")?>/g)];

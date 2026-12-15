@@ -6,31 +6,23 @@
 //  2) 언어 메뉴에서 고른 언어를 기억하고, 메뉴 밖을 누르거나 Esc면 닫는다.
 (function () {
   const Lang = window.StepdoseLang;
+  if (!Lang) return; // lang.js를 못 받았으면 링크만으로 동작(메뉴는 기본 <details>)
   const BOT_UA = /bot|crawl|spider|slurp|facebookexternalhit|embedly|preview|lighthouse|headless|whatsapp|telegram|discord|slack|twitter|linkedin|pinterest|yandex|baidu|duckduck|semrush|ahrefs/i;
-
-  function savedChoice() {
-    try {
-      return Lang.matchLang(window.localStorage.getItem(Lang.CHOICE_KEY));
-    } catch (e) {
-      return null; // 저장소 접근 불가
-    }
-  }
 
   function isBot() {
     const nav = window.navigator || {};
     return nav.webdriver === true || BOT_UA.test(nav.userAgent || "");
   }
 
-  // 영어 루트에서 갈 언어(영어면 "en" 또는 null)
+  // 영어 루트에서 갈 언어(영어면 "en" 또는 null).
+  // 옛 ?lang= 링크는 크롤러여도 따르고(잘못된 값이면 영어), 크롤러는 저장값만 본다. 사람은 저장값 → 자동 감지(detect).
   function targetFromRoot() {
     const asked = new URLSearchParams(window.location.search).get("lang");
-    if (asked !== null) return Lang.matchLang(asked); // 옛 ?lang= 링크는 크롤러여도 따른다(잘못된 값이면 영어)
-    const saved = savedChoice();
-    if (saved) return saved;
-    return isBot() ? null : Lang.detect("");
+    if (asked !== null) return Lang.matchLang(asked);
+    return isBot() ? Lang.readChoice() : Lang.detect("");
   }
 
-  if (Lang && document.documentElement.hasAttribute("data-home-root")) {
+  if (document.documentElement.hasAttribute("data-home-root")) {
     const target = targetFromRoot();
     if (target && target !== "en") {
       // 코드는 SUPPORTED 안의 값뿐이다. 해시(#pricing 등)는 그대로.
@@ -56,6 +48,5 @@
     });
   }
 
-  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", setupMenu);
-  else setupMenu();
+  document.addEventListener("DOMContentLoaded", setupMenu); // head에서 동기·defer로만 실행되므로 늘 그 전이다
 })();

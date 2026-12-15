@@ -46,9 +46,10 @@
     <link rel="icon" type="image/png" sizes="32x32" href="../img/favicon-32.png" />
     <link rel="apple-touch-icon" href="../img/apple-touch-icon.png" />
     <link rel="stylesheet" href="../css/landing.css?v=2" />
-    <!-- 영어 루트에서는 옛 ?lang= 링크·저장된 선택·첫 방문 감지로 언어 주소로 보낸다(그리기 전에 실행). 분석·추적 스크립트 없음. -->
-    <script src="../js/lang.js?v=3"></script>
-    <script src="../js/landing.js?v=2"></script>
+    <!-- 영어 루트는 옛 ?lang= 링크·저장된 선택·첫 방문 감지로 언어 주소로 보내야 해서 그리기 전에(동기) 실행하고,
+         언어 페이지는 메뉴 선택만 기억하면 되므로 defer. 분석·추적 스크립트 없음. -->
+    <script src="../js/lang.js?v=4" defer></script>
+    <script src="../js/landing.js?v=3" defer></script>
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
@@ -74,7 +75,7 @@
     </script>
   </head>
   <body>
-    <a class="skip-link" href="#main" data-i18n="a11y.skip">본문으로 건너뛰기</a>
+    <a class="skip-link" href="#main">본문으로 건너뛰기</a>
 
     <header class="nav">
       <div class="container nav-inner">
@@ -82,18 +83,18 @@
           <img src="../img/app-icon.png" width="36" height="36" alt="" />
           <span>Stepdose</span>
         </a>
-        <nav class="nav-links" aria-label="섹션" data-i18n-aria="a11y.sections">
-          <a href="#features" data-i18n="nav.features">기능</a>
-          <a href="#how" data-i18n="nav.how">사용법</a>
-          <a href="#pricing" data-i18n="nav.pricing">가격</a>
-          <a href="#faq" data-i18n="nav.faq">자주 묻는 질문</a>
+        <nav class="nav-links" aria-label="섹션">
+          <a href="#features">기능</a>
+          <a href="#how">사용법</a>
+          <a href="#pricing">가격</a>
+          <a href="#faq">자주 묻는 질문</a>
         </nav>
         <div class="nav-actions">
           <!-- 언어마다 주소가 따로다. 링크라 JS 없이도 동작하고, 고르면 landing.js가 선택을 기억한다. -->
           <details class="lang">
             <summary>
               <img src="../img/icons/globe.svg" width="18" height="18" alt="" />
-              <span class="sr-only" data-i18n="nav.language">언어</span>
+              <span class="sr-only">언어</span>
               <span class="lang-name">한국어</span>
               <span class="lang-code" aria-hidden="true">KO</span>
               <img class="lang-down" src="../img/icons/down.svg" width="16" height="16" alt="" />
@@ -110,7 +111,7 @@
               <li><a href="../it/" hreflang="it" lang="it" data-lang="it">Italiano</a></li>
             </ul>
           </details>
-          <a class="btn" href="https://apps.apple.com/app/id6790291712" data-i18n="nav.getApp">앱 받기</a>
+          <a class="btn" href="https://apps.apple.com/app/id6790291712">앱 받기</a>
         </div>
       </div>
     </header>
@@ -119,17 +120,17 @@
       <section class="hero">
         <div class="container hero-inner">
           <div class="hero-copy">
-            <p class="pill pill-white" data-i18n="hero.eyebrow">GLP-1 주사·먹는 약 기록</p>
-            <h1 class="hero-title" data-i18n="hero.title">GLP-1 치료 기록,
+            <p class="pill pill-white">GLP-1 주사·먹는 약 기록</p>
+            <h1 class="hero-title">GLP-1 치료 기록,
 한 곳에서</h1>
-            <p class="hero-sub" data-i18n="hero.sub">주사·먹는 약, 증량 일정, 체중, 식단, 재고를 한 곳에서 기록하고 다음에 할 일을 놓치지 않게 도와요.</p>
+            <p class="hero-sub">주사·먹는 약, 증량 일정, 체중, 식단, 재고를 한 곳에서 기록하고 다음에 할 일을 놓치지 않게 도와요.</p>
             <div class="badge-row">
               <a class="store-badge" href="https://apps.apple.com/app/id6790291712">
-                <img src="../img/badges/ko-kr.svg" width="120" height="40" alt="App Store에서 다운로드하기" data-i18n-alt="hero.badgeAlt" />
+                <img src="../img/badges/ko-kr.svg" width="120" height="40" alt="App Store에서 다운로드하기" />
               </a>
-              <p class="hero-meta" data-i18n="hero.playLine">Android: Google Play 출시 준비 중</p>
+              <p class="hero-meta">Android: Google Play 출시 준비 중</p>
             </div>
-            <p class="hero-meta" data-i18n="hero.note">무료로 시작 · iPhone용 · 9개 언어</p>
+            <p class="hero-meta">무료로 시작 · iPhone용 · 9개 언어</p>
           </div>
           <div class="hero-devices">
             <figure class="device">
@@ -140,7 +141,6 @@
                 width="640"
                 height="1392"
                 alt="홈 화면: 다음 주사까지 4일, 이번 주 기록과 알림"
-                data-i18n-alt="features.items.0.alt"
                 fetchpriority="high"
               />
             </figure>
@@ -152,7 +152,6 @@
                 width="640"
                 height="1392"
                 alt="체중 화면: 지키기 범위가 표시된 추이 그래프"
-                data-i18n-alt="features.items.2.alt"
               />
             </figure>
           </div>
@@ -161,48 +160,48 @@
 
       <div class="facts">
         <ul class="container facts-list">
-          <li><span class="check"><img src="../img/icons/check.svg" width="20" height="20" alt="" /></span><span data-i18n="facts.0">용량을 바꾸지 않아요</span></li>
-          <li><span class="check"><img src="../img/icons/check.svg" width="20" height="20" alt="" /></span><span data-i18n="facts.1">기록은 기본적으로 기기에만</span></li>
-          <li><span class="check"><img src="../img/icons/check.svg" width="20" height="20" alt="" /></span><span data-i18n="facts.2">가입 없이 바로 시작</span></li>
-          <li><span class="check"><img src="../img/icons/check.svg" width="20" height="20" alt="" /></span><span data-i18n="facts.3">9개 언어 지원</span></li>
+          <li><span class="check"><img src="../img/icons/check.svg" width="20" height="20" alt="" /></span><span>용량을 바꾸지 않아요</span></li>
+          <li><span class="check"><img src="../img/icons/check.svg" width="20" height="20" alt="" /></span><span>기록은 기본적으로 기기에만</span></li>
+          <li><span class="check"><img src="../img/icons/check.svg" width="20" height="20" alt="" /></span><span>가입 없이 바로 시작</span></li>
+          <li><span class="check"><img src="../img/icons/check.svg" width="20" height="20" alt="" /></span><span>9개 언어 지원</span></li>
         </ul>
       </div>
 
       <section class="section section-gray" aria-labelledby="uc-title">
         <div class="container">
-          <h2 class="section-title" id="uc-title" data-i18n="useCases.title">투여와 투여 사이, 이럴 때</h2>
+          <h2 class="section-title" id="uc-title">투여와 투여 사이, 이럴 때</h2>
           <ul class="cards">
-            <li class="card"><span class="icon-circle"><img src="../img/icons/cal.svg" width="24" height="24" alt="" /></span><span data-i18n="useCases.items.0">다음 주사가 무슨 요일이었더라?</span></li>
-            <li class="card"><span class="icon-circle"><img src="../img/icons/target.svg" width="24" height="24" alt="" /></span><span data-i18n="useCases.items.1">지난주엔 어디에 맞았지?</span></li>
-            <li class="card"><span class="icon-circle"><img src="../img/icons/drop.svg" width="24" height="24" alt="" /></span><span data-i18n="useCases.items.2">오늘 단백질·물은 충분히 챙겼나?</span></li>
-            <li class="card"><span class="icon-circle"><img src="../img/icons/doc.svg" width="24" height="24" alt="" /></span><span data-i18n="useCases.items.3">다음 진료 때 뭘 물어보지?</span></li>
+            <li class="card"><span class="icon-circle"><img src="../img/icons/cal.svg" width="24" height="24" alt="" /></span><span>다음 주사가 무슨 요일이었더라?</span></li>
+            <li class="card"><span class="icon-circle"><img src="../img/icons/target.svg" width="24" height="24" alt="" /></span><span>지난주엔 어디에 맞았지?</span></li>
+            <li class="card"><span class="icon-circle"><img src="../img/icons/drop.svg" width="24" height="24" alt="" /></span><span>오늘 단백질·물은 충분히 챙겼나?</span></li>
+            <li class="card"><span class="icon-circle"><img src="../img/icons/doc.svg" width="24" height="24" alt="" /></span><span>다음 진료 때 뭘 물어보지?</span></li>
           </ul>
         </div>
       </section>
 
       <section class="section" id="how" aria-labelledby="how-title">
         <div class="container">
-          <h2 class="section-title" id="how-title" data-i18n="how.title">세 단계면 시작해요</h2>
+          <h2 class="section-title" id="how-title">세 단계면 시작해요</h2>
           <ol class="steps">
             <li class="step">
               <span class="step-num" aria-hidden="true">1</span>
               <div class="step-copy">
-                <h3 data-i18n="how.steps.0.title">약 등록하기</h3>
-                <p data-i18n="how.steps.0.body">약, 지금 용량, 투여 요일을 고르세요. 목록에 없는 약은 직접 입력해요.</p>
+                <h3>약 등록하기</h3>
+                <p>약, 지금 용량, 투여 요일을 고르세요. 목록에 없는 약은 직접 입력해요.</p>
               </div>
             </li>
             <li class="step">
               <span class="step-num" aria-hidden="true">2</span>
               <div class="step-copy">
-                <h3 data-i18n="how.steps.1.title">그때그때 기록하기</h3>
-                <p data-i18n="how.steps.1.body">투여, 체중, 끼니, 증상을 몇 번만 눌러 남겨요.</p>
+                <h3>그때그때 기록하기</h3>
+                <p>투여, 체중, 끼니, 증상을 몇 번만 눌러 남겨요.</p>
               </div>
             </li>
             <li class="step">
               <span class="step-num" aria-hidden="true">3</span>
               <div class="step-copy">
-                <h3 data-i18n="how.steps.2.title">진료에 가져가기</h3>
-                <p data-i18n="how.steps.2.body">물어볼 것을 모아 두고 의사용 PDF 리포트로 보여 주세요.</p>
+                <h3>진료에 가져가기</h3>
+                <p>물어볼 것을 모아 두고 의사용 PDF 리포트로 보여 주세요.</p>
               </div>
             </li>
           </ol>
@@ -211,88 +210,88 @@
 
       <section class="section features" id="features" aria-labelledby="features-title">
         <div class="container">
-          <h2 class="section-title" id="features-title" data-i18n="features.title">치료 기록에 필요한 것, 한 앱에</h2>
+          <h2 class="section-title" id="features-title">치료 기록에 필요한 것, 한 앱에</h2>
 
           <div class="feature">
             <div class="feature-copy">
-              <h3 data-i18n="features.items.0.title">다음 주사까지 며칠 남았는지</h3>
-              <p data-i18n="features.items.0.body">다음 투여까지 남은 날, 투여 알림, 계획된 증량 전 미리 알림. Stepdose는 용량을 바꾸지 않아요.</p>
+              <h3>다음 주사까지 며칠 남았는지</h3>
+              <p>다음 투여까지 남은 날, 투여 알림, 계획된 증량 전 미리 알림. Stepdose는 용량을 바꾸지 않아요.</p>
             </div>
             <figure class="device device-lg">
-              <img src="../img/ko/01-home.webp" srcset="../img/ko/01-home-320.webp 320w, ../img/ko/01-home.webp 640w" sizes="284px" width="640" height="1392" loading="lazy" decoding="async" alt="홈 화면: 다음 주사까지 4일, 이번 주 기록과 알림" data-i18n-alt="features.items.0.alt" />
+              <img src="../img/ko/01-home.webp" srcset="../img/ko/01-home-320.webp 320w, ../img/ko/01-home.webp 640w" sizes="284px" width="640" height="1392" loading="lazy" decoding="async" alt="홈 화면: 다음 주사까지 4일, 이번 주 기록과 알림" />
             </figure>
           </div>
 
           <div class="feature feature-reverse">
             <div class="feature-copy">
-              <h3 data-i18n="features.items.1.title">주사 기록은 몇 초면 끝</h3>
-              <p data-i18n="features.items.1.body">주사·먹는 약, 건너뛴 날, 지난주 부위를 기억하는 부위 순환.</p>
+              <h3>주사 기록은 몇 초면 끝</h3>
+              <p>주사·먹는 약, 건너뛴 날, 지난주 부위를 기억하는 부위 순환.</p>
             </div>
             <figure class="device device-lg">
-              <img src="../img/ko/02-dose.webp" srcset="../img/ko/02-dose-320.webp 320w, ../img/ko/02-dose.webp 640w" sizes="284px" width="640" height="1392" loading="lazy" decoding="async" alt="주사 기록 화면: 지난주 부위와 다음 부위가 표시된 몸 그림" data-i18n-alt="features.items.1.alt" />
+              <img src="../img/ko/02-dose.webp" srcset="../img/ko/02-dose-320.webp 320w, ../img/ko/02-dose.webp 640w" sizes="284px" width="640" height="1392" loading="lazy" decoding="async" alt="주사 기록 화면: 지난주 부위와 다음 부위가 표시된 몸 그림" />
             </figure>
           </div>
 
           <div class="feature">
             <div class="feature-copy">
-              <h3 data-i18n="features.items.2.title">체중 추이를 한눈에</h3>
-              <p data-i18n="features.items.2.body">추이 그래프와 함께 줄이기 목표 또는 지키기 범위를 정해요.</p>
+              <h3>체중 추이를 한눈에</h3>
+              <p>추이 그래프와 함께 줄이기 목표 또는 지키기 범위를 정해요.</p>
             </div>
             <figure class="device device-lg">
-              <img src="../img/ko/03-weight.webp" srcset="../img/ko/03-weight-320.webp 320w, ../img/ko/03-weight.webp 640w" sizes="284px" width="640" height="1392" loading="lazy" decoding="async" alt="체중 화면: 지키기 범위가 표시된 추이 그래프" data-i18n-alt="features.items.2.alt" />
+              <img src="../img/ko/03-weight.webp" srcset="../img/ko/03-weight-320.webp 320w, ../img/ko/03-weight.webp 640w" sizes="284px" width="640" height="1392" loading="lazy" decoding="async" alt="체중 화면: 지키기 범위가 표시된 추이 그래프" />
             </figure>
           </div>
 
           <div class="feature feature-reverse">
             <div class="feature-copy">
-              <h3 data-i18n="features.items.3.title">섬유·물·끼니, 하루 단위로</h3>
-              <p data-i18n="features.items.3.body">하루 단백질·섬유·물을 참고 범위와 함께, 끼니 빠른 기록과 자주 먹는 것.</p>
+              <h3>섬유·물·끼니, 하루 단위로</h3>
+              <p>하루 단백질·섬유·물을 참고 범위와 함께, 끼니 빠른 기록과 자주 먹는 것.</p>
               <p class="premium-line">
-                <span class="pill" data-i18n="features.premiumTag">프리미엄</span>
-                <span data-i18n="features.items.3.premium">사진으로 칼로리·탄단지 추정(하루 20장)</span>
+                <span class="pill">프리미엄</span>
+                <span>사진으로 칼로리·탄단지 추정(하루 20장)</span>
               </p>
             </div>
             <figure class="device device-lg">
-              <img src="../img/ko/04-food.webp" srcset="../img/ko/04-food-320.webp 320w, ../img/ko/04-food.webp 640w" sizes="284px" width="640" height="1392" loading="lazy" decoding="async" alt="식단 화면: 오늘 물·섬유·끼니와 자주 먹는 것" data-i18n-alt="features.items.3.alt" />
+              <img src="../img/ko/04-food.webp" srcset="../img/ko/04-food-320.webp 320w, ../img/ko/04-food.webp 640w" sizes="284px" width="640" height="1392" loading="lazy" decoding="async" alt="식단 화면: 오늘 물·섬유·끼니와 자주 먹는 것" />
             </figure>
           </div>
 
           <div class="feature">
             <div class="feature-copy">
-              <h3 data-i18n="features.items.4.title">다음 진료, 미리 준비해요</h3>
-              <p data-i18n="features.items.4.body">물어볼 것을 적어 두고 의사용 PDF 리포트를 만들어요. 3회 무료, 프리미엄은 무제한.</p>
+              <h3>다음 진료, 미리 준비해요</h3>
+              <p>물어볼 것을 적어 두고 의사용 PDF 리포트를 만들어요. 3회 무료, 프리미엄은 무제한.</p>
             </div>
             <figure class="device device-lg">
-              <img src="../img/ko/05-visit.webp" srcset="../img/ko/05-visit-320.webp 320w, ../img/ko/05-visit.webp 640w" sizes="284px" width="640" height="1392" loading="lazy" decoding="async" alt="진료 준비 화면: 최근 4주 요약과 물어볼 것" data-i18n-alt="features.items.4.alt" />
+              <img src="../img/ko/05-visit.webp" srcset="../img/ko/05-visit-320.webp 320w, ../img/ko/05-visit.webp 640w" sizes="284px" width="640" height="1392" loading="lazy" decoding="async" alt="진료 준비 화면: 최근 4주 요약과 물어볼 것" />
             </figure>
           </div>
 
           <div class="more">
-            <h3 class="more-title" data-i18n="more.title">그 밖에</h3>
+            <h3 class="more-title">그 밖에</h3>
             <ul class="more-grid">
               <li class="more-card">
-                <div class="more-head"><span class="icon-circle icon-sm"><img src="../img/icons/steps.svg" width="20" height="20" alt="" /></span><h4 data-i18n="more.items.0.title">약물 레벨 곡선</h4></div>
-                <p data-i18n="more.items.0.body">투여가 어떻게 쌓이는지 보는 참고용 화면(추정).</p>
+                <div class="more-head"><span class="icon-circle icon-sm"><img src="../img/icons/steps.svg" width="20" height="20" alt="" /></span><h4>약물 레벨 곡선</h4></div>
+                <p>투여가 어떻게 쌓이는지 보는 참고용 화면(추정).</p>
               </li>
               <li class="more-card">
-                <div class="more-head"><span class="icon-circle icon-sm"><img src="../img/icons/pen.svg" width="20" height="20" alt="" /></span><h4 data-i18n="more.items.1.title">재고</h4></div>
-                <p data-i18n="more.items.1.body">펜과 남은 투여 횟수.</p>
+                <div class="more-head"><span class="icon-circle icon-sm"><img src="../img/icons/pen.svg" width="20" height="20" alt="" /></span><h4>재고</h4></div>
+                <p>펜과 남은 투여 횟수.</p>
               </li>
               <li class="more-card">
-                <div class="more-head"><span class="icon-circle icon-sm"><img src="../img/icons/pulse.svg" width="20" height="20" alt="" /></span><h4 data-i18n="more.items.2.title">증상</h4></div>
-                <p data-i18n="more.items.2.body">느낌과 정도를 간단히.</p>
+                <div class="more-head"><span class="icon-circle icon-sm"><img src="../img/icons/pulse.svg" width="20" height="20" alt="" /></span><h4>증상</h4></div>
+                <p>느낌과 정도를 간단히.</p>
               </li>
               <li class="more-card">
-                <div class="more-head"><span class="icon-circle icon-sm"><img src="../img/icons/spark.svg" width="20" height="20" alt="" /></span><h4 data-i18n="more.items.3.title">배우기</h4></div>
-                <p data-i18n="more.items.3.body">부위 순환, 흔한 부작용, 증량 일정 읽는 법.</p>
+                <div class="more-head"><span class="icon-circle icon-sm"><img src="../img/icons/spark.svg" width="20" height="20" alt="" /></span><h4>배우기</h4></div>
+                <p>부위 순환, 흔한 부작용, 증량 일정 읽는 법.</p>
               </li>
               <li class="more-card">
-                <div class="more-head"><span class="icon-circle icon-sm"><img src="../img/icons/home.svg" width="20" height="20" alt="" /></span><h4 data-i18n="more.items.4.title">위젯</h4><span class="pill" data-i18n="features.premiumTag">프리미엄</span></div>
-                <p data-i18n="more.items.4.body">홈·잠금 화면에서 다음 투여 확인.</p>
+                <div class="more-head"><span class="icon-circle icon-sm"><img src="../img/icons/home.svg" width="20" height="20" alt="" /></span><h4>위젯</h4><span class="pill">프리미엄</span></div>
+                <p>홈·잠금 화면에서 다음 투여 확인.</p>
               </li>
               <li class="more-card">
-                <div class="more-head"><span class="icon-circle icon-sm"><img src="../img/icons/scale.svg" width="20" height="20" alt="" /></span><h4 data-i18n="more.items.5.title">Apple 건강</h4><span class="pill" data-i18n="features.premiumTag">프리미엄</span></div>
-                <p data-i18n="more.items.5.body">체중·걸음·수면 등을 읽어 리포트에 반영.</p>
+                <div class="more-head"><span class="icon-circle icon-sm"><img src="../img/icons/scale.svg" width="20" height="20" alt="" /></span><h4>Apple 건강</h4><span class="pill">프리미엄</span></div>
+                <p>체중·걸음·수면 등을 읽어 리포트에 반영.</p>
               </li>
             </ul>
           </div>
@@ -302,24 +301,24 @@
       <section class="section section-brand" aria-labelledby="safety-title">
         <div class="container safety">
           <div class="safety-col">
-            <h2 class="section-title title-left" id="safety-title" data-i18n="safety.title">기록을 돕는 도구,
+            <h2 class="section-title title-left" id="safety-title">기록을 돕는 도구,
 의료진을 대신하지 않아요</h2>
             <div class="callout" role="note">
               <img src="../img/icons/clock.svg" width="16" height="16" alt="" />
               <div>
-                <p class="callout-title" data-i18n="safety.calloutTitle">의학적 조언이 아니에요</p>
-                <p data-i18n="safety.callout">Stepdose는 진단·치료·처방을 하지 않습니다. 앱의 증량 단계는 허가 정보에 따른 예시이고, 레벨 곡선은 추정치예요. 용량 변경 등 치료 결정은 반드시 의료진과 상의하세요.</p>
+                <p class="callout-title">의학적 조언이 아니에요</p>
+                <p>Stepdose는 진단·치료·처방을 하지 않습니다. 앱의 증량 단계는 허가 정보에 따른 예시이고, 레벨 곡선은 추정치예요. 용량 변경 등 치료 결정은 반드시 의료진과 상의하세요.</p>
               </div>
             </div>
           </div>
           <div class="privacy-col">
-            <h3 class="privacy-title" data-i18n="privacy.title">내 기록은 내가 정해요</h3>
+            <h3 class="privacy-title">내 기록은 내가 정해요</h3>
             <ul class="privacy-list">
-              <li><img src="../img/icons/shield.svg" width="22" height="22" alt="" /><span data-i18n="privacy.items.0">기록은 기본적으로 기기에만 저장돼요.</span></li>
-              <li><img src="../img/icons/shield.svg" width="22" height="22" alt="" /><span data-i18n="privacy.items.1">클라우드 동기화는 선택이며 로그인이 필요해요.</span></li>
-              <li><img src="../img/icons/shield.svg" width="22" height="22" alt="" /><span data-i18n="privacy.items.2">분석을 요청한 식사 사진은 추정에만 쓰고 서버에 저장하지 않아요.</span></li>
-              <li><img src="../img/icons/shield.svg" width="22" height="22" alt="" /><span data-i18n="privacy.items.3">건강 데이터를 판매하지 않아요.</span></li>
-              <li><img src="../img/icons/shield.svg" width="22" height="22" alt="" /><span data-i18n="privacy.items.4">Stepdose는 어떤 제약사와도 관련이 없어요.</span></li>
+              <li><img src="../img/icons/shield.svg" width="22" height="22" alt="" /><span>기록은 기본적으로 기기에만 저장돼요.</span></li>
+              <li><img src="../img/icons/shield.svg" width="22" height="22" alt="" /><span>클라우드 동기화는 선택이며 로그인이 필요해요.</span></li>
+              <li><img src="../img/icons/shield.svg" width="22" height="22" alt="" /><span>분석을 요청한 식사 사진은 추정에만 쓰고 서버에 저장하지 않아요.</span></li>
+              <li><img src="../img/icons/shield.svg" width="22" height="22" alt="" /><span>건강 데이터를 판매하지 않아요.</span></li>
+              <li><img src="../img/icons/shield.svg" width="22" height="22" alt="" /><span>Stepdose는 어떤 제약사와도 관련이 없어요.</span></li>
             </ul>
           </div>
         </div>
@@ -327,74 +326,74 @@
 
       <section class="section section-gray" id="pricing" aria-labelledby="pricing-title">
         <div class="container">
-          <h2 class="section-title" id="pricing-title" data-i18n="pricing.title">무료로 시작하세요</h2>
-          <p class="section-sub" data-i18n="pricing.sub">기록은 무료로. 전체 기록·인사이트 등은 프리미엄으로.</p>
+          <h2 class="section-title" id="pricing-title">무료로 시작하세요</h2>
+          <p class="section-sub">기록은 무료로. 전체 기록·인사이트 등은 프리미엄으로.</p>
           <div class="plans">
             <div class="plan">
-              <h3 class="plan-name" data-i18n="pricing.free.name">무료</h3>
-              <p class="plan-price" data-i18n="pricing.free.price">₩0</p>
+              <h3 class="plan-name">무료</h3>
+              <p class="plan-price">₩0</p>
               <hr />
               <ul class="benefits">
-                <li data-i18n="pricing.free.items.0">투여 기록·알림·부위 순환</li>
-                <li data-i18n="pricing.free.items.1">레벨 곡선·약물 전환</li>
-                <li data-i18n="pricing.free.items.2">체중·식단·증상·재고 기록</li>
-                <li data-i18n="pricing.free.items.3">배우기</li>
-                <li data-i18n="pricing.free.items.4">의사용 PDF 3회</li>
+                <li>투여 기록·알림·부위 순환</li>
+                <li>레벨 곡선·약물 전환</li>
+                <li>체중·식단·증상·재고 기록</li>
+                <li>배우기</li>
+                <li>의사용 PDF 3회</li>
               </ul>
             </div>
             <div class="plan plan-premium">
-              <h3 class="plan-name" data-i18n="pricing.premium.name">프리미엄</h3>
+              <h3 class="plan-name">프리미엄</h3>
               <div class="price-line">
-                <p class="plan-price"><span aria-hidden="true" data-i18n="pricing.premium.price">월 ₩5,900</span><span class="sr-only" data-i18n="pricing.premium.priceSr">월 5,900원</span></p>
-                <p class="plan-alt"><span aria-hidden="true" data-i18n="pricing.premium.alt">또는 연 ₩39,000</span><span class="sr-only" data-i18n="pricing.premium.altSr">또는 연 39,000원</span></p>
+                <p class="plan-price"><span aria-hidden="true">월 ₩5,900</span><span class="sr-only">월 5,900원</span></p>
+                <p class="plan-alt"><span aria-hidden="true">또는 연 ₩39,000</span><span class="sr-only">또는 연 39,000원</span></p>
               </div>
-              <p class="pill" data-i18n="pricing.premium.trial">연간 구독 · 신규 구독자 7일 무료 체험</p>
+              <p class="pill">연간 구독 · 신규 구독자 7일 무료 체험</p>
               <hr />
-              <p class="plan-lead" data-i18n="pricing.premium.lead">무료 기능 전부, 그리고</p>
+              <p class="plan-lead">무료 기능 전부, 그리고</p>
               <ul class="benefits">
-                <li data-i18n="pricing.premium.items.0">전체 기록 &amp; 추이</li>
-                <li data-i18n="pricing.premium.items.1">증량 인사이트 &amp; 기록 패턴</li>
-                <li data-i18n="pricing.premium.items.2">의사용 PDF 무제한</li>
-                <li data-i18n="pricing.premium.items.3">Apple 건강 연동</li>
-                <li data-i18n="pricing.premium.items.4">사진으로 칼로리·탄단지 추정(하루 20장)</li>
-                <li data-i18n="pricing.premium.items.5">홈·잠금 화면 위젯</li>
+                <li>전체 기록 &amp; 추이</li>
+                <li>증량 인사이트 &amp; 기록 패턴</li>
+                <li>의사용 PDF 무제한</li>
+                <li>Apple 건강 연동</li>
+                <li>사진으로 칼로리·탄단지 추정(하루 20장)</li>
+                <li>홈·잠금 화면 위젯</li>
               </ul>
             </div>
           </div>
-          <p class="notice" data-i18n="pricing.notice">가격은 지역마다 다르며 App Store에 표시된 가격이 적용됩니다. 결제는 Apple 계정으로 청구됩니다. 구독은 현재 기간이 끝나기 24시간 전까지 해지하지 않으면 자동으로 갱신되며, App Store 계정 설정에서 언제든 관리·해지할 수 있습니다.</p>
+          <p class="notice">가격은 지역마다 다르며 App Store에 표시된 가격이 적용됩니다. 결제는 Apple 계정으로 청구됩니다. 구독은 현재 기간이 끝나기 24시간 전까지 해지하지 않으면 자동으로 갱신되며, App Store 계정 설정에서 언제든 관리·해지할 수 있습니다.</p>
         </div>
       </section>
 
       <section class="section" id="faq" aria-labelledby="faq-title">
         <div class="container">
-          <h2 class="section-title title-left" id="faq-title" data-i18n="faq.title">자주 묻는 질문</h2>
+          <h2 class="section-title title-left" id="faq-title">자주 묻는 질문</h2>
           <div class="faq">
             <div class="faq-col">
               <details class="faq-item" open>
-                <summary data-i18n="faq.items.0.q">의학적 조언인가요? 용량을 바꿔 주나요?</summary>
-                <p data-i18n="faq.items.0.a">아니요. Stepdose는 기록 도구예요. 계획된 일정을 알려 줄 뿐 용량을 바꾸지 않아요. 용량 변경은 반드시 의료진과 상의하세요.</p>
+                <summary>의학적 조언인가요? 용량을 바꿔 주나요?</summary>
+                <p>아니요. Stepdose는 기록 도구예요. 계획된 일정을 알려 줄 뿐 용량을 바꾸지 않아요. 용량 변경은 반드시 의료진과 상의하세요.</p>
               </details>
               <details class="faq-item" open>
-                <summary data-i18n="faq.items.1.q">어떤 약을 기록할 수 있나요?</summary>
-                <p data-i18n="faq.items.1.a">세마글루타이드, 터제파타이드, 리라글루타이드, 둘라글루타이드, 엑세나타이드(주사·먹는 약). 목록에 없는 약은 직접 입력할 수 있어요. 어떤 제약사와도 관련이 없어요.</p>
+                <summary>어떤 약을 기록할 수 있나요?</summary>
+                <p>세마글루타이드, 터제파타이드, 리라글루타이드, 둘라글루타이드, 엑세나타이드(주사·먹는 약). 목록에 없는 약은 직접 입력할 수 있어요. 어떤 제약사와도 관련이 없어요.</p>
               </details>
               <details class="faq-item">
-                <summary data-i18n="faq.items.2.q">가입해야 하나요?</summary>
-                <p data-i18n="faq.items.2.a">아니요. 게스트로 바로 쓸 수 있어요. Apple·Google 로그인은 선택이며 클라우드 동기화에만 쓰여요.</p>
+                <summary>가입해야 하나요?</summary>
+                <p>아니요. 게스트로 바로 쓸 수 있어요. Apple·Google 로그인은 선택이며 클라우드 동기화에만 쓰여요.</p>
               </details>
             </div>
             <div class="faq-col">
               <details class="faq-item">
-                <summary data-i18n="faq.items.3.q">기록은 어디에 저장되나요?</summary>
-                <p data-i18n="faq.items.3.a">기본적으로 기기에만 저장돼요. 로그인하면 클라우드에 동기화돼요. 건강 데이터를 판매하지 않아요.</p>
+                <summary>기록은 어디에 저장되나요?</summary>
+                <p>기본적으로 기기에만 저장돼요. 로그인하면 클라우드에 동기화돼요. 건강 데이터를 판매하지 않아요.</p>
               </details>
               <details class="faq-item">
-                <summary data-i18n="faq.items.4.q">Android에서도 쓸 수 있나요?</summary>
-                <p data-i18n="faq.items.4.a">Google Play 출시를 준비하고 있어요. 지금은 iPhone에서 쓸 수 있어요.</p>
+                <summary>Android에서도 쓸 수 있나요?</summary>
+                <p>Google Play 출시를 준비하고 있어요. 지금은 iPhone에서 쓸 수 있어요.</p>
               </details>
               <details class="faq-item">
-                <summary data-i18n="faq.items.5.q">구독 해지·계정 삭제는 어떻게 하나요?</summary>
-                <p data-i18n="faq.items.5.a">구독은 App Store 계정 설정에서 언제든 해지할 수 있어요. 계정과 동기화된 데이터 삭제는 '계정 삭제' 페이지를 보세요.</p>
+                <summary>구독 해지·계정 삭제는 어떻게 하나요?</summary>
+                <p>구독은 App Store 계정 설정에서 언제든 해지할 수 있어요. 계정과 동기화된 데이터 삭제는 '계정 삭제' 페이지를 보세요.</p>
               </details>
             </div>
           </div>
@@ -404,11 +403,11 @@
       <section class="cta" aria-labelledby="cta-title">
         <div class="container cta-inner">
           <img class="cta-icon" src="../img/app-icon.png" width="80" height="80" alt="" loading="lazy" />
-          <h2 class="cta-title" id="cta-title" data-i18n="cta.title">GLP-1 치료 기록,
+          <h2 class="cta-title" id="cta-title">GLP-1 치료 기록,
 한 곳에서</h2>
-          <p class="cta-sub" data-i18n="cta.sub">iPhone에서 무료로 시작하세요.</p>
-          <a class="cta-link" href="https://apps.apple.com/app/id6790291712" data-i18n="cta.link">App Store에서 받기 →</a>
-          <p class="cta-play" data-i18n="cta.play">Google Play 출시 준비 중</p>
+          <p class="cta-sub">iPhone에서 무료로 시작하세요.</p>
+          <a class="cta-link" href="https://apps.apple.com/app/id6790291712">App Store에서 받기 →</a>
+          <p class="cta-play">Google Play 출시 준비 중</p>
         </div>
       </section>
     </main>
@@ -419,19 +418,19 @@
           <div class="footer-brand">
             <img src="../img/app-icon.png" width="28" height="28" alt="" loading="lazy" />
             <span class="footer-name">Stepdose</span>
-            <span class="footer-copy" data-i18n="footer.copy">© 2026 CodeForge</span>
+            <span class="footer-copy">© 2026 CodeForge</span>
           </div>
-          <nav class="footer-links" aria-label="법률 정보" data-i18n-aria="a11y.legal">
-            <a href="../privacy/?lang=ko" data-i18n="footer.privacy">개인정보처리방침</a>
-            <a href="../term/?lang=ko" data-i18n="footer.terms">이용약관</a>
-            <a href="../support/?lang=ko" data-i18n="footer.support">고객 지원</a>
-            <a href="../delete/?lang=ko" data-i18n="footer.delete">계정 삭제</a>
+          <nav class="footer-links" aria-label="법률 정보">
+            <a href="../privacy/?lang=ko">개인정보처리방침</a>
+            <a href="../term/?lang=ko">이용약관</a>
+            <a href="../support/?lang=ko">고객 지원</a>
+            <a href="../delete/?lang=ko">계정 삭제</a>
             <a href="mailto:admin@getcodeforge.dev">admin@getcodeforge.dev</a>
           </nav>
         </div>
         <hr />
-        <p class="disclaimer" data-i18n="footer.disclaimer">Stepdose는 기록 도구이며 의학적 조언이 아닙니다.</p>
-        <p class="trademark" data-i18n="footer.trademark">Apple, Apple 로고, App Store는 미국 및 기타 국가에 등록된 Apple Inc.의 상표입니다. Google Play 및 Google Play 로고는 Google LLC의 상표입니다.</p>
+        <p class="disclaimer">Stepdose는 기록 도구이며 의학적 조언이 아닙니다.</p>
+        <p class="trademark">Apple, Apple 로고, App Store는 미국 및 기타 국가에 등록된 Apple Inc.의 상표입니다. Google Play 및 Google Play 로고는 Google LLC의 상표입니다.</p>
       </div>
     </footer>
   </body>

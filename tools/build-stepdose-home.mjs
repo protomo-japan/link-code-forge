@@ -4,8 +4,8 @@
 //   node tools/build-stepdose-home.mjs --check  → 파일이 지금 원본과 같은지 확인만 한다(다르면 종료 코드 1).
 //
 // 원본: tools/stepdose-home.template.html(구조) + stepdose/js/content/<lang>.js(문구) + stepdose/js/lang.js(언어 목록·이름).
-// 문구는 모두 이스케이프해서 넣는다(문구에 HTML을 쓰지 않는다).
-import { readFileSync, writeFileSync, mkdirSync } from "node:fs";
+// 템플릿의 자리표시: {{t:키}} = 글자(이스케이프), {{a:키}} = 속성값(이스케이프), {{이름}} = 아래 fixed의 구조 값.
+import { readFileSync, writeFileSync, mkdirSync, realpathSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import vm from "node:vm";
@@ -29,9 +29,9 @@ export function loadContent(langs) {
   return box.window.STEPDOSE_HOME;
 }
 
-const escText = (s) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
-const escAttr = (s) => escText(s).replace(/"/g, "&quot;");
-const get = (obj, path) => path.split(".").reduce((n, k) => (n == null ? undefined : n[k]), obj);
+export const escText = (s) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+export const escAttr = (s) => escText(s).replace(/"/g, "&quot;");
+export const get = (obj, path) => path.split(".").reduce((n, k) => (n == null ? undefined : n[k]), obj);
 
 // 영어는 /stepdose/, 나머지는 /stepdose/<lang>/
 export const pageUrl = (lang) => (lang === "en" ? SITE : `${SITE}${lang}/`);
@@ -47,7 +47,7 @@ export function buildPage(lang, ctx) {
   };
   const root = lang === "en" ? "" : "../";
   // 메뉴 링크: 지금 페이지 기준 상대 주소
-  const hrefTo = (other) => (other === lang ? "./" : `${root}${other === "en" ? "" : `${other}/`}` || "./");
+  const hrefTo = (other) => (other === lang ? "./" : `${root}${other === "en" ? "" : `${other}/`}`);
   const ogTitle = `Stepdose — ${need("hero.title").replace(/\n/g, lang === "ja" || lang === "zh" ? "" : " ")}`;
   const jsonLd = JSON.stringify(
     {
@@ -73,6 +73,8 @@ export function buildPage(lang, ctx) {
   const fixed = {
     HTML_LANG: Lang.htmlLang(lang),
     ROOT_ATTR: lang === "en" ? " data-home-root" : "",
+    DEFER: lang === "en" ? "" : " defer",
+    OG_TITLE: escAttr(ogTitle),
     SELF_URL: pageUrl(lang),
     HREFLANG: [
       ...Lang.SUPPORTED.map((l) => `    <link rel="alternate" hreflang="${Lang.htmlLang(l)}" href="${pageUrl(l)}" />`),
@@ -95,18 +97,13 @@ export function buildPage(lang, ctx) {
     Q: lang === "en" ? "" : `?lang=${lang}`,
   };
 
-  let html = template.replace(/\{\{(t|a):([\w.]+)\}\}|\{\{([A-Z_]+)\}\}/g, (m, kind, key, name) => {
+  const html = template.replace(/\{\{(t|a):([\w.]+)\}\}|\{\{([A-Z_]+)\}\}/g, (m, kind, key, name) => {
     if (name) {
       if (!(name in fixed)) throw new Error(`알 수 없는 자리표시 ${m}`);
       return fixed[name];
     }
-    const value = key === "OG_TITLE" ? ogTitle : need(key);
-    return kind === "t" ? escText(value) : escAttr(value);
+    return kind === "t" ? escText(need(key)) : escAttr(need(key));
   });
-  // data-i18n 요소의 글자(안에 태그가 없는 요소만 — 템플릿 검사로 보장)
-  html = html.replace(/(<(\w+)\b[^>]*\sdata-i18n="([^"]+)"[^>]*>)([^<]*)(<\/\2>)/g, (m, open, tag, key, _old, close) => `${open}${escText(need(key))}${close}`);
-  html = html.replace(/<img\b[^>]*\sdata-i18n-alt="([^"]+)"[^>]*>/g, (tag, key) => tag.replace(/\salt="[^"]*"/, ` alt="${escAttr(need(key))}"`));
-  html = html.replace(/\saria-label="[^"]*"(\s+data-i18n-aria="([^"]+)")/g, (m, rest, key) => ` aria-label="${escAttr(need(key))}"${rest}`);
   if (/\{\{|\}\}/.test(html)) throw new Error(`${lang}: 남은 자리표시`);
   return html;
 }
@@ -115,15 +112,12 @@ export function buildAll() {
   const Lang = loadLang();
   const content = loadContent(Lang.SUPPORTED);
   const template = readFileSync(join(REPO, "tools/stepdose-home.template.html"), "utf8");
-  // 모든 data-i18n 요소는 안에 태그가 없어야 한다(있으면 위 치환이 놓친다)
-  const all = [...template.matchAll(/data-i18n="([^"]+)"/g)].length;
-  const simple = [...template.matchAll(/<(\w+)\b[^>]*\sdata-i18n="[^"]+"[^>]*>[^<]*<\/\1>/g)].length;
-  if (all !== simple) throw new Error(`템플릿: data-i18n 요소 ${all - simple}개 안에 태그가 있음`);
   const ctx = { Lang, content, template };
   return Object.fromEntries(Lang.SUPPORTED.map((lang) => [pageFile(lang), buildPage(lang, ctx)]));
 }
 
-if (process.argv[1] === fileURLToPath(import.meta.url)) {
+// 직접 실행했을 때만(테스트가 import할 때는 쓰지 않음). 심볼릭 링크·대소문자가 달라도 같은 파일로 본다.
+if (process.argv[1] && realpathSync(process.argv[1]) === realpathSync(fileURLToPath(import.meta.url))) {
   const pages = buildAll();
   const check = process.argv.includes("--check");
   let stale = 0;
