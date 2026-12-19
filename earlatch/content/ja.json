@@ -1,0 +1,134 @@
+{
+  "meta": {
+    "langName": "日本語",
+    "title": "EarLatch – 会議中はAirPodsをMacにつないだままに",
+    "description": "会議が始まると、EarLatchがAirPodsをMacに接続し、会議が終わるまでそのままにします。Macのメニューバーアプリ。アカウント不要、トラッキングなし。"
+  },
+  "nav": {
+    "skip": "本文へスキップ",
+    "features": "機能",
+    "how": "仕組み",
+    "pricing": "価格",
+    "faq": "よくある質問",
+    "support": "サポート",
+    "language": "言語"
+  },
+  "hero": {
+    "eyebrow": "Mac用 · メニューバーに常駐",
+    "title": "会議のあいだ、AirPodsはずっとMacに",
+    "sub": "会議が始まると、EarLatchがAirPodsをMacに接続します。通話中にiPhoneに切り替わっても、EarLatchがすぐに取り戻します。",
+    "cta": "Mac App StoreでEarLatchを入手",
+    "note": "7日間無料体験 · 買い切り · macOS 14以降",
+    "shotAlt": "会議中のEarLatchメニューバーパネル：AirPods ProがこのMacに接続中"
+  },
+  "facts": [
+    "Zoom、Teams、Webex、Slack、FaceTimeに対応",
+    "ブラウザの会議はマイクの使用で検出",
+    "音声を聞くことは一切ありません",
+    "アカウントもサブスクリプションも不要"
+  ],
+  "how": {
+    "eyebrow": "仕組み",
+    "title": "一度設定すれば、あとは忘れていられます。",
+    "steps": [
+      { "title": "AirPodsを選ぶ", "body": "初回起動時に、EarLatchに任せるヘッドフォンを選びます。" },
+      { "title": "会議に参加する", "body": "ZoomやTeamsなど、どのアプリでもマイクを使い始めると、EarLatchがAirPodsをMacに接続します。" },
+      { "title": "つないだままに", "body": "iPhoneに取られても、EarLatchが取り戻します。会議Appが終了するか、マイクが30秒間オフになると解放します。" }
+    ]
+  },
+  "features": {
+    "eyebrow": "機能",
+    "title": "邪魔にならないように作りました",
+    "items": [
+      { "title": "メニューバーに常駐", "body": "Dockアイコンも、管理するウインドウもありません。クリックひとつで今すぐ接続、または今回の会議だけ解放できます。", "alt": "進行中の会議を表示しているメニューバーのEarLatchパネル" },
+      { "title": "何を会議とみなすかは自分で決める", "body": "会議Appを個別にオン／オフでき、マイクの使用で会議を検出するかどうかも選べます。Google Meetなどブラウザでの会議もカバーします。", "alt": "会議Appごとにスイッチがある、EarLatchの「会議の検出」設定" },
+      { "title": "設定は一度だけ", "body": "イヤホンを選び、ログイン時にEarLatchが開くようにしておけば、あとはおまかせ。AirPods、AirPods Pro、AirPods Max、Beats、その他のBluetoothヘッドフォンで使えます。", "alt": "EarLatchの「一般」設定：イヤホン、状況、ログイン時に開く" }
+    ]
+  },
+  "privacy": {
+    "eyebrow": "プライバシーを最優先に設計",
+    "title": "マイクがオンなのはわかっても、ひと言も聞きません。",
+    "points": [
+      { "title": "音声を録音しません", "body": "EarLatchが確認するのは、マイクが使用中かどうかだけ。マイクへのアクセス許可も求めません。" },
+      { "title": "Macの外には何も出ません", "body": "アカウントも、分析も、広告もありません。通信する独自のサーバもありません。" },
+      { "title": "購入はAppleを通じて", "body": "無料体験と購入はApp Storeを通じて行われます。支払い情報を私たちが見ることはありません。" }
+    ]
+  },
+  "pricing": {
+    "eyebrow": "価格",
+    "title": "無料で試して、一度だけ購入。",
+    "sub": "サブスクリプションではありません。価格は国によって異なり、購入前にApp Storeで表示されます。",
+    "trial": {
+      "name": "7日間無料体験",
+      "price": "無料",
+      "unit": "7日間",
+      "items": ["すべての機能を制限なく", "「7日間の無料体験を開始」を選ぶと開始", "終了しても自動で課金されません"]
+    },
+    "full": {
+      "name": "EarLatch フルバージョン",
+      "price": "$1.99",
+      "unit": "買い切り、米国価格",
+      "items": ["無料体験の終了後もEarLatchを使い続けられます", "ほかのMacでも復元できます"]
+    }
+  },
+  "faq": {
+    "eyebrow": "よくある質問",
+    "title": "質問",
+    "items": [
+      { "q": "EarLatchは会議の内容を聞いていますか？", "a": "いいえ。どのアプリがマイクを使っているかを確認するだけです。音声を聞いたり、録音したり、分析したりすることはなく、マイクへのアクセス許可も求めません。" },
+      { "q": "どのヘッドフォンで使えますか？", "a": "Macとペアリングした、AirPods、AirPods Pro、AirPods Max、Beats、その他のBluetoothヘッドフォンで使えます。" },
+      { "q": "どの会議を検出しますか？", "a": "Zoom、Microsoft Teams、Webex、Slack、FaceTimeに加え、ブラウザのGoogle Meetなど、マイクを使い始めたあらゆるアプリを検出します。それぞれ設定でオフにできます。" },
+      { "q": "無料体験が終わるとどうなりますか？", "a": "フルバージョンを購入するまで、EarLatchはAirPodsを接続しなくなります。自動で課金されることはありません。" },
+      { "q": "新しいMacを買いました。もう一度支払う必要がありますか？", "a": "いいえ。同じApple Accountでサインインし、設定 › ライセンス › 購入を復元 を選んでください。" }
+    ]
+  },
+  "cta": {
+    "title": "AirPodsは、会議のある場所に。",
+    "link": "Mac App StoreでEarLatchを入手"
+  },
+  "footer": {
+    "privacy": "プライバシーポリシー",
+    "terms": "利用規約",
+    "support": "サポート",
+    "legal": "Apple、Appleのロゴ、AirPods、Mac、App Storeは、米国およびその他の国で登録されたApple Inc.の商標です。EarLatchはApple、Zoom、Microsoft、Cisco、Slackとは提携していません。"
+  },
+  "supportPage": {
+    "title": "EarLatch サポート",
+    "lead": "AirPodsの接続、会議の検出、購入についてのヘルプです。",
+    "emailLabel": "メールでのお問い合わせ",
+    "emailNote": "macOSのバージョンと、お使いのヘッドフォンと会議Appをお知らせください。EarLatchはデータを一切収集しないため、お知らせいただいた内容しかわかりません。",
+    "sections": [
+      { "h": "はじめに", "ordered": true, "list": ["「システム設定」›「Bluetooth」で、AirPods（またはほかのBluetoothヘッドフォン）をMacとペアリングします。", "メニューバーからEarLatchを開き、ヘッドフォンを選びます。", "会議を始めます。EarLatchがヘッドフォンをMacに接続し、会議が終わるまでそのままにします。"] },
+      { "h": "EarLatchがAirPodsを接続しない", "list": ["「システム設定」›「Bluetooth」で、AirPodsがこのMacとペアリングされているか確認します。", "EarLatchの設定 › 一般 で、正しいイヤホンが選択され、「EarLatchをオンにする」がオンになっているか確認します。", "AirPodsをケースから出し、Macの近くに置きます。"] },
+      { "h": "EarLatchが会議に気づかない", "list": ["設定 › 会議の検出 を開き、お使いの会議Appがオンになっているか確認します。", "Google Meetなどブラウザでの会議の場合は、「マイクの使用で会議を検出」をオンにします。", "会議Appが終了するか、マイクが30秒間オフになると、会議は終了したとみなされます。"] },
+      { "h": "接続に失敗しても通知が届かない", "p": "EarLatchの通知をオンにしてください：設定 › 一般 › 通知 › システム設定を開く。" },
+      { "h": "購入と返金", "list": ["7日間無料体験とフルバージョンは、設定 › ライセンス とメニューバーのパネルにあります。", "新しいMacですか？ 同じApple Accountでサインインし、「購入を復元」を選んでください。", "購入はAppleが処理します。返金をリクエストするには、reportaproblem.apple.com にアクセスしてください。"] },
+      { "h": "システム要件", "p": "macOS 14 Sonoma以降と、AirPods、AirPods Pro、AirPods Max、Beats、またはその他のBluetoothヘッドフォン。" }
+    ]
+  },
+  "privacyPage": {
+    "title": "プライバシーポリシー",
+    "updated": "最終更新日：2026年12月19日",
+    "lead": "EarLatchは、個人情報を収集、サーバに保存、販売、共有することは一切ありません。すべての処理はお使いのMac上で行われます。",
+    "sections": [
+      { "h": "EarLatchがMacで使用する情報", "p": "EarLatchは動作のために、Mac上で次の情報を読み取ります。これらがどこかに送信されることはありません。", "list": ["マイクが使用中かどうか — 会議が始まったことを知るためです。音声を聞いたり、録音したり、分析したりすることはなく、マイクへのアクセス許可も求めません。", "実行中の会議App（Zoom、Microsoft Teams、Webex、Slack、FaceTimeなど）。", "Bluetoothヘッドフォン — ペアリング済みのヘッドフォンを確認し、Macに接続するためです。", "設定 — お使いのMacにのみ保存されます。"] },
+      { "h": "購入", "p": "無料体験と買い切りの購入は、App Storeを通じてAppleが処理します。EarLatchがAppleから受け取るのは購入の確認だけで、支払い情報やApple Accountの情報を見ることはありません。" },
+      { "h": "分析、広告、トラッキング", "p": "EarLatchには、分析、広告、いかなる種類のトラッキングもありません。アカウントを作成せず、開発者が運営するサーバに接続することもありません。" },
+      { "h": "子ども", "p": "EarLatchは、子どもを含め、誰からも故意に情報を収集しません。" },
+      { "h": "変更", "p": "このポリシーを変更した場合は、新しい日付とともに更新版をこのアドレスに掲載します。" },
+      { "h": "お問い合わせ", "p": "このポリシーに関するお問い合わせ：{email}" }
+    ]
+  },
+  "termsPage": {
+    "title": "利用規約",
+    "updated": "最終更新日：2026年12月19日",
+    "lead": "EarLatchは、App StoreのAppに関するAppleの標準使用許諾契約（「標準EULA」）に基づいて使用許諾されます。本規約は、EarLatchに固有のいくつかの事項を追加するものです。",
+    "sections": [
+      { "h": "使用許諾", "p": "EarLatchのご利用には、Appleの「ライセンス対象アプリケーションエンドユーザ使用許諾契約」が適用されます：{eula}。本規約と矛盾する場合は、標準EULAが優先されます。" },
+      { "h": "無料体験と購入", "p": "7日間無料体験は、自動で更新されることも課金されることもありません。終了後もEarLatchを使い続けるには、1回限りのApp内課金が必要です。価格は購入前にApp Storeに表示されます。返金はAppleが処理します。" },
+      { "h": "EarLatchにできること、できないこと", "p": "EarLatchは、ヘッドフォンをMacに接続するようmacOSに要求します。Bluetooth、iPhone、その他のデバイスがヘッドフォンを取ることは依然としてあり、接続に失敗する場合もあります。EarLatchは「現状のまま」提供され、ヘッドフォンを常に接続したままにすることを保証するものではありません。" },
+      { "h": "商標", "p": "AirPods、Mac、App Storeは、Apple Inc.の商標です。Zoom、Microsoft Teams、Webex、Slackは、それぞれの所有者の商標です。EarLatchはこれらと提携しておらず、承認も受けていません。" },
+      { "h": "お問い合わせ", "p": "{email}" }
+    ]
+  }
+}

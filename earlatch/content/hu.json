@@ -1,0 +1,134 @@
+{
+  "meta": {
+    "langName": "Magyar",
+    "title": "EarLatch – Az AirPods a Macen marad az értekezletek alatt",
+    "description": "Amikor értekezlet kezdődik, az EarLatch átviszi az AirPods fülhallgatót a Macre, és ott tartja, amíg az értekezlet véget nem ér. Menüsoralkalmazás Machez. Fiók és követés nélkül."
+  },
+  "nav": {
+    "skip": "Ugrás a tartalomhoz",
+    "features": "Funkciók",
+    "how": "Hogyan működik",
+    "pricing": "Ár",
+    "faq": "GYIK",
+    "support": "Támogatás",
+    "language": "Nyelv"
+  },
+  "hero": {
+    "eyebrow": "Machez · a menüsorban él",
+    "title": "Az AirPods az egész értekezlet alatt a Macen marad",
+    "sub": "Amikor értekezlet kezdődik, az EarLatch átviszi az AirPods fülhallgatót a Macre. Ha hívás közben az iPhone elveszi, az EarLatch azonnal visszahozza.",
+    "cta": "Töltse le az EarLatch-et a Mac App Store-ból",
+    "note": "7 napos ingyenes próbaidő · Egyszeri vásárlás · macOS 14 vagy újabb",
+    "shotAlt": "Az EarLatch menüsorpanelje értekezlet közben: az AirPods Pro ehhez a Machez csatlakozik"
+  },
+  "facts": [
+    "Működik a Zoommal, a Teamsszel, a Webexszel, a Slackkel és a FaceTime-mal",
+    "A böngészős értekezleteket a mikrofonhasználat alapján észleli",
+    "Soha nem hallgatja a hangot",
+    "Nincs fiók, nincs előfizetés"
+  ],
+  "how": {
+    "eyebrow": "Hogyan működik",
+    "title": "Egyszer beállítja. Elfelejti, hogy ott van.",
+    "steps": [
+      { "title": "Válassza ki az AirPods-t", "body": "Az első indításkor válassza ki, melyik fülhallgatóra vigyázzon az EarLatch." },
+      { "title": "Csatlakozzon egy értekezlethez", "body": "Amikor a Zoom, a Teams vagy bármely alkalmazás használni kezdi a mikrofont, az EarLatch a Machez csatlakoztatja az AirPods-t." },
+      { "title": "Ott marad", "body": "Ha az iPhone elveszi, az EarLatch visszahozza. Akkor engedi el, amikor az értekezlet-alkalmazás kilép, vagy a mikrofon 30 másodperce ki van kapcsolva." }
+    ]
+  },
+  "features": {
+    "eyebrow": "Funkciók",
+    "title": "Úgy készült, hogy ne legyen útban",
+    "items": [
+      { "title": "A menüsorban él", "body": "Nincs Dock-ikon, nincsenek kezelendő ablakok. Egy kattintással azonnal csatlakoztat, vagy elengedi a fülhallgatót az aktuális értekezletre.", "alt": "Az EarLatch panelje a menüsorban egy folyamatban lévő értekezlettel" },
+      { "title": "Ön dönti el, mi számít értekezletnek", "body": "Kapcsolja be vagy ki az értekezlet-alkalmazásokat, és döntse el, hogy a mikrofonhasználat alapján észlelje-e az értekezleteket — ez lefedi a Google Meetet és a többi böngészős értekezletet.", "alt": "Az EarLatch Értekezletek észlelése beállításai, minden értekezlet-alkalmazáshoz külön kapcsolóval" },
+      { "title": "Egyszer beállítja", "body": "Válassza ki a fülhallgatót, nyissa meg az EarLatch-et bejelentkezéskor, és hagyja dolgozni. Működik AirPods, AirPods Pro, AirPods Max, Beats és más Bluetooth-fülhallgatókkal.", "alt": "Az EarLatch Általános beállításai: fülhallgató, állapot és megnyitás bejelentkezéskor" }
+    ]
+  },
+  "privacy": {
+    "eyebrow": "Adatvédelem alapból",
+    "title": "Tudja, hogy be van kapcsolva a mikrofon. Egy szót sem hall.",
+    "points": [
+      { "title": "Soha nem rögzít hangot", "body": "Az EarLatch csak azt ellenőrzi, hogy használatban van-e a mikrofon. Nem kér mikrofonengedélyt." },
+      { "title": "Semmi sem hagyja el a Macet", "body": "Nincs fiók, nincs analitika, nincsenek hirdetések, és nincs saját szerverünk, amellyel kommunikálna." },
+      { "title": "Vásárlás az Apple-ön keresztül", "body": "A próbaidő és a vásárlás az App Store-on keresztül történik. A fizetési adatait soha nem látjuk." }
+    ]
+  },
+  "pricing": {
+    "eyebrow": "Ár",
+    "title": "Próbálja ki ingyen. Vegye meg egyszer.",
+    "sub": "Nincs előfizetés. Az árak országonként eltérnek — az App Store vásárlás előtt megmutatja az Önére vonatkozót.",
+    "trial": {
+      "name": "7 napos ingyenes próbaidő",
+      "price": "Ingyenes",
+      "unit": "7 napig",
+      "items": ["Minden funkció, korlátozás nélkül", "Akkor kezdődik, amikor a „7 napos ingyenes próbaidő indítása” lehetőséget választja", "A végén nincs automatikus terhelés"]
+    },
+    "full": {
+      "name": "EarLatch teljes verzió",
+      "price": "$1.99",
+      "unit": "egyszeri, amerikai ár",
+      "items": ["Az EarLatch további használata a próbaidő után", "Visszaállítható a többi Macen is"]
+    }
+  },
+  "faq": {
+    "eyebrow": "GYIK",
+    "title": "Kérdések",
+    "items": [
+      { "q": "Hallgatja az EarLatch az értekezleteimet?", "a": "Nem. Csak azt ellenőrzi, hogy valamelyik alkalmazás használja-e a mikrofont. Soha nem hallgatja, nem rögzíti és nem elemzi a hangot, és nem kér mikrofonengedélyt." },
+      { "q": "Milyen fülhallgatók működnek?", "a": "AirPods, AirPods Pro, AirPods Max, Beats és más, a Mackel párosított Bluetooth-fülhallgatók." },
+      { "q": "Milyen értekezleteket észlel?", "a": "Zoom, Microsoft Teams, Webex, Slack és FaceTime — valamint bármely alkalmazás, amely használni kezdi a mikrofont, például a Google Meet a böngészőben. Mindegyiket kikapcsolhatja a Beállításokban." },
+      { "q": "Mi történik, amikor lejár a próbaidő?", "a": "Az EarLatch nem csatlakoztatja tovább az AirPods-t, amíg meg nem veszi a teljes verziót. Semmit sem terhelünk automatikusan." },
+      { "q": "Új Macem van. Újra fizetnem kell?", "a": "Nem. Jelentkezzen be ugyanazzal az Apple-fiókkal, és válassza a Beállítások › Licenc › Vásárlások visszaállítása lehetőséget." }
+    ]
+  },
+  "cta": {
+    "title": "Tartsa az AirPods-t ott, ahol az értekezlet van.",
+    "link": "Töltse le az EarLatch-et a Mac App Store-ból"
+  },
+  "footer": {
+    "privacy": "Adatvédelmi irányelvek",
+    "terms": "Felhasználási feltételek",
+    "support": "Támogatás",
+    "legal": "Az Apple, az Apple logó, az AirPods, a Mac és az App Store az Apple Inc. védjegyei, amelyeket az Egyesült Államokban és más országokban bejegyeztek. Az EarLatch nem áll kapcsolatban az Apple, a Zoom, a Microsoft, a Cisco vagy a Slack vállalattal."
+  },
+  "supportPage": {
+    "title": "EarLatch-támogatás",
+    "lead": "Segítség az AirPods csatlakoztatásához, az értekezletek észleléséhez és a vásárláshoz.",
+    "emailLabel": "E-mailes támogatás",
+    "emailNote": "Írja meg a macOS verzióját, valamint azt, hogy milyen fülhallgatót és értekezlet-alkalmazást használ. Az EarLatch semmilyen adatot nem gyűjt, így csak azt tudjuk, amit Ön elmond.",
+    "sections": [
+      { "h": "Első lépések", "ordered": true, "list": ["Párosítsa az AirPods-t (vagy más Bluetooth-fülhallgatót) a Mackel a Rendszerbeállítások › Bluetooth menüpontban.", "Nyissa meg az EarLatch-et a menüsorból, és válassza ki a fülhallgatót.", "Kezdjen egy értekezletet. Az EarLatch a Machez csatlakoztatja a fülhallgatót, és ott tartja, amíg az értekezlet véget nem ér."] },
+      { "h": "Az EarLatch nem csatlakoztatja az AirPods-t", "list": ["Ellenőrizze, hogy az AirPods párosítva van-e ezzel a Mackel a Rendszerbeállítások › Bluetooth menüpontban.", "Az EarLatch Beállítások › Általános lapján győződjön meg arról, hogy a megfelelő fülhallgató van kiválasztva, és az „EarLatch bekapcsolása” be van kapcsolva.", "Tartsa az AirPods-t a tokon kívül, a Mac közelében."] },
+      { "h": "Az EarLatch nem veszi észre az értekezletet", "list": ["Nyissa meg a Beállítások › Értekezletek észlelése lapot, és ellenőrizze, hogy az értekezlet-alkalmazása be van-e kapcsolva.", "A Google Meethez és más böngészős értekezletekhez kapcsolja be az „Értekezletek észlelése a mikrofonhasználat alapján” lehetőséget.", "Az értekezlet akkor ér véget, amikor az értekezlet-alkalmazás kilép, vagy a mikrofon 30 másodperce ki van kapcsolva."] },
+      { "h": "Nem kapok értesítést, ha a csatlakozás sikertelen", "p": "Kapcsolja be az EarLatch értesítéseit: Beállítások › Általános › Értesítések › Rendszerbeállítások megnyitása." },
+      { "h": "Vásárlás és visszatérítés", "list": ["A 7 napos ingyenes próbaidő és a teljes verzió a Beállítások › Licenc lapon és a menüsorpanelen található.", "Új Mac? Jelentkezzen be ugyanazzal az Apple-fiókkal, és válassza a Vásárlások visszaállítása lehetőséget.", "A vásárlásokat az Apple kezeli. Visszatérítést a reportaproblem.apple.com oldalon kérhet."] },
+      { "h": "Rendszerkövetelmények", "p": "macOS 14 Sonoma vagy újabb, valamint AirPods, AirPods Pro, AirPods Max, Beats vagy más Bluetooth-fülhallgató." }
+    ]
+  },
+  "privacyPage": {
+    "title": "Adatvédelmi irányelvek",
+    "updated": "Utolsó frissítés: 2026. december 19.",
+    "lead": "Az EarLatch semmilyen személyes adatot nem gyűjt, nem tárol szerveren, nem ad el és nem oszt meg. Minden, amit csinál, a Macen történik.",
+    "sections": [
+      { "h": "Mit használ az EarLatch a Macen", "p": "A működéshez az EarLatch a következőket olvassa a Macen. Ezek egyikét sem küldi el sehová.", "list": ["Használatban van-e a mikrofon — hogy tudja, elkezdődött-e egy értekezlet. Soha nem hallgatja, nem rögzíti és nem elemzi a hangot, és nem kér mikrofonengedélyt.", "Mely értekezlet-alkalmazások futnak, például a Zoom, a Microsoft Teams, a Webex, a Slack vagy a FaceTime.", "A Bluetooth-fülhallgatók — hogy lássa a párosított fülhallgatókat, és a Machez csatlakoztassa őket.", "A beállítások — kizárólag a Macen tárolva."] },
+      { "h": "Vásárlás", "p": "Az ingyenes próbaidőt és az egyszeri vásárlást az Apple kezeli az App Store-on keresztül. Az EarLatch csak a vásárlás visszaigazolását kapja meg az Apple-től; a fizetési adatait és az Apple-fiók adatait soha nem látja." },
+      { "h": "Analitika, hirdetések és követés", "p": "Az EarLatch-ben nincs analitika, nincsenek hirdetések, és semmilyen követés sincs. Nem hoz létre fiókot, és nem csatlakozik a fejlesztő által üzemeltetett szerverhez." },
+      { "h": "Gyermekek", "p": "Az EarLatch tudatosan senkitől sem gyűjt adatot, így gyermekektől sem." },
+      { "h": "Módosítások", "p": "Ha ezek az irányelvek megváltoznak, a frissített változat új dátummal ezen a címen jelenik meg." },
+      { "h": "Kapcsolat", "p": "Kérdések ezekkel az irányelvekkel kapcsolatban: {email}" }
+    ]
+  },
+  "termsPage": {
+    "title": "Felhasználási feltételek",
+    "updated": "Utolsó frissítés: 2026. december 19.",
+    "lead": "Az EarLatch-et az Apple App Store-alkalmazásokra vonatkozó szabványos licencszerződése (a „Szabványos EULA”) alapján licenceljük Önnek. Ezek a feltételek néhány, kifejezetten az EarLatch-re vonatkozó ponttal egészítik ki.",
+    "sections": [
+      { "h": "Licenc", "p": "Az EarLatch használatára az Apple licencelt alkalmazásokra vonatkozó végfelhasználói licencszerződése az irányadó: {eula}. Ha ezek a feltételek ellentmondanak annak, a Szabványos EULA az irányadó." },
+      { "h": "Próbaidő és vásárlás", "p": "A 7 napos ingyenes próbaidő nem újul meg, és nem jár automatikus terheléssel. Lejárta után egyszeri, alkalmazáson belüli vásárlás szükséges az EarLatch további használatához. Az árakat az App Store vásárlás előtt megjeleníti. A visszatérítést az Apple kezeli." },
+      { "h": "Mire képes és mire nem az EarLatch", "p": "Az EarLatch arra kéri a macOS-t, hogy csatlakoztassa a fülhallgatót a Machez. A Bluetooth, az iPhone és más eszközök továbbra is elvehetik, és a csatlakozás sikertelen lehet. Az EarLatch „ahogy van” alapon érhető el, annak garanciája nélkül, hogy a fülhallgató mindig csatlakozva marad." },
+      { "h": "Védjegyek", "p": "Az AirPods, a Mac és az App Store az Apple Inc. védjegyei. A Zoom, a Microsoft Teams, a Webex és a Slack a tulajdonosaik védjegyei. Az EarLatch nem áll kapcsolatban velük, és ők nem támogatják." },
+      { "h": "Kapcsolat", "p": "{email}" }
+    ]
+  }
+}

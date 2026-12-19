@@ -4,7 +4,7 @@
 
 하나의 저장소에서 여러 제품의 이용약관·개인정보 처리방침·고객 지원 정적 페이지를 관리합니다. 제품마다 고유한 링크(폴더)를 갖고, 각 링크는 `spotStapler/`처럼 자체 허브·법적 문서·다국어 지원을 포함하는 독립된 페이지 묶음으로 구성됩니다. 새 제품을 추가하면 그 제품만의 `Spot Stapler` 같은 페이지가 하나 더 생기는 구조입니다.
 
-현재 등록된 제품: **Spot Stapler**(위치 기반 리마인더 앱), **Stepdose**(GLP-1 복약 기록 앱 — 옛 이름·경로 `cadence/`).
+현재 등록된 제품: **Spot Stapler**(위치 기반 리마인더 앱), **Stepdose**(GLP-1 복약 기록 앱 — 옛 이름·경로 `cadence/`), **EarLatch**(회의 중 에어팟을 맥에 붙잡아 두는 macOS 메뉴 막대 앱).
 
 ## 로컬 미리보기
 
@@ -33,6 +33,8 @@
 | 개인정보 처리방침 | `stepdose/privacy/index.html` | http://localhost:8080/stepdose/privacy/ |
 | 고객 지원 | `stepdose/support/index.html` | http://localhost:8080/stepdose/support/ |
 | 계정·데이터 삭제 | `stepdose/delete/index.html` | http://localhost:8080/stepdose/delete/ (`?lang=ko` 등 9개 언어, `#data`) |
+| EarLatch | `earlatch/index.html` | http://localhost:8080/earlatch/ (37개 언어: `/earlatch/<언어>/`) |
+| 지원·개인정보·약관 | `earlatch/{support,privacy,term}/index.html` | http://localhost:8080/earlatch/support/ 등 |
 | 옛 주소 | `cadence/**/index.html` | http://localhost:8080/cadence/… → `/stepdose/…`로 리디렉션 |
 
 ## 구조
@@ -167,3 +169,27 @@ node tests/stepdose.mjs --write   # 삭제 안내 문구를 고친 뒤 delete/in
 # 브라우저 검사(리디렉션·9개 언어 × 1280·390·언어 자동 결정): 저장소 루트에서 서버를 띄운 뒤
 PLAYWRIGHT_MODULE=/path/to/playwright/index.mjs BASE_URL=http://127.0.0.1:8765/ node tests/stepdose.mjs
 ```
+
+## EarLatch
+
+회의가 시작되면 에어팟을 맥으로 가져오고 회의가 끝날 때까지 붙잡아 두는 macOS 메뉴 막대 앱입니다. 앱 저장소는 비공개라 App Store의 마케팅·지원·개인정보 처리방침 URL을 이 저장소에서 제공합니다. 디자인은 Figma "Web — EarLatch (link-code-forge)"(다크 모드)입니다.
+
+### 배포 URL
+
+- `https://link.getcodeforge.dev/earlatch/` (마케팅 URL)
+- `https://link.getcodeforge.dev/earlatch/support/` (지원 URL)
+- `https://link.getcodeforge.dev/earlatch/privacy/` (개인정보 처리방침 URL)
+- `https://link.getcodeforge.dev/earlatch/term/` (이용약관 — App Store 표준 EULA를 가리킴)
+
+### 언어
+
+앱과 같은 **37개 언어**(ar·he는 오른쪽→왼쪽). 언어마다 주소가 따로입니다: 영어는 `/earlatch/…`(x-default), 나머지는 `/earlatch/<언어>/…`(`ko`, `ja`, `zh-hans`, `pt-br`, `es-419`, `fr-ca` 등 소문자). 영어 페이지는 첫 방문 때 `?lang=` → 메뉴에서 고른 언어 → 브라우저 언어 순서로 그 언어 주소로 보냅니다(크롤러 제외, `earlatch/js/lang.js`). 영어 외 언어는 기계 번역(원어민 검수 전)이고, 앱 화면 용어는 앱의 String Catalog 번역과 맞췄습니다.
+
+### 문구 고치기
+
+1. `earlatch/content/en.json`(정본)과 각 언어 `earlatch/content/<언어>.json`을 고칩니다. HTML은 쓰지 않고, `{email}`·`{eula}` 자리표시는 그대로 둡니다.
+2. `node tools/check-earlatch-content.mjs` — 번역이 영어와 같은 구조·자리표시인지 확인
+3. `node tools/build-earlatch.mjs` — 언어별 정적 페이지(37개 언어 × 4페이지) 다시 만들기. 생성된 `index.html`은 직접 고치지 않습니다.
+4. `node tests/earlatch.mjs` — 생성 파일이 최신인지, lang·dir·hreflang·링크·언어 감지 규칙 검사
+
+App Store 버튼은 `https://apps.apple.com/app/id6849434209`로 갑니다(앱 출시 전에는 열리지 않음). 공식 Mac App Store 배지는 아직 넣지 않았습니다.

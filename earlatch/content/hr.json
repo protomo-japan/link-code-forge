@@ -1,0 +1,134 @@
+{
+  "meta": {
+    "langName": "Hrvatski",
+    "title": "EarLatch – AirPods ostaju na Macu tijekom sastanaka",
+    "description": "Kad sastanak počne, EarLatch prebacuje vaše AirPods na Mac i zadržava ih ondje dok sastanak ne završi. Aplikacija za traku izbornika na Macu. Bez računa, bez praćenja."
+  },
+  "nav": {
+    "skip": "Prijeđi na sadržaj",
+    "features": "Značajke",
+    "how": "Kako radi",
+    "pricing": "Cijena",
+    "faq": "Česta pitanja",
+    "support": "Podrška",
+    "language": "Jezik"
+  },
+  "hero": {
+    "eyebrow": "Za Mac · živi u traci izbornika",
+    "title": "Vaše AirPods ostaju na Macu tijekom cijelog sastanka",
+    "sub": "Kad sastanak počne, EarLatch prebacuje vaše AirPods na Mac. Ako ih iPhone preuzme usred poziva, EarLatch ih odmah vraća.",
+    "cta": "Preuzmite EarLatch u Mac App Storeu",
+    "note": "Besplatno probno razdoblje od 7 dana · Jednokratna kupnja · macOS 14 ili noviji",
+    "shotAlt": "Ploča aplikacije EarLatch u traci izbornika tijekom sastanka: AirPods Pro spojene s ovim Macom"
+  },
+  "facts": [
+    "Radi sa Zoomom, Teamsom, Webexom, Slackom i FaceTimeom",
+    "Prepoznaje sastanke u pregledniku prema upotrebi mikrofona",
+    "Nikad ne sluša zvuk",
+    "Bez računa, bez pretplate"
+  ],
+  "how": {
+    "eyebrow": "Kako radi",
+    "title": "Postavite jednom. Zaboravite da postoji.",
+    "steps": [
+      { "title": "Odaberite svoje AirPods", "body": "Pri prvom pokretanju odaberite slušalice o kojima će EarLatch brinuti." },
+      { "title": "Pridružite se sastanku", "body": "Kad Zoom, Teams ili bilo koja aplikacija počne upotrebljavati mikrofon, EarLatch spaja vaše AirPods s Macom." },
+      { "title": "Ostaju zadržane", "body": "Ako ih iPhone preuzme, EarLatch ih vraća. Pušta ih kad se aplikacija za sastanke zatvori ili kad je mikrofon isključen 30 sekundi." }
+    ]
+  },
+  "features": {
+    "eyebrow": "Značajke",
+    "title": "Napravljen da vam ne smeta",
+    "items": [
+      { "title": "Živi u traci izbornika", "body": "Bez ikone u Docku i bez prozora kojima treba upravljati. Jednim klikom spojite odmah ili pustite slušalice za trenutačni sastanak.", "alt": "Ploča aplikacije EarLatch u traci izbornika prikazuje sastanak u tijeku" },
+      { "title": "Vi odlučujete što je sastanak", "body": "Uključite ili isključite aplikacije za sastanke i odaberite hoće li se sastanci prepoznavati prema upotrebi mikrofona — to obuhvaća Google Meet i druge sastanke u pregledniku.", "alt": "Postavke Prepoznavanje sastanaka u aplikaciji EarLatch s prekidačem za svaku aplikaciju za sastanke" },
+      { "title": "Postavite jednom", "body": "Odaberite slušalice, neka se EarLatch otvara pri prijavi i pustite ga da radi. Radi s AirPods, AirPods Pro, AirPods Max, Beats i drugim Bluetooth slušalicama.", "alt": "Postavke Općenito u aplikaciji EarLatch: slušalice, stanje i otvaranje pri prijavi" }
+    ]
+  },
+  "privacy": {
+    "eyebrow": "Privatnost od samog početka",
+    "title": "Zna da je mikrofon uključen. Ne čuje ni riječ.",
+    "points": [
+      { "title": "Nikad ne snima zvuk", "body": "EarLatch samo provjerava je li mikrofon u upotrebi. Ne traži dopuštenje za mikrofon." },
+      { "title": "Ništa ne napušta vaš Mac", "body": "Bez računa, bez analitike, bez oglasa i bez našeg poslužitelja s kojim bi komunicirao." },
+      { "title": "Kupnja preko Applea", "body": "Probno razdoblje i kupnja idu preko App Storea. Nikad ne vidimo vaše podatke o plaćanju." }
+    ]
+  },
+  "pricing": {
+    "eyebrow": "Cijena",
+    "title": "Isprobajte besplatno. Kupite jednom.",
+    "sub": "Bez pretplate. Cijene se razlikuju po zemljama — App Store prikazuje vašu prije kupnje.",
+    "trial": {
+      "name": "Besplatno probno razdoblje od 7 dana",
+      "price": "Besplatno",
+      "unit": "7 dana",
+      "items": ["Sve značajke, bez ograničenja", "Počinje kad odaberete „Započni besplatno probno razdoblje od 7 dana“", "Bez automatske naplate na kraju"]
+    },
+    "full": {
+      "name": "EarLatch puna verzija",
+      "price": "$1.99",
+      "unit": "jednokratno, cijena u SAD-u",
+      "items": ["Nastavite upotrebljavati EarLatch nakon probnog razdoblja", "Vratite kupnju na svojim drugim Macovima"]
+    }
+  },
+  "faq": {
+    "eyebrow": "Česta pitanja",
+    "title": "Pitanja",
+    "items": [
+      { "q": "Sluša li EarLatch moje sastanke?", "a": "Ne. Samo provjerava upotrebljava li neka aplikacija mikrofon. Nikad ne sluša, ne snima i ne analizira zvuk te ne traži dopuštenje za mikrofon." },
+      { "q": "Koje slušalice rade?", "a": "AirPods, AirPods Pro, AirPods Max, Beats i druge Bluetooth slušalice uparene s vašim Macom." },
+      { "q": "Koje sastanke prepoznaje?", "a": "Zoom, Microsoft Teams, Webex, Slack i FaceTime — te svaku aplikaciju koja počne upotrebljavati mikrofon, primjerice Google Meet u pregledniku. Svaku od njih možete isključiti u Postavkama." },
+      { "q": "Što se događa kad probno razdoblje istekne?", "a": "EarLatch prestaje spajati vaše AirPods dok ne kupite punu verziju. Ništa se ne naplaćuje automatski." },
+      { "q": "Imam novi Mac. Plaćam li ponovno?", "a": "Ne. Prijavite se istim Apple računom i odaberite Postavke › Licenca › Vrati kupnje." }
+    ]
+  },
+  "cta": {
+    "title": "Neka AirPods budu ondje gdje je vaš sastanak.",
+    "link": "Preuzmite EarLatch u Mac App Storeu"
+  },
+  "footer": {
+    "privacy": "Pravila o privatnosti",
+    "terms": "Uvjeti korištenja",
+    "support": "Podrška",
+    "legal": "Apple, logotip Apple, AirPods, Mac i App Store zaštitni su znakovi tvrtke Apple Inc., registrirani u SAD-u i drugim zemljama. EarLatch nije povezan s tvrtkama Apple, Zoom, Microsoft, Cisco ni Slack."
+  },
+  "supportPage": {
+    "title": "Podrška za EarLatch",
+    "lead": "Pomoć pri spajanju AirPods, prepoznavanju sastanaka i kupnji.",
+    "emailLabel": "Podrška e-poštom",
+    "emailNote": "Navedite verziju macOS-a te koje slušalice i aplikaciju za sastanke upotrebljavate. EarLatch ne prikuplja nikakve podatke pa znamo samo ono što nam kažete.",
+    "sections": [
+      { "h": "Prvi koraci", "ordered": true, "list": ["Uparite AirPods (ili druge Bluetooth slušalice) s Macom u Postavkama sustava › Bluetooth.", "Otvorite EarLatch iz trake izbornika i odaberite svoje slušalice.", "Započnite sastanak. EarLatch spaja slušalice s Macom i zadržava ih ondje dok sastanak ne završi."] },
+      { "h": "EarLatch ne spaja moje AirPods", "list": ["Provjerite jesu li AirPods uparene s ovim Macom u Postavkama sustava › Bluetooth.", "U EarLatchu otvorite Postavke › Općenito, provjerite jesu li odabrane prave slušalice i je li „Uključi EarLatch“ uključeno.", "Držite AirPods izvan kutijice i blizu Maca."] },
+      { "h": "EarLatch ne primjećuje moj sastanak", "list": ["Otvorite Postavke › Prepoznavanje sastanaka i provjerite je li vaša aplikacija za sastanke uključena.", "Za Google Meet i druge sastanke u pregledniku uključite „Prepoznaj sastanke prema upotrebi mikrofona“.", "Sastanak završava kad se aplikacija za sastanke zatvori ili kad je mikrofon isključen 30 sekundi."] },
+      { "h": "Ne dobivam obavijest kad spajanje ne uspije", "p": "Uključite obavijesti za EarLatch: Postavke › Općenito › Obavijesti › Otvori Postavke sustava." },
+      { "h": "Kupnja i povrat novca", "list": ["Besplatno probno razdoblje od 7 dana i puna verzija nalaze se u Postavkama › Licenca i na ploči u traci izbornika.", "Novi Mac? Prijavite se istim Apple računom i odaberite Vrati kupnje.", "Kupnjom upravlja Apple. Za povrat novca idite na reportaproblem.apple.com."] },
+      { "h": "Zahtjevi sustava", "p": "macOS 14 Sonoma ili noviji te AirPods, AirPods Pro, AirPods Max, Beats ili druge Bluetooth slušalice." }
+    ]
+  },
+  "privacyPage": {
+    "title": "Pravila o privatnosti",
+    "updated": "Zadnje ažuriranje: 19. prosinca 2026.",
+    "lead": "EarLatch ne prikuplja, ne pohranjuje na poslužitelju, ne prodaje i ne dijeli nikakve osobne podatke. Sve što radi događa se na vašem Macu.",
+    "sections": [
+      { "h": "Što EarLatch upotrebljava na vašem Macu", "p": "Da bi radio, EarLatch čita sljedeće na vašem Macu. Ništa od toga ne šalje se nikamo.", "list": ["Je li mikrofon u upotrebi — kako bi znao da je sastanak počeo. Nikad ne sluša, ne snima i ne analizira zvuk te ne traži dopuštenje za mikrofon.", "Koje su aplikacije za sastanke pokrenute, primjerice Zoom, Microsoft Teams, Webex, Slack ili FaceTime.", "Vaše Bluetooth slušalice — kako bi vidio uparene slušalice i spojio ih s Macom.", "Vaše postavke — spremljene samo na vašem Macu."] },
+      { "h": "Kupnja", "p": "Besplatnim probnim razdobljem i jednokratnom kupnjom upravlja Apple putem App Storea. EarLatch od Applea prima samo potvrdu kupnje; nikad ne vidi vaše podatke o plaćanju ni podatke Apple računa." },
+      { "h": "Analitika, oglasi i praćenje", "p": "EarLatch nema analitiku, oglase ni bilo kakvo praćenje. Ne stvara račun i ne spaja se ni s jednim poslužiteljem razvojnog programera." },
+      { "h": "Djeca", "p": "EarLatch svjesno ne prikuplja nikakve podatke ni od koga, uključujući djecu." },
+      { "h": "Izmjene", "p": "Ako se ova pravila promijene, ažurirana verzija bit će objavljena na ovoj adresi s novim datumom." },
+      { "h": "Kontakt", "p": "Pitanja o ovim pravilima: {email}" }
+    ]
+  },
+  "termsPage": {
+    "title": "Uvjeti korištenja",
+    "updated": "Zadnje ažuriranje: 19. prosinca 2026.",
+    "lead": "EarLatch vam je licenciran prema Appleovu standardnom licencnom ugovoru za aplikacije iz App Storea („Standardni EULA“). Ovi uvjeti dodaju nekoliko točaka specifičnih za EarLatch.",
+    "sections": [
+      { "h": "Licenca", "p": "Vaša upotreba aplikacije EarLatch uređena je Appleovim licencnim ugovorom s krajnjim korisnikom za licencirane aplikacije: {eula}. Ako su ovi uvjeti u suprotnosti s njim, primjenjuje se Standardni EULA." },
+      { "h": "Probno razdoblje i kupnja", "p": "Besplatno probno razdoblje od 7 dana ne obnavlja se i ne naplaćuje automatski. Nakon isteka potrebna je jednokratna kupnja unutar aplikacije za nastavak upotrebe aplikacije EarLatch. Cijene se prikazuju u App Storeu prije kupnje. Povratom novca upravlja Apple." },
+      { "h": "Što EarLatch može, a što ne može", "p": "EarLatch traži od macOS-a da spoji vaše slušalice s Macom. Bluetooth, vaš iPhone i drugi uređaji i dalje ih mogu preuzeti, a spajanje može ne uspjeti. EarLatch se pruža „kakav jest“, bez jamstva da će slušalice uvijek ostati spojene." },
+      { "h": "Zaštitni znakovi", "p": "AirPods, Mac i App Store zaštitni su znakovi tvrtke Apple Inc. Zoom, Microsoft Teams, Webex i Slack zaštitni su znakovi svojih vlasnika. EarLatch nije povezan s njima niti ga oni podržavaju." },
+      { "h": "Kontakt", "p": "{email}" }
+    ]
+  }
+}

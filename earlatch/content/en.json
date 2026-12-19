@@ -1,0 +1,134 @@
+{
+  "meta": {
+    "langName": "English",
+    "title": "EarLatch – Keep AirPods on your Mac during meetings",
+    "description": "When a meeting starts, EarLatch brings your AirPods to your Mac and keeps them there until it ends. A Mac menu bar app. No account, no tracking."
+  },
+  "nav": {
+    "skip": "Skip to content",
+    "features": "Features",
+    "how": "How it works",
+    "pricing": "Pricing",
+    "faq": "FAQ",
+    "support": "Support",
+    "language": "Language"
+  },
+  "hero": {
+    "eyebrow": "For Mac · lives in the menu bar",
+    "title": "Your AirPods stay on your Mac all meeting long",
+    "sub": "When a meeting starts, EarLatch brings your AirPods to your Mac. If your iPhone grabs them mid-call, EarLatch brings them right back.",
+    "cta": "Get EarLatch on the Mac App Store",
+    "note": "Free 7-day trial · One-time purchase · macOS 14 or later",
+    "shotAlt": "EarLatch menu bar panel during a meeting: AirPods Pro connected to this Mac"
+  },
+  "facts": [
+    "Works with Zoom, Teams, Webex, Slack, FaceTime",
+    "Detects browser meetings by microphone use",
+    "Never listens to audio",
+    "No account, no subscription"
+  ],
+  "how": {
+    "eyebrow": "How it works",
+    "title": "Set it up once. Forget it’s there.",
+    "steps": [
+      { "title": "Pick your AirPods", "body": "On first launch, choose the headphones EarLatch should look after." },
+      { "title": "Join a meeting", "body": "When Zoom, Teams, or any app starts using the microphone, EarLatch connects your AirPods to your Mac." },
+      { "title": "Stay latched", "body": "If your iPhone takes them, EarLatch brings them back. It lets go when the meeting app quits or the microphone has been off for 30 seconds." }
+    ]
+  },
+  "features": {
+    "eyebrow": "Features",
+    "title": "Made to stay out of the way",
+    "items": [
+      { "title": "Lives in the menu bar", "body": "No Dock icon and no windows to manage. One click connects now, or lets go for the current meeting.", "alt": "EarLatch panel in the menu bar showing an active meeting" },
+      { "title": "You decide what counts as a meeting", "body": "Turn meeting apps on or off, and choose whether to detect meetings by microphone use — that covers Google Meet and other meetings in your browser.", "alt": "EarLatch Meeting Detection settings with a switch for each meeting app" },
+      { "title": "Set it once", "body": "Choose your earbuds, open EarLatch at login, and let it work. Works with AirPods, AirPods Pro, AirPods Max, Beats, and other Bluetooth headphones.", "alt": "EarLatch General settings: earbuds, status, and open at login" }
+    ]
+  },
+  "privacy": {
+    "eyebrow": "Private by design",
+    "title": "It knows the microphone is on. It never hears a word.",
+    "points": [
+      { "title": "Never records audio", "body": "EarLatch only checks whether the microphone is in use. It doesn’t ask for microphone permission." },
+      { "title": "Nothing leaves your Mac", "body": "No account, no analytics, no ads, and no server of ours to talk to." },
+      { "title": "Purchases through Apple", "body": "The trial and the purchase go through the App Store. We never see your payment details." }
+    ]
+  },
+  "pricing": {
+    "eyebrow": "Pricing",
+    "title": "Try it free. Buy it once.",
+    "sub": "No subscription. Prices vary by country — the App Store shows yours before you buy.",
+    "trial": {
+      "name": "7-day free trial",
+      "price": "Free",
+      "unit": "for 7 days",
+      "items": ["Every feature, no limits", "Starts when you choose “Start 7-day free trial”", "No automatic charge when it ends"]
+    },
+    "full": {
+      "name": "EarLatch Full Version",
+      "price": "$1.99",
+      "unit": "one-time, US price",
+      "items": ["Keep using EarLatch after the trial", "Restore it on your other Macs"]
+    }
+  },
+  "faq": {
+    "eyebrow": "FAQ",
+    "title": "Questions",
+    "items": [
+      { "q": "Does EarLatch listen to my meetings?", "a": "No. It only checks whether any app is using the microphone. It never listens to, records, or analyzes audio, and it doesn’t ask for microphone permission." },
+      { "q": "Which headphones work?", "a": "AirPods, AirPods Pro, AirPods Max, Beats, and other Bluetooth headphones paired with your Mac." },
+      { "q": "Which meetings does it detect?", "a": "Zoom, Microsoft Teams, Webex, Slack, and FaceTime — plus any app that starts using the microphone, such as Google Meet in your browser. You can turn each one off in Settings." },
+      { "q": "What happens when the trial ends?", "a": "EarLatch stops connecting your AirPods until you buy the full version. Nothing is charged automatically." },
+      { "q": "I got a new Mac. Do I pay again?", "a": "No. Sign in with the same Apple Account and choose Settings › License › Restore Purchases." }
+    ]
+  },
+  "cta": {
+    "title": "Keep your AirPods where your meeting is.",
+    "link": "Get EarLatch on the Mac App Store"
+  },
+  "footer": {
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Use",
+    "support": "Support",
+    "legal": "Apple, the Apple logo, AirPods, Mac, and App Store are trademarks of Apple Inc., registered in the U.S. and other countries. EarLatch is not affiliated with Apple, Zoom, Microsoft, Cisco, or Slack."
+  },
+  "supportPage": {
+    "title": "EarLatch Support",
+    "lead": "Help with connecting your AirPods, meeting detection, and purchases.",
+    "emailLabel": "Email support",
+    "emailNote": "Include your macOS version and which headphones and meeting app you use. EarLatch doesn’t collect any data, so we only know what you tell us.",
+    "sections": [
+      { "h": "Getting started", "ordered": true, "list": ["Pair your AirPods (or other Bluetooth headphones) with your Mac in System Settings › Bluetooth.", "Open EarLatch from the menu bar and choose your headphones.", "Start a meeting. EarLatch connects your headphones to your Mac and keeps them there until the meeting ends."] },
+      { "h": "EarLatch doesn’t connect my AirPods", "list": ["Check that your AirPods are paired with this Mac in System Settings › Bluetooth.", "In EarLatch Settings › General, make sure the right earbuds are selected and “Turn on EarLatch” is on.", "Keep your AirPods out of the case and near your Mac."] },
+      { "h": "EarLatch doesn’t notice my meeting", "list": ["Open Settings › Meeting Detection and make sure your meeting app is turned on.", "For Google Meet and other meetings in a browser, turn on “Detect meetings by microphone use”.", "The meeting ends when the meeting app quits or the microphone has been off for 30 seconds."] },
+      { "h": "I don’t get a notice when connecting fails", "p": "Turn on notifications for EarLatch: Settings › General › Notifications › Open System Settings." },
+      { "h": "Purchases and refunds", "list": ["The 7-day free trial and the full version are in Settings › License and in the menu bar panel.", "New Mac? Sign in with the same Apple Account and choose Restore Purchases.", "Purchases are handled by Apple. To request a refund, go to reportaproblem.apple.com."] },
+      { "h": "System requirements", "p": "macOS 14 Sonoma or later, and AirPods, AirPods Pro, AirPods Max, Beats, or other Bluetooth headphones." }
+    ]
+  },
+  "privacyPage": {
+    "title": "Privacy Policy",
+    "updated": "Last updated: December 19, 2026",
+    "lead": "EarLatch does not collect, store on a server, sell, or share any personal information. Everything it does happens on your Mac.",
+    "sections": [
+      { "h": "What EarLatch uses on your Mac", "p": "To work, EarLatch reads the following on your Mac. None of it is sent anywhere.", "list": ["Whether the microphone is in use — to tell that a meeting started. It never listens to, records, or analyzes audio, and it doesn’t ask for microphone permission.", "Which meeting apps are running, such as Zoom, Microsoft Teams, Webex, Slack, or FaceTime.", "Your Bluetooth headphones — to see your paired headphones and connect them to your Mac.", "Your settings — saved on your Mac only."] },
+      { "h": "Purchases", "p": "The free trial and the one-time purchase are handled by Apple through the App Store. EarLatch receives only a confirmation of the purchase from Apple; it never sees your payment details or Apple Account information." },
+      { "h": "Analytics, ads, and tracking", "p": "EarLatch has no analytics, no advertising, and no tracking of any kind. It does not create an account and does not connect to any server run by the developer." },
+      { "h": "Children", "p": "EarLatch does not knowingly collect any information from anyone, including children." },
+      { "h": "Changes", "p": "If this policy changes, the updated version will be posted at this address with a new date." },
+      { "h": "Contact", "p": "Questions about this policy: {email}" }
+    ]
+  },
+  "termsPage": {
+    "title": "Terms of Use",
+    "updated": "Last updated: December 19, 2026",
+    "lead": "EarLatch is licensed to you under Apple’s Standard License Agreement for apps from the App Store (the “Standard EULA”). These terms add a few points specific to EarLatch.",
+    "sections": [
+      { "h": "License", "p": "Your use of EarLatch is governed by Apple’s Licensed Application End User License Agreement: {eula}. If these terms conflict with it, the Standard EULA applies." },
+      { "h": "Trial and purchase", "p": "The 7-day free trial does not renew or charge you automatically. After it ends, a one-time in-app purchase is needed to keep using EarLatch. Prices are shown in the App Store before you buy. Refunds are handled by Apple." },
+      { "h": "What EarLatch can and can’t do", "p": "EarLatch asks macOS to connect your headphones to your Mac. Bluetooth, your iPhone, and other devices can still take them, and a connection may fail. EarLatch is provided “as is”, without a guarantee that it will always keep your headphones connected." },
+      { "h": "Trademarks", "p": "AirPods, Mac, and App Store are trademarks of Apple Inc. Zoom, Microsoft Teams, Webex, and Slack are trademarks of their owners. EarLatch is not affiliated with or endorsed by them." },
+      { "h": "Contact", "p": "{email}" }
+    ]
+  }
+}

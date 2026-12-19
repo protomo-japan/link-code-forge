@@ -1,0 +1,134 @@
+{
+  "meta": {
+    "langName": "Polski",
+    "title": "EarLatch – AirPods zostają przy Macu podczas spotkań",
+    "description": "Gdy zaczyna się spotkanie, EarLatch przenosi AirPods na Maca i trzyma je tam aż do jego końca. Aplikacja na pasku menu Maca. Bez konta, bez śledzenia."
+  },
+  "nav": {
+    "skip": "Przejdź do treści",
+    "features": "Funkcje",
+    "how": "Jak to działa",
+    "pricing": "Cena",
+    "faq": "FAQ",
+    "support": "Pomoc",
+    "language": "Język"
+  },
+  "hero": {
+    "eyebrow": "Na Maca · na pasku menu",
+    "title": "AirPods zostają przy Macu przez całe spotkanie",
+    "sub": "Gdy zaczyna się spotkanie, EarLatch przenosi AirPods na Maca. Jeśli iPhone przejmie je w trakcie rozmowy, EarLatch od razu je odzyska.",
+    "cta": "Pobierz EarLatch z Mac App Store",
+    "note": "7 dni za darmo · Jednorazowy zakup · macOS 14 lub nowszy",
+    "shotAlt": "Panel EarLatch na pasku menu podczas spotkania: AirPods Pro połączone z tym Makiem"
+  },
+  "facts": [
+    "Działa z Zoom, Teams, Webex, Slack i FaceTime",
+    "Wykrywa spotkania w przeglądarce po użyciu mikrofonu",
+    "Nigdy nie słucha dźwięku",
+    "Bez konta, bez subskrypcji"
+  ],
+  "how": {
+    "eyebrow": "Jak to działa",
+    "title": "Ustaw raz. Zapomnij, że tam jest.",
+    "steps": [
+      { "title": "Wybierz AirPods", "body": "Przy pierwszym uruchomieniu wybierz słuchawki, którymi ma się zająć EarLatch." },
+      { "title": "Dołącz do spotkania", "body": "Gdy Zoom, Teams lub dowolna aplikacja zacznie używać mikrofonu, EarLatch połączy AirPods z Makiem." },
+      { "title": "Zostają na miejscu", "body": "Jeśli iPhone je przejmie, EarLatch je odzyska. Puszcza je, gdy aplikacja do spotkań zostanie zamknięta lub mikrofon jest wyłączony przez 30 sekund." }
+    ]
+  },
+  "features": {
+    "eyebrow": "Funkcje",
+    "title": "Stworzona, by nie przeszkadzać",
+    "items": [
+      { "title": "Mieszka na pasku menu", "body": "Bez ikony w Docku i bez okien do pilnowania. Jedno kliknięcie łączy od razu albo puszcza słuchawki na czas bieżącego spotkania.", "alt": "Panel EarLatch na pasku menu podczas trwającego spotkania" },
+      { "title": "Ty decydujesz, co jest spotkaniem", "body": "Włączaj i wyłączaj aplikacje do spotkań i wybierz, czy wykrywać spotkania po użyciu mikrofonu – to obejmuje Google Meet i inne spotkania w przeglądarce.", "alt": "Ustawienia Wykrywanie spotkań w EarLatch z przełącznikiem dla każdej aplikacji do spotkań" },
+      { "title": "Ustaw raz", "body": "Wybierz słuchawki, otwieraj EarLatch po zalogowaniu i pozwól mu działać. Działa z AirPods, AirPods Pro, AirPods Max, Beats i innymi słuchawkami Bluetooth.", "alt": "Ustawienia Ogólne w EarLatch: słuchawki, stan i otwieranie po zalogowaniu" }
+    ]
+  },
+  "privacy": {
+    "eyebrow": "Prywatność w standardzie",
+    "title": "Wie, że mikrofon jest włączony. Nie słyszy ani słowa.",
+    "points": [
+      { "title": "Nigdy nie nagrywa dźwięku", "body": "EarLatch sprawdza tylko, czy mikrofon jest używany. Nie prosi o dostęp do mikrofonu." },
+      { "title": "Nic nie opuszcza Maca", "body": "Bez konta, bez analityki, bez reklam i bez naszego serwera, z którym by się łączył." },
+      { "title": "Zakupy przez Apple", "body": "Okres próbny i zakup obsługuje App Store. Nigdy nie widzimy Twoich danych płatniczych." }
+    ]
+  },
+  "pricing": {
+    "eyebrow": "Cena",
+    "title": "Wypróbuj za darmo. Kup raz.",
+    "sub": "Bez subskrypcji. Ceny różnią się w zależności od kraju – App Store pokaże Twoją cenę przed zakupem.",
+    "trial": {
+      "name": "7-dniowy bezpłatny okres próbny",
+      "price": "Za darmo",
+      "unit": "przez 7 dni",
+      "items": ["Wszystkie funkcje bez ograniczeń", "Zaczyna się, gdy wybierzesz „Rozpocznij 7-dniowy bezpłatny okres próbny”", "Brak automatycznej opłaty po jego zakończeniu"]
+    },
+    "full": {
+      "name": "Pełna wersja EarLatch",
+      "price": "$1.99",
+      "unit": "jednorazowo, cena w USA",
+      "items": ["Korzystaj z EarLatch po okresie próbnym", "Przywróć go na innych swoich Macach"]
+    }
+  },
+  "faq": {
+    "eyebrow": "FAQ",
+    "title": "Pytania",
+    "items": [
+      { "q": "Czy EarLatch podsłuchuje moje spotkania?", "a": "Nie. Sprawdza tylko, czy jakaś aplikacja używa mikrofonu. Nigdy nie słucha, nie nagrywa ani nie analizuje dźwięku i nie prosi o dostęp do mikrofonu." },
+      { "q": "Jakie słuchawki są obsługiwane?", "a": "AirPods, AirPods Pro, AirPods Max, Beats i inne słuchawki Bluetooth sparowane z Twoim Makiem." },
+      { "q": "Jakie spotkania wykrywa?", "a": "Zoom, Microsoft Teams, Webex, Slack i FaceTime – a także każdą aplikację, która zacznie używać mikrofonu, np. Google Meet w przeglądarce. Każdą z nich możesz wyłączyć w Ustawieniach." },
+      { "q": "Co się stanie po zakończeniu okresu próbnego?", "a": "EarLatch przestanie łączyć AirPods, dopóki nie kupisz pełnej wersji. Nic nie zostanie pobrane automatycznie." },
+      { "q": "Mam nowego Maca. Czy muszę płacić ponownie?", "a": "Nie. Zaloguj się na to samo Konto Apple i wybierz Ustawienia › Licencja › Odtwórz zakupy." }
+    ]
+  },
+  "cta": {
+    "title": "Niech AirPods będą tam, gdzie Twoje spotkanie.",
+    "link": "Pobierz EarLatch z Mac App Store"
+  },
+  "footer": {
+    "privacy": "Polityka prywatności",
+    "terms": "Warunki korzystania",
+    "support": "Pomoc",
+    "legal": "Apple, logo Apple, AirPods, Mac i App Store są znakami towarowymi Apple Inc. zastrzeżonymi w USA i innych krajach. EarLatch nie jest powiązany z Apple, Zoom, Microsoft, Cisco ani Slack."
+  },
+  "supportPage": {
+    "title": "Pomoc EarLatch",
+    "lead": "Pomoc w łączeniu AirPods, wykrywaniu spotkań i zakupach.",
+    "emailLabel": "Napisz do pomocy",
+    "emailNote": "Podaj wersję macOS oraz używane słuchawki i aplikację do spotkań. EarLatch nie zbiera żadnych danych, więc wiemy tylko to, co nam przekażesz.",
+    "sections": [
+      { "h": "Pierwsze kroki", "ordered": true, "list": ["Sparuj AirPods (lub inne słuchawki Bluetooth) z Makiem w Ustawieniach systemowych › Bluetooth.", "Otwórz EarLatch z paska menu i wybierz swoje słuchawki.", "Rozpocznij spotkanie. EarLatch połączy słuchawki z Makiem i utrzyma je tam do końca spotkania."] },
+      { "h": "EarLatch nie łączy moich AirPods", "list": ["Sprawdź w Ustawieniach systemowych › Bluetooth, czy AirPods są sparowane z tym Makiem.", "W EarLatch w Ustawienia › Ogólne upewnij się, że wybrane są właściwe słuchawki, a opcja „Włącz EarLatch” jest włączona.", "Trzymaj AirPods poza etui i blisko Maca."] },
+      { "h": "EarLatch nie zauważa mojego spotkania", "list": ["Otwórz Ustawienia › Wykrywanie spotkań i upewnij się, że Twoja aplikacja do spotkań jest włączona.", "W przypadku Google Meet i innych spotkań w przeglądarce włącz opcję „Wykrywaj spotkania po użyciu mikrofonu”.", "Spotkanie kończy się, gdy aplikacja do spotkań zostanie zamknięta lub mikrofon jest wyłączony przez 30 sekund."] },
+      { "h": "Nie dostaję powiadomienia, gdy połączenie się nie uda", "p": "Włącz powiadomienia dla EarLatch: Ustawienia › Ogólne › Powiadomienia › Otwórz Ustawienia systemowe." },
+      { "h": "Zakupy i zwroty", "list": ["7-dniowy bezpłatny okres próbny i pełna wersja są dostępne w Ustawienia › Licencja oraz w panelu na pasku menu.", "Nowy Mac? Zaloguj się na to samo Konto Apple i wybierz Odtwórz zakupy.", "Zakupy obsługuje Apple. Aby poprosić o zwrot, przejdź do reportaproblem.apple.com."] },
+      { "h": "Wymagania systemowe", "p": "macOS 14 Sonoma lub nowszy oraz AirPods, AirPods Pro, AirPods Max, Beats lub inne słuchawki Bluetooth." }
+    ]
+  },
+  "privacyPage": {
+    "title": "Polityka prywatności",
+    "updated": "Ostatnia aktualizacja: 19 grudnia 2026",
+    "lead": "EarLatch nie zbiera, nie przechowuje na serwerze, nie sprzedaje ani nie udostępnia żadnych danych osobowych. Wszystko, co robi, dzieje się na Twoim Macu.",
+    "sections": [
+      { "h": "Z czego EarLatch korzysta na Twoim Macu", "p": "Aby działać, EarLatch odczytuje na Twoim Macu poniższe informacje. Żadna z nich nie jest nigdzie wysyłana.", "list": ["Czy mikrofon jest używany – aby rozpoznać, że zaczęło się spotkanie. Nigdy nie słucha, nie nagrywa ani nie analizuje dźwięku i nie prosi o dostęp do mikrofonu.", "Jakie aplikacje do spotkań są uruchomione, np. Zoom, Microsoft Teams, Webex, Slack lub FaceTime.", "Twoje słuchawki Bluetooth – aby widzieć sparowane słuchawki i łączyć je z Makiem.", "Twoje ustawienia – zapisywane tylko na Twoim Macu."] },
+      { "h": "Zakupy", "p": "Bezpłatny okres próbny i jednorazowy zakup obsługuje Apple za pośrednictwem App Store. EarLatch otrzymuje od Apple tylko potwierdzenie zakupu; nigdy nie widzi Twoich danych płatniczych ani informacji o Koncie Apple." },
+      { "h": "Analityka, reklamy i śledzenie", "p": "EarLatch nie zawiera analityki, reklam ani żadnego śledzenia. Nie tworzy konta i nie łączy się z żadnym serwerem prowadzonym przez dewelopera." },
+      { "h": "Dzieci", "p": "EarLatch świadomie nie zbiera informacji od nikogo, w tym od dzieci." },
+      { "h": "Zmiany", "p": "Jeśli ta polityka się zmieni, zaktualizowana wersja zostanie opublikowana pod tym adresem z nową datą." },
+      { "h": "Kontakt", "p": "Pytania dotyczące tej polityki: {email}" }
+    ]
+  },
+  "termsPage": {
+    "title": "Warunki korzystania",
+    "updated": "Ostatnia aktualizacja: 19 grudnia 2026",
+    "lead": "EarLatch jest licencjonowany na podstawie standardowej umowy licencyjnej Apple dla aplikacji z App Store („Standard EULA”). Niniejsze warunki dodają kilka punktów dotyczących wyłącznie EarLatch.",
+    "sections": [
+      { "h": "Licencja", "p": "Korzystanie z EarLatch podlega umowie licencyjnej Apple z użytkownikiem końcowym dla licencjonowanych aplikacji (Licensed Application End User License Agreement): {eula}. W razie sprzeczności niniejszych warunków z tą umową obowiązuje Standard EULA." },
+      { "h": "Okres próbny i zakup", "p": "7-dniowy bezpłatny okres próbny nie odnawia się i nie powoduje automatycznych opłat. Po jego zakończeniu dalsze korzystanie z EarLatch wymaga jednorazowego zakupu w aplikacji. Ceny są wyświetlane w App Store przed zakupem. Zwroty obsługuje Apple." },
+      { "h": "Co EarLatch może, a czego nie może", "p": "EarLatch prosi macOS o połączenie Twoich słuchawek z Makiem. Bluetooth, Twój iPhone i inne urządzenia nadal mogą je przejąć, a połączenie może się nie udać. EarLatch jest udostępniany „w stanie, w jakim jest”, bez gwarancji, że zawsze utrzyma połączenie słuchawek." },
+      { "h": "Znaki towarowe", "p": "AirPods, Mac i App Store są znakami towarowymi Apple Inc. Zoom, Microsoft Teams, Webex i Slack są znakami towarowymi ich właścicieli. EarLatch nie jest z nimi powiązany ani przez nie popierany." },
+      { "h": "Kontakt", "p": "{email}" }
+    ]
+  }
+}

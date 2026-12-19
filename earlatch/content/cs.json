@@ -1,0 +1,134 @@
+{
+  "meta": {
+    "langName": "Čeština",
+    "title": "EarLatch – AirPods zůstanou na Macu po celou schůzku",
+    "description": "Když začne schůzka, EarLatch přenese AirPods na Mac a podrží je tam, dokud neskončí. Aplikace pro řádek nabídek na Macu. Bez účtu, bez sledování."
+  },
+  "nav": {
+    "skip": "Přejít na obsah",
+    "features": "Funkce",
+    "how": "Jak to funguje",
+    "pricing": "Cena",
+    "faq": "Časté dotazy",
+    "support": "Podpora",
+    "language": "Jazyk"
+  },
+  "hero": {
+    "eyebrow": "Pro Mac · bydlí v řádku nabídek",
+    "title": "AirPods zůstanou na Macu po celou schůzku",
+    "sub": "Když začne schůzka, EarLatch přenese AirPods na Mac. Pokud si je iPhone uprostřed hovoru vezme, EarLatch je hned vrátí zpět.",
+    "cta": "Stáhněte si EarLatch v Mac App Storu",
+    "note": "7 dní zdarma na vyzkoušení · Jednorázový nákup · macOS 14 nebo novější",
+    "shotAlt": "Panel EarLatch v řádku nabídek během schůzky: AirPods Pro připojená k tomuto Macu"
+  },
+  "facts": [
+    "Funguje se Zoomem, Teams, Webexem, Slackem a FaceTimem",
+    "Rozpozná schůzky v prohlížeči podle používání mikrofonu",
+    "Nikdy neposlouchá zvuk",
+    "Bez účtu, bez předplatného"
+  ],
+  "how": {
+    "eyebrow": "Jak to funguje",
+    "title": "Jednou nastavte. Zapomeňte, že tam je.",
+    "steps": [
+      { "title": "Vyberte AirPods", "body": "Při prvním spuštění vyberte sluchátka, o která se má EarLatch starat." },
+      { "title": "Připojte se ke schůzce", "body": "Když Zoom, Teams nebo jakákoli jiná aplikace začne používat mikrofon, EarLatch připojí AirPods k Macu." },
+      { "title": "Zůstanou na místě", "body": "Pokud si je iPhone vezme, EarLatch je vrátí zpět. Pustí je, když se aplikace pro schůzky ukončí nebo je mikrofon 30 sekund vypnutý." }
+    ]
+  },
+  "features": {
+    "eyebrow": "Funkce",
+    "title": "Navržená tak, aby nepřekážela",
+    "items": [
+      { "title": "Bydlí v řádku nabídek", "body": "Žádná ikona v Docku a žádná okna ke spravování. Jedním kliknutím se hned připojíte, nebo sluchátka uvolníte pro aktuální schůzku.", "alt": "Panel EarLatch v řádku nabídek s probíhající schůzkou" },
+      { "title": "Vy rozhodujete, co je schůzka", "body": "Zapínejte a vypínejte aplikace pro schůzky a zvolte, zda rozpoznávat schůzky podle používání mikrofonu – to pokrývá Google Meet a další schůzky v prohlížeči.", "alt": "Nastavení Rozpoznávání schůzek v EarLatch s přepínačem pro každou aplikaci pro schůzky" },
+      { "title": "Jednou nastavte", "body": "Vyberte sluchátka, nechte EarLatch otevírat po přihlášení a nechte ho pracovat. Funguje s AirPods, AirPods Pro, AirPods Max, Beats a dalšími sluchátky Bluetooth.", "alt": "Nastavení Obecné v EarLatch: sluchátka, stav a otevření po přihlášení" }
+    ]
+  },
+  "privacy": {
+    "eyebrow": "Soukromí už od návrhu",
+    "title": "Ví, že je mikrofon zapnutý. Neslyší ani slovo.",
+    "points": [
+      { "title": "Nikdy nenahrává zvuk", "body": "EarLatch jen kontroluje, zda se mikrofon používá. Nežádá o přístup k mikrofonu." },
+      { "title": "Nic neopustí váš Mac", "body": "Žádný účet, žádná analytika, žádné reklamy a žádný náš server, se kterým by komunikoval." },
+      { "title": "Nákupy přes Apple", "body": "Zkušební verze i nákup probíhají přes App Store. Vaše platební údaje nikdy nevidíme." }
+    ]
+  },
+  "pricing": {
+    "eyebrow": "Cena",
+    "title": "Vyzkoušejte zdarma. Kupte jednou.",
+    "sub": "Žádné předplatné. Ceny se liší podle země – App Store vám před nákupem ukáže vaši cenu.",
+    "trial": {
+      "name": "7denní zkušební verze zdarma",
+      "price": "Zdarma",
+      "unit": "na 7 dní",
+      "items": ["Všechny funkce bez omezení", "Začne, když zvolíte „Začít 7denní zkušební verzi zdarma“", "Po skončení žádná automatická platba"]
+    },
+    "full": {
+      "name": "Plná verze EarLatch",
+      "price": "$1.99",
+      "unit": "jednorázově, cena v USA",
+      "items": ["Používejte EarLatch i po zkušební době", "Obnovte ho na svých dalších Macích"]
+    }
+  },
+  "faq": {
+    "eyebrow": "Časté dotazy",
+    "title": "Otázky",
+    "items": [
+      { "q": "Poslouchá EarLatch moje schůzky?", "a": "Ne. Jen kontroluje, zda nějaká aplikace používá mikrofon. Nikdy neposlouchá, nenahrává ani neanalyzuje zvuk a nežádá o přístup k mikrofonu." },
+      { "q": "Která sluchátka fungují?", "a": "AirPods, AirPods Pro, AirPods Max, Beats a další sluchátka Bluetooth spárovaná s vaším Macem." },
+      { "q": "Které schůzky rozpozná?", "a": "Zoom, Microsoft Teams, Webex, Slack a FaceTime – a navíc jakoukoli aplikaci, která začne používat mikrofon, například Google Meet v prohlížeči. Každou z nich můžete vypnout v Nastavení." },
+      { "q": "Co se stane, když zkušební verze skončí?", "a": "EarLatch přestane připojovat AirPods, dokud si nekoupíte plnou verzi. Nic se automaticky neúčtuje." },
+      { "q": "Mám nový Mac. Platím znovu?", "a": "Ne. Přihlaste se stejným účtem Apple a zvolte Nastavení › Licence › Obnovit nákupy." }
+    ]
+  },
+  "cta": {
+    "title": "Mějte AirPods tam, kde je vaše schůzka.",
+    "link": "Stáhněte si EarLatch v Mac App Storu"
+  },
+  "footer": {
+    "privacy": "Zásady ochrany osobních údajů",
+    "terms": "Podmínky použití",
+    "support": "Podpora",
+    "legal": "Apple, logo Apple, AirPods, Mac a App Store jsou ochranné známky společnosti Apple Inc. registrované v USA a dalších zemích. EarLatch není spojen se společnostmi Apple, Zoom, Microsoft, Cisco ani Slack."
+  },
+  "supportPage": {
+    "title": "Podpora EarLatch",
+    "lead": "Pomoc s připojením AirPods, rozpoznáváním schůzek a nákupy.",
+    "emailLabel": "Napište podpoře",
+    "emailNote": "Uveďte verzi macOS a jaká sluchátka a aplikaci pro schůzky používáte. EarLatch neshromažďuje žádná data, takže víme jen to, co nám sdělíte.",
+    "sections": [
+      { "h": "Začínáme", "ordered": true, "list": ["Spárujte AirPods (nebo jiná sluchátka Bluetooth) s Macem v Nastavení systému › Bluetooth.", "Otevřete EarLatch z řádku nabídek a vyberte svá sluchátka.", "Zahajte schůzku. EarLatch připojí sluchátka k Macu a podrží je tam, dokud schůzka neskončí."] },
+      { "h": "EarLatch nepřipojuje moje AirPods", "list": ["Zkontrolujte v Nastavení systému › Bluetooth, že jsou AirPods spárovaná s tímto Macem.", "V EarLatch v Nastavení › Obecné se ujistěte, že jsou vybraná správná sluchátka a že je volba „Zapnout EarLatch“ zapnutá.", "Mějte AirPods mimo pouzdro a blízko Macu."] },
+      { "h": "EarLatch nezaznamená moji schůzku", "list": ["Otevřete Nastavení › Rozpoznávání schůzek a ujistěte se, že je vaše aplikace pro schůzky zapnutá.", "Pro Google Meet a další schůzky v prohlížeči zapněte volbu „Rozpoznávat schůzky podle používání mikrofonu“.", "Schůzka skončí, když se aplikace pro schůzky ukončí nebo je mikrofon 30 sekund vypnutý."] },
+      { "h": "Nedostávám upozornění, když se připojení nezdaří", "p": "Zapněte oznámení pro EarLatch: Nastavení › Obecné › Oznámení › Otevřít Nastavení systému." },
+      { "h": "Nákupy a vrácení peněz", "list": ["7denní zkušební verzi zdarma a plnou verzi najdete v Nastavení › Licence a v panelu v řádku nabídek.", "Nový Mac? Přihlaste se stejným účtem Apple a zvolte Obnovit nákupy.", "Nákupy vyřizuje Apple. O vrácení peněz můžete požádat na reportaproblem.apple.com."] },
+      { "h": "Systémové požadavky", "p": "macOS 14 Sonoma nebo novější a AirPods, AirPods Pro, AirPods Max, Beats nebo jiná sluchátka Bluetooth." }
+    ]
+  },
+  "privacyPage": {
+    "title": "Zásady ochrany osobních údajů",
+    "updated": "Poslední aktualizace: 19. prosince 2026",
+    "lead": "EarLatch neshromažďuje, neukládá na server, neprodává ani nesdílí žádné osobní údaje. Vše, co dělá, se odehrává na vašem Macu.",
+    "sections": [
+      { "h": "Co EarLatch na vašem Macu používá", "p": "Aby mohl fungovat, čte EarLatch na vašem Macu následující údaje. Nic z toho se nikam neodesílá.", "list": ["Zda se používá mikrofon – aby poznal, že začala schůzka. Nikdy neposlouchá, nenahrává ani neanalyzuje zvuk a nežádá o přístup k mikrofonu.", "Které aplikace pro schůzky jsou spuštěné, například Zoom, Microsoft Teams, Webex, Slack nebo FaceTime.", "Vaše sluchátka Bluetooth – aby viděl spárovaná sluchátka a mohl je připojit k Macu.", "Vaše nastavení – ukládá se jen na vašem Macu."] },
+      { "h": "Nákupy", "p": "Zkušební verzi zdarma a jednorázový nákup vyřizuje Apple prostřednictvím App Storu. EarLatch od Applu dostává jen potvrzení o nákupu; nikdy nevidí vaše platební údaje ani informace o vašem účtu Apple." },
+      { "h": "Analytika, reklamy a sledování", "p": "EarLatch nemá žádnou analytiku, žádné reklamy ani žádné sledování jakéhokoli druhu. Nevytváří účet a nepřipojuje se k žádnému serveru provozovanému vývojářem." },
+      { "h": "Děti", "p": "EarLatch vědomě neshromažďuje informace od nikoho, včetně dětí." },
+      { "h": "Změny", "p": "Pokud se tyto zásady změní, aktualizovaná verze bude zveřejněna na této adrese s novým datem." },
+      { "h": "Kontakt", "p": "Dotazy k těmto zásadám: {email}" }
+    ]
+  },
+  "termsPage": {
+    "title": "Podmínky použití",
+    "updated": "Poslední aktualizace: 19. prosince 2026",
+    "lead": "Licence k EarLatch se vám uděluje podle standardní licenční smlouvy Apple pro aplikace z App Storu („Standard EULA“). Tyto podmínky k ní přidávají několik bodů specifických pro EarLatch.",
+    "sections": [
+      { "h": "Licence", "p": "Používání EarLatch se řídí licenční smlouvou Apple s koncovým uživatelem pro licencované aplikace (Licensed Application End User License Agreement): {eula}. Pokud jsou tyto podmínky s ní v rozporu, platí Standard EULA." },
+      { "h": "Zkušební verze a nákup", "p": "7denní zkušební verze zdarma se neobnovuje a nic vám automaticky neúčtuje. Po jejím skončení je k dalšímu používání EarLatch potřeba jednorázový nákup v aplikaci. Ceny se zobrazují v App Storu před nákupem. Vrácení peněz vyřizuje Apple." },
+      { "h": "Co EarLatch umí a co ne", "p": "EarLatch žádá macOS, aby připojil vaše sluchátka k Macu. Bluetooth, váš iPhone a další zařízení si je přesto mohou vzít a připojení se nemusí podařit. EarLatch se poskytuje „tak, jak je“, bez záruky, že vaše sluchátka udrží vždy připojená." },
+      { "h": "Ochranné známky", "p": "AirPods, Mac a App Store jsou ochranné známky společnosti Apple Inc. Zoom, Microsoft Teams, Webex a Slack jsou ochranné známky svých vlastníků. EarLatch s nimi není spojen ani jimi není podporován." },
+      { "h": "Kontakt", "p": "{email}" }
+    ]
+  }
+}

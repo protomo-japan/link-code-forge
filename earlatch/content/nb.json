@@ -1,0 +1,134 @@
+{
+  "meta": {
+    "langName": "Norsk bokmål",
+    "title": "EarLatch – Hold AirPods på Macen under møter",
+    "description": "Når et møte starter, flytter EarLatch AirPods til Macen og holder dem der til møtet er over. En app i menylinjen på Mac. Ingen konto, ingen sporing."
+  },
+  "nav": {
+    "skip": "Gå til innholdet",
+    "features": "Funksjoner",
+    "how": "Slik virker det",
+    "pricing": "Pris",
+    "faq": "Vanlige spørsmål",
+    "support": "Kundestøtte",
+    "language": "Språk"
+  },
+  "hero": {
+    "eyebrow": "For Mac · bor i menylinjen",
+    "title": "AirPods blir på Macen hele møtet",
+    "sub": "Når et møte starter, flytter EarLatch AirPods til Macen. Hvis iPhonen tar dem midt i en samtale, henter EarLatch dem tilbake med en gang.",
+    "cta": "Last ned EarLatch fra Mac App Store",
+    "note": "Gratis prøveperiode på 7 dager · Engangskjøp · macOS 14 eller nyere",
+    "shotAlt": "EarLatch-panelet i menylinjen under et møte: AirPods Pro koblet til denne Macen"
+  },
+  "facts": [
+    "Virker med Zoom, Teams, Webex, Slack og FaceTime",
+    "Oppdager nettlesermøter ut fra mikrofonbruk",
+    "Lytter aldri til lyd",
+    "Ingen konto, ikke noe abonnement"
+  ],
+  "how": {
+    "eyebrow": "Slik virker det",
+    "title": "Still det inn én gang. Glem at det er der.",
+    "steps": [
+      { "title": "Velg AirPods", "body": "Første gang du åpner appen, velger du hodetelefonene EarLatch skal passe på." },
+      { "title": "Bli med i et møte", "body": "Når Zoom, Teams eller en annen app begynner å bruke mikrofonen, kobler EarLatch AirPods til Macen." },
+      { "title": "De blir der de er", "body": "Hvis iPhonen tar dem, henter EarLatch dem tilbake. Den slipper når møteappen avsluttes eller mikrofonen har vært av i 30 sekunder." }
+    ]
+  },
+  "features": {
+    "eyebrow": "Funksjoner",
+    "title": "Laget for ikke å være i veien",
+    "items": [
+      { "title": "Bor i menylinjen", "body": "Ikke noe Dock-symbol og ingen vinduer å holde styr på. Ett klikk kobler til nå, eller slipper for møtet som pågår.", "alt": "EarLatch-panelet i menylinjen med et pågående møte" },
+      { "title": "Du bestemmer hva som teller som et møte", "body": "Slå møteapper av eller på, og velg om møter skal oppdages ut fra mikrofonbruk – det dekker Google Meet og andre møter i nettleseren.", "alt": "EarLatch-innstillingene for Møteoppdagelse med en bryter for hver møteapp" },
+      { "title": "Still det inn én gang", "body": "Velg øreproppene dine, åpne EarLatch ved pålogging, og la den gjøre jobben. Virker med AirPods, AirPods Pro, AirPods Max, Beats og andre Bluetooth-hodetelefoner.", "alt": "EarLatch-innstillingene Generelt: ørepropper, status og åpne ved pålogging" }
+    ]
+  },
+  "privacy": {
+    "eyebrow": "Personvern innebygd",
+    "title": "Den vet at mikrofonen er på. Den hører aldri et ord.",
+    "points": [
+      { "title": "Tar aldri opp lyd", "body": "EarLatch sjekker bare om mikrofonen er i bruk. Den ber ikke om tilgang til mikrofonen." },
+      { "title": "Ingenting forlater Macen", "body": "Ingen konto, ingen analyse, ingen reklame og ingen server hos oss som den snakker med." },
+      { "title": "Kjøp via Apple", "body": "Prøveperioden og kjøpet går gjennom App Store. Vi ser aldri betalingsopplysningene dine." }
+    ]
+  },
+  "pricing": {
+    "eyebrow": "Pris",
+    "title": "Prøv gratis. Kjøp én gang.",
+    "sub": "Ikke noe abonnement. Prisene varierer fra land til land – App Store viser din pris før du kjøper.",
+    "trial": {
+      "name": "Gratis prøveperiode på 7 dager",
+      "price": "Gratis",
+      "unit": "i 7 dager",
+      "items": ["Alle funksjoner, ingen begrensninger", "Starter når du velger «Start gratis prøveperiode på 7 dager»", "Ingen automatisk belastning når den er over"]
+    },
+    "full": {
+      "name": "EarLatch fullversjon",
+      "price": "$1.99",
+      "unit": "engangskjøp, pris i USA",
+      "items": ["Fortsett å bruke EarLatch etter prøveperioden", "Gjenopprett den på de andre Mac-maskinene dine"]
+    }
+  },
+  "faq": {
+    "eyebrow": "Vanlige spørsmål",
+    "title": "Spørsmål",
+    "items": [
+      { "q": "Lytter EarLatch på møtene mine?", "a": "Nei. Den sjekker bare om en app bruker mikrofonen. Den lytter aldri til, tar opp eller analyserer lyd, og den ber ikke om tilgang til mikrofonen." },
+      { "q": "Hvilke hodetelefoner virker?", "a": "AirPods, AirPods Pro, AirPods Max, Beats og andre Bluetooth-hodetelefoner som er sammenkoblet med Macen." },
+      { "q": "Hvilke møter oppdager den?", "a": "Zoom, Microsoft Teams, Webex, Slack og FaceTime – pluss alle apper som begynner å bruke mikrofonen, for eksempel Google Meet i nettleseren. Du kan slå av hver enkelt i Innstillinger." },
+      { "q": "Hva skjer når prøveperioden er over?", "a": "EarLatch slutter å koble til AirPods til du kjøper fullversjonen. Ingenting belastes automatisk." },
+      { "q": "Jeg har fått ny Mac. Må jeg betale igjen?", "a": "Nei. Logg på med den samme Apple-kontoen, og velg Innstillinger › Lisens › Gjenopprett kjøp." }
+    ]
+  },
+  "cta": {
+    "title": "Hold AirPods der møtet ditt er.",
+    "link": "Last ned EarLatch fra Mac App Store"
+  },
+  "footer": {
+    "privacy": "Personvernerklæring",
+    "terms": "Bruksvilkår",
+    "support": "Kundestøtte",
+    "legal": "Apple, Apple-logoen, AirPods, Mac og App Store er varemerker som tilhører Apple Inc., registrert i USA og andre land. EarLatch er ikke tilknyttet Apple, Zoom, Microsoft, Cisco eller Slack."
+  },
+  "supportPage": {
+    "title": "Kundestøtte for EarLatch",
+    "lead": "Hjelp med å koble til AirPods, møteoppdagelse og kjøp.",
+    "emailLabel": "Send e-post til kundestøtte",
+    "emailNote": "Oppgi macOS-versjonen din og hvilke hodetelefoner og hvilken møteapp du bruker. EarLatch samler ikke inn data, så vi vet bare det du forteller oss.",
+    "sections": [
+      { "h": "Kom i gang", "ordered": true, "list": ["Koble AirPods (eller andre Bluetooth-hodetelefoner) sammen med Macen i Systeminnstillinger › Bluetooth.", "Åpne EarLatch fra menylinjen, og velg hodetelefonene dine.", "Start et møte. EarLatch kobler hodetelefonene til Macen og holder dem der til møtet er over."] },
+      { "h": "EarLatch kobler ikke til AirPods", "list": ["Sjekk at AirPods er sammenkoblet med denne Macen i Systeminnstillinger › Bluetooth.", "I EarLatch Innstillinger › Generelt må du sørge for at de riktige øreproppene er valgt og at «Slå på EarLatch» er på.", "Hold AirPods ute av etuiet og nær Macen."] },
+      { "h": "EarLatch merker ikke møtet mitt", "list": ["Åpne Innstillinger › Møteoppdagelse, og sørg for at møteappen din er slått på.", "For Google Meet og andre møter i en nettleser slår du på «Oppdag møter ut fra mikrofonbruk».", "Møtet er over når møteappen avsluttes eller mikrofonen har vært av i 30 sekunder."] },
+      { "h": "Jeg får ikke beskjed når tilkoblingen mislykkes", "p": "Slå på varslinger for EarLatch: Innstillinger › Generelt › Varslinger › Åpne Systeminnstillinger." },
+      { "h": "Kjøp og refusjon", "list": ["Den gratis prøveperioden på 7 dager og fullversjonen finner du i Innstillinger › Lisens og i panelet i menylinjen.", "Ny Mac? Logg på med den samme Apple-kontoen, og velg Gjenopprett kjøp.", "Kjøp håndteres av Apple. Du kan be om refusjon på reportaproblem.apple.com."] },
+      { "h": "Systemkrav", "p": "macOS 14 Sonoma eller nyere, og AirPods, AirPods Pro, AirPods Max, Beats eller andre Bluetooth-hodetelefoner." }
+    ]
+  },
+  "privacyPage": {
+    "title": "Personvernerklæring",
+    "updated": "Sist oppdatert: 19. desember 2026",
+    "lead": "EarLatch samler ikke inn, lagrer ikke på en server, selger ikke og deler ikke personopplysninger. Alt den gjør, skjer på Macen din.",
+    "sections": [
+      { "h": "Hva EarLatch bruker på Macen", "p": "For å fungere leser EarLatch følgende på Macen. Ingenting av det sendes noe sted.", "list": ["Om mikrofonen er i bruk – for å se at et møte har startet. Den lytter aldri til, tar opp eller analyserer lyd, og den ber ikke om tilgang til mikrofonen.", "Hvilke møteapper som kjører, for eksempel Zoom, Microsoft Teams, Webex, Slack eller FaceTime.", "Bluetooth-hodetelefonene dine – for å se de sammenkoblede hodetelefonene og koble dem til Macen.", "Innstillingene dine – lagres bare på Macen."] },
+      { "h": "Kjøp", "p": "Den gratis prøveperioden og engangskjøpet håndteres av Apple gjennom App Store. EarLatch mottar bare en bekreftelse på kjøpet fra Apple; den ser aldri betalingsopplysningene dine eller informasjon om Apple-kontoen din." },
+      { "h": "Analyse, reklame og sporing", "p": "EarLatch har ingen analyse, ingen reklame og ingen sporing av noe slag. Den oppretter ingen konto og kobler seg ikke til noen server som drives av utvikleren." },
+      { "h": "Barn", "p": "EarLatch samler ikke bevisst inn opplysninger fra noen, heller ikke fra barn." },
+      { "h": "Endringer", "p": "Hvis denne erklæringen endres, publiseres den oppdaterte versjonen på denne adressen med ny dato." },
+      { "h": "Kontakt", "p": "Spørsmål om denne erklæringen: {email}" }
+    ]
+  },
+  "termsPage": {
+    "title": "Bruksvilkår",
+    "updated": "Sist oppdatert: 19. desember 2026",
+    "lead": "Du får lisens til EarLatch under Apples standard lisensavtale for apper fra App Store («Standard EULA»). Disse vilkårene legger til noen få punkter som gjelder spesielt for EarLatch.",
+    "sections": [
+      { "h": "Lisens", "p": "Bruken av EarLatch er underlagt Apples sluttbrukerlisensavtale for lisensierte apper (Licensed Application End User License Agreement): {eula}. Hvis disse vilkårene er i strid med den, gjelder Standard EULA." },
+      { "h": "Prøveperiode og kjøp", "p": "Den gratis prøveperioden på 7 dager fornyes ikke og belaster deg ikke automatisk. Når den er over, kreves et engangskjøp i appen for å fortsette å bruke EarLatch. Prisene vises i App Store før du kjøper. Refusjon håndteres av Apple." },
+      { "h": "Hva EarLatch kan og ikke kan gjøre", "p": "EarLatch ber macOS om å koble hodetelefonene dine til Macen. Bluetooth, iPhonen og andre enheter kan fortsatt ta dem, og en tilkobling kan mislykkes. EarLatch leveres «som den er», uten garanti for at den alltid holder hodetelefonene tilkoblet." },
+      { "h": "Varemerker", "p": "AirPods, Mac og App Store er varemerker som tilhører Apple Inc. Zoom, Microsoft Teams, Webex og Slack er varemerker som tilhører sine respektive eiere. EarLatch er ikke tilknyttet eller godkjent av dem." },
+      { "h": "Kontakt", "p": "{email}" }
+    ]
+  }
+}

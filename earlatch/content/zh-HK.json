@@ -1,0 +1,134 @@
+{
+  "meta": {
+    "langName": "繁體中文（香港）",
+    "title": "EarLatch – 開會時讓 AirPods 一直連著 Mac",
+    "description": "會議一開始，EarLatch 就把 AirPods 連接到你的 Mac，並一直保持到會議結束。一款 Mac 選單列 App。不需要帳户，沒有追蹤。"
+  },
+  "nav": {
+    "skip": "跳至內容",
+    "features": "功能",
+    "how": "運作方式",
+    "pricing": "價格",
+    "faq": "常見問題",
+    "support": "支援",
+    "language": "語言"
+  },
+  "hero": {
+    "eyebrow": "適用於 Mac · 常駐選單列",
+    "title": "整場會議，AirPods 都留在你的 Mac 上",
+    "sub": "會議一開始，EarLatch 就把 AirPods 連接到你的 Mac。如果通話途中被 iPhone 搶走，EarLatch 會馬上把它們搶回來。",
+    "cta": "在 Mac App Store 取得 EarLatch",
+    "note": "7 日免費試用 · 一次性購買 · macOS 14 或以上版本",
+    "shotAlt": "會議中的 EarLatch 選單列面板：AirPods Pro 已連接到這部 Mac"
+  },
+  "facts": [
+    "支援 Zoom、Teams、Webex、Slack、FaceTime",
+    "透過麥克風使用情況偵測瀏覽器會議",
+    "絕不聆聽音訊",
+    "不需要帳户，不需要訂閱"
+  ],
+  "how": {
+    "eyebrow": "運作方式",
+    "title": "設定一次，就能忘了它的存在。",
+    "steps": [
+      { "title": "選擇你的 AirPods", "body": "首次啟動時，選擇要讓 EarLatch 照看的耳機。" },
+      { "title": "加入會議", "body": "當 Zoom、Teams 或任何 App 開始使用麥克風時，EarLatch 會把你的 AirPods 連接到 Mac。" },
+      { "title": "一直保持連接", "body": "如果 iPhone 搶走了耳機，EarLatch 會把它們搶回來。當會議 App 結束，或麥克風關閉滿 30 秒後，它就會放開。" }
+    ]
+  },
+  "features": {
+    "eyebrow": "功能",
+    "title": "安靜待命，絕不打擾",
+    "items": [
+      { "title": "常駐選單列", "body": "沒有 Dock 圖像，也沒有需要管理的視窗。按一下即可立即連接，或在本次會議中放開。", "alt": "選單列中的 EarLatch 面板，顯示正在進行的會議" },
+      { "title": "什麼算會議，由你決定", "body": "可以逐一開啟或關閉會議 App，也可以選擇是否透過麥克風使用情況偵測會議——這樣 Google Meet 等瀏覽器中的會議也能涵蓋。", "alt": "EarLatch 的「會議偵測」設定，每個會議 App 都有一個開關" },
+      { "title": "設定一次就好", "body": "選擇你的耳機，讓 EarLatch 在登入時打開，然後交給它就行。支援 AirPods、AirPods Pro、AirPods Max、Beats 及其他藍牙耳機。", "alt": "EarLatch 的「一般」設定：耳機、狀態和登入時打開" }
+    ]
+  },
+  "privacy": {
+    "eyebrow": "私隱優先的設計",
+    "title": "它知道麥克風開著，但一個字也聽不到。",
+    "points": [
+      { "title": "絕不錄製音訊", "body": "EarLatch 只檢查麥克風是否正在使用，也不會要求麥克風權限。" },
+      { "title": "資料不會離開你的 Mac", "body": "沒有帳户、沒有分析、沒有廣告，也沒有需要連接的我們的伺服器。" },
+      { "title": "透過 Apple 購買", "body": "試用和購買都透過 App Store 完成。我們永遠看不到你的付款資料。" }
+    ]
+  },
+  "pricing": {
+    "eyebrow": "價格",
+    "title": "免費試用，一次買斷。",
+    "sub": "不是訂閱計劃。價格依國家或地區而異，購買前 App Store 會顯示你所在地區的價格。",
+    "trial": {
+      "name": "7 日免費試用",
+      "price": "免費",
+      "unit": "為期 7 日",
+      "items": ["所有功能，沒有限制", "選擇「開始 7 日免費試用」後開始", "結束後不會自動收費"]
+    },
+    "full": {
+      "name": "EarLatch 完整版",
+      "price": "$1.99",
+      "unit": "一次性購買，美國價格",
+      "items": ["試用結束後繼續使用 EarLatch", "可在你的其他 Mac 上恢復"]
+    }
+  },
+  "faq": {
+    "eyebrow": "常見問題",
+    "title": "問題",
+    "items": [
+      { "q": "EarLatch 會聆聽我的會議嗎？", "a": "不會。它只檢查是否有 App 正在使用麥克風。它絕不聆聽、錄製或分析音訊，也不會要求麥克風權限。" },
+      { "q": "支援哪些耳機？", "a": "已與 Mac 配對的 AirPods、AirPods Pro、AirPods Max、Beats 及其他藍牙耳機。" },
+      { "q": "能偵測哪些會議？", "a": "Zoom、Microsoft Teams、Webex、Slack 和 FaceTime，以及任何開始使用麥克風的 App，例如瀏覽器中的 Google Meet。你可以在設定中逐一關閉。" },
+      { "q": "試用結束後會怎樣？", "a": "在你購買完整版之前，EarLatch 將不再連接你的 AirPods。不會自動收費。" },
+      { "q": "我換了新的 Mac，需要再付一次錢嗎？", "a": "不需要。使用同一個 Apple 帳户登入，然後選擇「設定」›「授權」›「恢復購買項目」。" }
+    ]
+  },
+  "cta": {
+    "title": "會議在哪裏，AirPods 就在哪裏。",
+    "link": "在 Mac App Store 取得 EarLatch"
+  },
+  "footer": {
+    "privacy": "私隱政策",
+    "terms": "使用條款",
+    "support": "支援",
+    "legal": "Apple、Apple 標誌、AirPods、Mac 和 App Store 是 Apple Inc. 在美國及其他國家和地區註冊的商標。EarLatch 與 Apple、Zoom、Microsoft、Cisco 或 Slack 無關聯。"
+  },
+  "supportPage": {
+    "title": "EarLatch 支援",
+    "lead": "關於連接 AirPods、會議偵測和購買的協助。",
+    "emailLabel": "電子郵件支援",
+    "emailNote": "請附上你的 macOS 版本，以及所用的耳機和會議 App。EarLatch 不收集任何資料，所以我們只知道你告訴我們的資料。",
+    "sections": [
+      { "h": "入門", "ordered": true, "list": ["在「系統設定」›「藍牙」中，將 AirPods（或其他藍牙耳機）與 Mac 配對。", "從選單列打開 EarLatch，選擇你的耳機。", "開始會議。EarLatch 會把耳機連接到你的 Mac，並一直保持到會議結束。"] },
+      { "h": "EarLatch 沒有連接我的 AirPods", "list": ["在「系統設定」›「藍牙」中，確認 AirPods 已與這部 Mac 配對。", "在 EarLatch 的「設定」›「一般」中，確認選擇了正確的耳機，且「開啟 EarLatch」已開啟。", "將 AirPods 從充電盒中取出，並放在 Mac 附近。"] },
+      { "h": "EarLatch 沒有發現我的會議", "list": ["打開「設定」›「會議偵測」，確認你的會議 App 已開啟。", "若是 Google Meet 等瀏覽器中的會議，請開啟「透過麥克風使用情況偵測會議」。", "當會議 App 結束，或麥克風關閉滿 30 秒時，會議即視為結束。"] },
+      { "h": "連接失敗時沒有收到通知", "p": "請為 EarLatch 開啟通知：「設定」›「一般」›「通知」›「打開系統設定」。" },
+      { "h": "購買與退款", "list": ["7 日免費試用和完整版位於「設定」›「授權」以及選單列面板中。", "換了新的 Mac？使用同一個 Apple 帳户登入，然後選擇「恢復購買項目」。", "購買由 Apple 處理。如需申請退款，請前往 reportaproblem.apple.com。"] },
+      { "h": "系統需求", "p": "macOS 14 Sonoma 或以上版本，以及 AirPods、AirPods Pro、AirPods Max、Beats 或其他藍牙耳機。" }
+    ]
+  },
+  "privacyPage": {
+    "title": "私隱政策",
+    "updated": "最後更新：2026年12月19日",
+    "lead": "EarLatch 不會收集、在伺服器上儲存、出售或分享任何個人資料。它所做的一切都在你的 Mac 上進行。",
+    "sections": [
+      { "h": "EarLatch 在你的 Mac 上使用的資料", "p": "為了正常運作，EarLatch 會在你的 Mac 上讀取以下資料。這些資料都不會被傳送到任何地方。", "list": ["麥克風是否正在使用——用於判斷會議是否已開始。它絕不聆聽、錄製或分析音訊，也不會要求麥克風權限。", "正在執行的會議 App，例如 Zoom、Microsoft Teams、Webex、Slack 或 FaceTime。", "你的藍牙耳機——用於查看已配對的耳機並將其連接到你的 Mac。", "你的設定——僅儲存在你的 Mac 上。"] },
+      { "h": "購買", "p": "免費試用和一次性購買由 Apple 透過 App Store 處理。EarLatch 只會從 Apple 收到購買確認，絕不會看到你的付款資料或 Apple 帳户資料。" },
+      { "h": "分析、廣告和追蹤", "p": "EarLatch 沒有分析、沒有廣告，也沒有任何形式的追蹤。它不會建立帳户，也不會連接到開發者營運的任何伺服器。" },
+      { "h": "兒童", "p": "EarLatch 不會在知情的情況下收集任何人（包括兒童）的任何資料。" },
+      { "h": "變更", "p": "如本政策有變更，更新後的版本將以新的日期公布於此網址。" },
+      { "h": "聯絡我們", "p": "有關本政策的問題：{email}" }
+    ]
+  },
+  "termsPage": {
+    "title": "使用條款",
+    "updated": "最後更新：2026年12月19日",
+    "lead": "EarLatch 依據 Apple 針對 App Store App 的標準授權合約（「標準 EULA」）授權給你使用。本條款補充了 EarLatch 特有的幾點內容。",
+    "sections": [
+      { "h": "授權", "p": "你對 EarLatch 的使用受 Apple 的《授權應用程式終端使用者授權合約》約束：{eula}。如本條款與其牴觸，以標準 EULA 為準。" },
+      { "h": "試用與購買", "p": "7 日免費試用不會自動續訂或收費。試用結束後，需要進行一次性 App 內購買才能繼續使用 EarLatch。價格會在購買前顯示於 App Store。退款由 Apple 處理。" },
+      { "h": "EarLatch 能做和不能做的事", "p": "EarLatch 會要求 macOS 將你的耳機連接到 Mac。藍牙、你的 iPhone 和其他裝置仍可能搶走耳機，連接也可能失敗。EarLatch 依「現狀」提供，不保證始終讓你的耳機保持連接。" },
+      { "h": "商標", "p": "AirPods、Mac 和 App Store 是 Apple Inc. 的商標。Zoom、Microsoft Teams、Webex 和 Slack 是其各自所有者的商標。EarLatch 與它們無關聯，也未獲得它們的認可。" },
+      { "h": "聯絡我們", "p": "{email}" }
+    ]
+  }
+}

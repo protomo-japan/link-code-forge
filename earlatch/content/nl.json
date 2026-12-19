@@ -1,0 +1,134 @@
+{
+  "meta": {
+    "langName": "Nederlands",
+    "title": "EarLatch – Houd je AirPods op je Mac tijdens vergaderingen",
+    "description": "Als een vergadering begint, haalt EarLatch je AirPods naar je Mac en houdt ze daar tot de vergadering voorbij is. Een app voor de menubalk van je Mac. Geen account, geen tracking."
+  },
+  "nav": {
+    "skip": "Naar inhoud",
+    "features": "Functies",
+    "how": "Zo werkt het",
+    "pricing": "Prijs",
+    "faq": "Veelgestelde vragen",
+    "support": "Ondersteuning",
+    "language": "Taal"
+  },
+  "hero": {
+    "eyebrow": "Voor Mac · woont in de menubalk",
+    "title": "Je AirPods blijven de hele vergadering op je Mac",
+    "sub": "Als een vergadering begint, haalt EarLatch je AirPods naar je Mac. Pakt je iPhone ze midden in het gesprek, dan haalt EarLatch ze meteen terug.",
+    "cta": "Download EarLatch in de Mac App Store",
+    "note": "7 dagen gratis proberen · Eenmalige aankoop · macOS 14 of nieuwer",
+    "shotAlt": "EarLatch-paneel in de menubalk tijdens een vergadering: AirPods Pro verbonden met deze Mac"
+  },
+  "facts": [
+    "Werkt met Zoom, Teams, Webex, Slack en FaceTime",
+    "Herkent vergaderingen in de browser aan microfoongebruik",
+    "Luistert nooit mee",
+    "Geen account, geen abonnement"
+  ],
+  "how": {
+    "eyebrow": "Zo werkt het",
+    "title": "Eén keer instellen. Daarna vergeet je het.",
+    "steps": [
+      { "title": "Kies je AirPods", "body": "Kies bij de eerste start de koptelefoon waar EarLatch op moet letten." },
+      { "title": "Neem deel aan een vergadering", "body": "Zodra Zoom, Teams of een andere app de microfoon gaat gebruiken, verbindt EarLatch je AirPods met je Mac." },
+      { "title": "Ze blijven vast", "body": "Neemt je iPhone ze over, dan haalt EarLatch ze terug. EarLatch laat ze los als de vergaderapp stopt of de microfoon 30 seconden uit staat." }
+    ]
+  },
+  "features": {
+    "eyebrow": "Functies",
+    "title": "Gemaakt om niet in de weg te zitten",
+    "items": [
+      { "title": "Woont in de menubalk", "body": "Geen Dock-symbool en geen vensters om te beheren. Met één klik verbind je nu, of laat je los voor de huidige vergadering.", "alt": "EarLatch-paneel in de menubalk met een lopende vergadering" },
+      { "title": "Jij bepaalt wat als vergadering telt", "body": "Zet vergaderapps aan of uit en kies of je vergaderingen wilt herkennen aan microfoongebruik — zo vallen ook Google Meet en andere vergaderingen in je browser eronder.", "alt": "EarLatch-instellingen voor Vergaderherkenning met een schakelaar per vergaderapp" },
+      { "title": "Eén keer instellen", "body": "Kies je oordopjes, open EarLatch bij inloggen en laat het z’n werk doen. Werkt met AirPods, AirPods Pro, AirPods Max, Beats en andere Bluetooth-koptelefoons.", "alt": "Algemene instellingen van EarLatch: oordopjes, status en open bij inloggen" }
+    ]
+  },
+  "privacy": {
+    "eyebrow": "Privacy als uitgangspunt",
+    "title": "Het weet dat de microfoon aan staat. Het hoort geen woord.",
+    "points": [
+      { "title": "Neemt nooit audio op", "body": "EarLatch kijkt alleen of de microfoon in gebruik is. Het vraagt geen toestemming voor de microfoon." },
+      { "title": "Niets verlaat je Mac", "body": "Geen account, geen analyses, geen advertenties en geen server van ons om mee te praten." },
+      { "title": "Aankopen via Apple", "body": "De proefperiode en de aankoop lopen via de App Store. Wij zien je betaalgegevens nooit." }
+    ]
+  },
+  "pricing": {
+    "eyebrow": "Prijs",
+    "title": "Gratis proberen. Eén keer kopen.",
+    "sub": "Geen abonnement. Prijzen verschillen per land — de App Store toont jouw prijs voordat je koopt.",
+    "trial": {
+      "name": "Gratis proefperiode van 7 dagen",
+      "price": "Gratis",
+      "unit": "7 dagen lang",
+      "items": ["Alle functies, zonder beperkingen", "Begint als je kiest voor ‘Start gratis proefperiode van 7 dagen’", "Geen automatische betaling als hij afloopt"]
+    },
+    "full": {
+      "name": "EarLatch volledige versie",
+      "price": "$1.99",
+      "unit": "eenmalig, prijs in de VS",
+      "items": ["Blijf EarLatch na de proefperiode gebruiken", "Herstel de aankoop op je andere Macs"]
+    }
+  },
+  "faq": {
+    "eyebrow": "Veelgestelde vragen",
+    "title": "Vragen",
+    "items": [
+      { "q": "Luistert EarLatch mee met mijn vergaderingen?", "a": "Nee. Het kijkt alleen of een app de microfoon gebruikt. Het luistert nooit naar audio, neemt niets op en analyseert niets, en het vraagt geen toestemming voor de microfoon." },
+      { "q": "Welke koptelefoons werken?", "a": "AirPods, AirPods Pro, AirPods Max, Beats en andere Bluetooth-koptelefoons die met je Mac zijn gekoppeld." },
+      { "q": "Welke vergaderingen herkent het?", "a": "Zoom, Microsoft Teams, Webex, Slack en FaceTime — plus elke app die de microfoon gaat gebruiken, zoals Google Meet in je browser. Je kunt ze elk afzonderlijk uitzetten in Instellingen." },
+      { "q": "Wat gebeurt er als de proefperiode afloopt?", "a": "EarLatch verbindt je AirPods niet meer totdat je de volledige versie koopt. Er wordt niets automatisch afgeschreven." },
+      { "q": "Ik heb een nieuwe Mac. Moet ik opnieuw betalen?", "a": "Nee. Log in met hetzelfde Apple Account en kies Instellingen › Licentie › Herstel aankopen." }
+    ]
+  },
+  "cta": {
+    "title": "Houd je AirPods waar je vergadering is.",
+    "link": "Download EarLatch in de Mac App Store"
+  },
+  "footer": {
+    "privacy": "Privacybeleid",
+    "terms": "Gebruiksvoorwaarden",
+    "support": "Ondersteuning",
+    "legal": "Apple, het Apple-logo, AirPods, Mac en App Store zijn handelsmerken van Apple Inc., gedeponeerd in de VS en andere landen. EarLatch is niet gelieerd aan Apple, Zoom, Microsoft, Cisco of Slack."
+  },
+  "supportPage": {
+    "title": "EarLatch-ondersteuning",
+    "lead": "Hulp bij het verbinden van je AirPods, vergaderherkenning en aankopen.",
+    "emailLabel": "Ondersteuning per e-mail",
+    "emailNote": "Vermeld je macOS-versie en welke koptelefoon en vergaderapp je gebruikt. EarLatch verzamelt geen gegevens, dus we weten alleen wat jij ons vertelt.",
+    "sections": [
+      { "h": "Aan de slag", "ordered": true, "list": ["Koppel je AirPods (of een andere Bluetooth-koptelefoon) met je Mac via Systeeminstellingen › Bluetooth.", "Open EarLatch in de menubalk en kies je koptelefoon.", "Start een vergadering. EarLatch verbindt je koptelefoon met je Mac en houdt hem daar tot de vergadering voorbij is."] },
+      { "h": "EarLatch verbindt mijn AirPods niet", "list": ["Controleer in Systeeminstellingen › Bluetooth of je AirPods met deze Mac zijn gekoppeld.", "Controleer in EarLatch-instellingen › Algemeen of de juiste oordopjes zijn gekozen en of ‘Schakel EarLatch in’ aan staat.", "Houd je AirPods uit het doosje en in de buurt van je Mac."] },
+      { "h": "EarLatch merkt mijn vergadering niet op", "list": ["Open Instellingen › Vergaderherkenning en controleer of je vergaderapp aan staat.", "Zet voor Google Meet en andere vergaderingen in een browser ‘Herken vergaderingen aan microfoongebruik’ aan.", "De vergadering eindigt als de vergaderapp stopt of de microfoon 30 seconden uit staat."] },
+      { "h": "Ik krijg geen melding als verbinden mislukt", "p": "Zet meldingen voor EarLatch aan: Instellingen › Algemeen › Meldingen › Open Systeeminstellingen." },
+      { "h": "Aankopen en terugbetalingen", "list": ["De gratis proefperiode van 7 dagen en de volledige versie vind je in Instellingen › Licentie en in het menubalkpaneel.", "Nieuwe Mac? Log in met hetzelfde Apple Account en kies Herstel aankopen.", "Aankopen worden door Apple afgehandeld. Vraag een terugbetaling aan via reportaproblem.apple.com."] },
+      { "h": "Systeemvereisten", "p": "macOS 14 Sonoma of nieuwer, en AirPods, AirPods Pro, AirPods Max, Beats of een andere Bluetooth-koptelefoon." }
+    ]
+  },
+  "privacyPage": {
+    "title": "Privacybeleid",
+    "updated": "Laatst bijgewerkt: 19 december 2026",
+    "lead": "EarLatch verzamelt geen persoonsgegevens, slaat ze niet op een server op, verkoopt ze niet en deelt ze niet. Alles wat het doet, gebeurt op je Mac.",
+    "sections": [
+      { "h": "Wat EarLatch op je Mac gebruikt", "p": "Om te werken leest EarLatch het volgende op je Mac. Niets daarvan wordt ergens naartoe gestuurd.", "list": ["Of de microfoon in gebruik is — om te zien dat een vergadering is begonnen. Het luistert nooit naar audio, neemt niets op en analyseert niets, en het vraagt geen toestemming voor de microfoon.", "Welke vergaderapps actief zijn, zoals Zoom, Microsoft Teams, Webex, Slack of FaceTime.", "Je Bluetooth-koptelefoons — om je gekoppelde koptelefoons te zien en ze met je Mac te verbinden.", "Je instellingen — alleen op je Mac bewaard."] },
+      { "h": "Aankopen", "p": "De gratis proefperiode en de eenmalige aankoop worden door Apple via de App Store afgehandeld. EarLatch ontvangt van Apple alleen een bevestiging van de aankoop; het ziet nooit je betaalgegevens of de gegevens van je Apple Account." },
+      { "h": "Analyses, advertenties en tracking", "p": "EarLatch bevat geen analyses, geen advertenties en geen enkele vorm van tracking. Het maakt geen account aan en maakt geen verbinding met een server van de ontwikkelaar." },
+      { "h": "Kinderen", "p": "EarLatch verzamelt bewust geen gegevens van wie dan ook, ook niet van kinderen." },
+      { "h": "Wijzigingen", "p": "Als dit beleid verandert, wordt de nieuwe versie met een nieuwe datum op dit adres geplaatst." },
+      { "h": "Contact", "p": "Vragen over dit beleid: {email}" }
+    ]
+  },
+  "termsPage": {
+    "title": "Gebruiksvoorwaarden",
+    "updated": "Laatst bijgewerkt: 19 december 2026",
+    "lead": "EarLatch wordt aan je in licentie gegeven onder de standaardlicentieovereenkomst van Apple voor apps uit de App Store (de ‘standaard-EULA’). Deze voorwaarden voegen een paar punten toe die specifiek voor EarLatch gelden.",
+    "sections": [
+      { "h": "Licentie", "p": "Je gebruik van EarLatch valt onder de licentieovereenkomst voor eindgebruikers van gelicentieerde apps van Apple: {eula}. Als deze voorwaarden daarmee in strijd zijn, geldt de standaard-EULA." },
+      { "h": "Proefperiode en aankoop", "p": "De gratis proefperiode van 7 dagen wordt niet automatisch verlengd of in rekening gebracht. Daarna is een eenmalige in-app-aankoop nodig om EarLatch te blijven gebruiken. Prijzen worden vóór de aankoop in de App Store getoond. Terugbetalingen worden door Apple afgehandeld." },
+      { "h": "Wat EarLatch wel en niet kan", "p": "EarLatch vraagt macOS om je koptelefoon met je Mac te verbinden. Bluetooth, je iPhone en andere apparaten kunnen hem nog steeds overnemen, en een verbinding kan mislukken. EarLatch wordt geleverd ‘zoals het is’, zonder garantie dat je koptelefoon altijd verbonden blijft." },
+      { "h": "Handelsmerken", "p": "AirPods, Mac en App Store zijn handelsmerken van Apple Inc. Zoom, Microsoft Teams, Webex en Slack zijn handelsmerken van hun respectieve eigenaars. EarLatch is niet aan hen gelieerd en wordt niet door hen onderschreven." },
+      { "h": "Contact", "p": "{email}" }
+    ]
+  }
+}

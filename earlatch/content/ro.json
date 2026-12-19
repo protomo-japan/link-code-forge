@@ -1,0 +1,134 @@
+{
+  "meta": {
+    "langName": "Română",
+    "title": "EarLatch – Păstrează AirPods pe Mac în timpul ședințelor",
+    "description": "Când începe o ședință, EarLatch îți aduce AirPods pe Mac și le ține acolo până se termină. O aplicație pentru bara de meniu a Mac-ului. Fără cont, fără urmărire."
+  },
+  "nav": {
+    "skip": "Salt la conținut",
+    "features": "Funcții",
+    "how": "Cum funcționează",
+    "pricing": "Preț",
+    "faq": "Întrebări frecvente",
+    "support": "Asistență",
+    "language": "Limbă"
+  },
+  "hero": {
+    "eyebrow": "Pentru Mac · stă în bara de meniu",
+    "title": "AirPods rămân pe Mac pe toată durata ședinței",
+    "sub": "Când începe o ședință, EarLatch îți aduce AirPods pe Mac. Dacă iPhone-ul ți le ia în mijlocul apelului, EarLatch le aduce imediat înapoi.",
+    "cta": "Descarcă EarLatch din Mac App Store",
+    "note": "7 zile de probă gratuită · Plată unică · macOS 14 sau ulterior",
+    "shotAlt": "Panoul EarLatch din bara de meniu în timpul unei ședințe: AirPods Pro conectate la acest Mac"
+  },
+  "facts": [
+    "Funcționează cu Zoom, Teams, Webex, Slack și FaceTime",
+    "Detectează ședințele din browser după utilizarea microfonului",
+    "Nu ascultă niciodată sunetul",
+    "Fără cont, fără abonament"
+  ],
+  "how": {
+    "eyebrow": "Cum funcționează",
+    "title": "Îl configurezi o dată. Uiți că există.",
+    "steps": [
+      { "title": "Alege-ți AirPods", "body": "La prima pornire, alege căștile de care trebuie să aibă grijă EarLatch." },
+      { "title": "Intră într-o ședință", "body": "Când Zoom, Teams sau orice aplicație începe să folosească microfonul, EarLatch îți conectează AirPods la Mac." },
+      { "title": "Rămân pe loc", "body": "Dacă iPhone-ul le preia, EarLatch le aduce înapoi. Le eliberează când aplicația de ședințe se închide sau microfonul a fost oprit 30 de secunde." }
+    ]
+  },
+  "features": {
+    "eyebrow": "Funcții",
+    "title": "Făcut să nu te încurce",
+    "items": [
+      { "title": "Stă în bara de meniu", "body": "Fără pictogramă în Dock și fără ferestre de gestionat. Un clic conectează acum sau eliberează căștile pentru ședința curentă.", "alt": "Panoul EarLatch din bara de meniu arătând o ședință în desfășurare" },
+      { "title": "Tu decizi ce se consideră ședință", "body": "Activează sau dezactivează aplicațiile de ședințe și alege dacă vrei să detectezi ședințele după utilizarea microfonului — asta acoperă Google Meet și alte ședințe din browser.", "alt": "Configurările Detectarea ședințelor din EarLatch, cu un comutator pentru fiecare aplicație de ședințe" },
+      { "title": "Îl configurezi o dată", "body": "Alege căștile, deschide EarLatch la autentificare și lasă-l să lucreze. Funcționează cu AirPods, AirPods Pro, AirPods Max, Beats și alte căști Bluetooth.", "alt": "Configurările generale EarLatch: căști, stare și deschidere la autentificare" }
+    ]
+  },
+  "privacy": {
+    "eyebrow": "Confidențial prin design",
+    "title": "Știe că microfonul e pornit. Nu aude niciun cuvânt.",
+    "points": [
+      { "title": "Nu înregistrează niciodată sunet", "body": "EarLatch verifică doar dacă microfonul este folosit. Nu cere permisiunea de a accesa microfonul." },
+      { "title": "Nimic nu pleacă de pe Mac", "body": "Fără cont, fără analize, fără reclame și fără vreun server al nostru cu care să comunice." },
+      { "title": "Achiziții prin Apple", "body": "Perioada de probă și achiziția trec prin App Store. Nu vedem niciodată datele tale de plată." }
+    ]
+  },
+  "pricing": {
+    "eyebrow": "Preț",
+    "title": "Încearcă gratuit. Plătești o singură dată.",
+    "sub": "Fără abonament. Prețurile diferă de la o țară la alta — App Store îți arată prețul tău înainte să cumperi.",
+    "trial": {
+      "name": "Perioadă de probă gratuită de 7 zile",
+      "price": "Gratuit",
+      "unit": "timp de 7 zile",
+      "items": ["Toate funcțiile, fără limite", "Începe când alegi „Începe perioada de probă gratuită de 7 zile”", "Nicio plată automată la final"]
+    },
+    "full": {
+      "name": "EarLatch versiunea completă",
+      "price": "$1.99",
+      "unit": "plată unică, preț în SUA",
+      "items": ["Folosește EarLatch și după perioada de probă", "Restaurează-l pe celelalte Mac-uri ale tale"]
+    }
+  },
+  "faq": {
+    "eyebrow": "Întrebări frecvente",
+    "title": "Întrebări",
+    "items": [
+      { "q": "EarLatch îmi ascultă ședințele?", "a": "Nu. Verifică doar dacă vreo aplicație folosește microfonul. Nu ascultă, nu înregistrează și nu analizează niciodată sunetul și nu cere permisiunea de a accesa microfonul." },
+      { "q": "Ce căști funcționează?", "a": "AirPods, AirPods Pro, AirPods Max, Beats și alte căști Bluetooth asociate cu Mac-ul tău." },
+      { "q": "Ce ședințe detectează?", "a": "Zoom, Microsoft Teams, Webex, Slack și FaceTime — plus orice aplicație care începe să folosească microfonul, cum ar fi Google Meet în browser. Le poți dezactiva pe fiecare în Configurări." },
+      { "q": "Ce se întâmplă când se termină perioada de probă?", "a": "EarLatch nu-ți mai conectează AirPods până nu cumperi versiunea completă. Nu se percepe nicio plată automat." },
+      { "q": "Am un Mac nou. Plătesc din nou?", "a": "Nu. Autentifică-te cu același Cont Apple și alege Configurări › Licență › Restaurează achizițiile." }
+    ]
+  },
+  "cta": {
+    "title": "Ține-ți AirPods acolo unde e ședința.",
+    "link": "Descarcă EarLatch din Mac App Store"
+  },
+  "footer": {
+    "privacy": "Politica de confidențialitate",
+    "terms": "Termeni de utilizare",
+    "support": "Asistență",
+    "legal": "Apple, sigla Apple, AirPods, Mac și App Store sunt mărci comerciale ale Apple Inc., înregistrate în SUA și în alte țări. EarLatch nu este afiliat cu Apple, Zoom, Microsoft, Cisco sau Slack."
+  },
+  "supportPage": {
+    "title": "Asistență EarLatch",
+    "lead": "Ajutor pentru conectarea AirPods, detectarea ședințelor și achiziții.",
+    "emailLabel": "Asistență prin e-mail",
+    "emailNote": "Menționează versiunea macOS și ce căști și ce aplicație de ședințe folosești. EarLatch nu colectează niciun fel de date, așa că știm doar ce ne spui tu.",
+    "sections": [
+      { "h": "Primii pași", "ordered": true, "list": ["Asociază AirPods (sau alte căști Bluetooth) cu Mac-ul din Configurări sistem › Bluetooth.", "Deschide EarLatch din bara de meniu și alege-ți căștile.", "Începe o ședință. EarLatch îți conectează căștile la Mac și le ține acolo până se termină ședința."] },
+      { "h": "EarLatch nu-mi conectează AirPods", "list": ["Verifică dacă AirPods sunt asociate cu acest Mac în Configurări sistem › Bluetooth.", "În Configurări EarLatch › General, asigură-te că sunt selectate căștile potrivite și că „Activează EarLatch” este pornit.", "Ține AirPods în afara carcasei și aproape de Mac."] },
+      { "h": "EarLatch nu-mi observă ședința", "list": ["Deschide Configurări › Detectarea ședințelor și asigură-te că aplicația ta de ședințe este activată.", "Pentru Google Meet și alte ședințe din browser, activează „Detectează ședințele după utilizarea microfonului”.", "Ședința se termină când aplicația de ședințe se închide sau microfonul a fost oprit 30 de secunde."] },
+      { "h": "Nu primesc nicio notificare când conectarea eșuează", "p": "Activează notificările pentru EarLatch: Configurări › General › Notificări › Deschide Configurări sistem." },
+      { "h": "Achiziții și rambursări", "list": ["Perioada de probă gratuită de 7 zile și versiunea completă se găsesc în Configurări › Licență și în panoul din bara de meniu.", "Mac nou? Autentifică-te cu același Cont Apple și alege Restaurează achizițiile.", "Achizițiile sunt gestionate de Apple. Pentru a cere o rambursare, accesează reportaproblem.apple.com."] },
+      { "h": "Cerințe de sistem", "p": "macOS 14 Sonoma sau ulterior și AirPods, AirPods Pro, AirPods Max, Beats sau alte căști Bluetooth." }
+    ]
+  },
+  "privacyPage": {
+    "title": "Politica de confidențialitate",
+    "updated": "Ultima actualizare: 19 decembrie 2026",
+    "lead": "EarLatch nu colectează, nu stochează pe un server, nu vinde și nu partajează nicio informație personală. Tot ce face se întâmplă pe Mac-ul tău.",
+    "sections": [
+      { "h": "Ce folosește EarLatch pe Mac-ul tău", "p": "Pentru a funcționa, EarLatch citește următoarele pe Mac-ul tău. Nimic din acestea nu este trimis nicăieri.", "list": ["Dacă microfonul este folosit — pentru a ști că a început o ședință. Nu ascultă, nu înregistrează și nu analizează niciodată sunetul și nu cere permisiunea de a accesa microfonul.", "Ce aplicații de ședințe rulează, cum ar fi Zoom, Microsoft Teams, Webex, Slack sau FaceTime.", "Căștile tale Bluetooth — pentru a vedea căștile asociate și a le conecta la Mac.", "Configurările tale — salvate doar pe Mac-ul tău."] },
+      { "h": "Achiziții", "p": "Perioada de probă gratuită și achiziția unică sunt gestionate de Apple prin App Store. EarLatch primește de la Apple doar o confirmare a achiziției; nu vede niciodată datele tale de plată sau informațiile Contului tău Apple." },
+      { "h": "Analize, reclame și urmărire", "p": "EarLatch nu are analize, publicitate sau vreo formă de urmărire. Nu creează niciun cont și nu se conectează la niciun server administrat de dezvoltator." },
+      { "h": "Copii", "p": "EarLatch nu colectează în mod intenționat informații de la nimeni, inclusiv de la copii." },
+      { "h": "Modificări", "p": "Dacă această politică se schimbă, versiunea actualizată va fi publicată la această adresă, cu o dată nouă." },
+      { "h": "Contact", "p": "Întrebări despre această politică: {email}" }
+    ]
+  },
+  "termsPage": {
+    "title": "Termeni de utilizare",
+    "updated": "Ultima actualizare: 19 decembrie 2026",
+    "lead": "EarLatch îți este licențiat conform Acordului de licență standard al Apple pentru aplicațiile din App Store („EULA standard”). Acești termeni adaugă câteva puncte specifice EarLatch.",
+    "sections": [
+      { "h": "Licență", "p": "Utilizarea EarLatch este guvernată de Acordul de licență pentru utilizatorul final al aplicațiilor licențiate Apple: {eula}. Dacă acești termeni intră în conflict cu acesta, se aplică EULA standard." },
+      { "h": "Perioada de probă și achiziția", "p": "Perioada de probă gratuită de 7 zile nu se reînnoiește și nu îți percepe nicio plată automat. După ce se termină, este necesară o achiziție unică în aplicație pentru a continua să folosești EarLatch. Prețurile sunt afișate în App Store înainte de cumpărare. Rambursările sunt gestionate de Apple." },
+      { "h": "Ce poate și ce nu poate face EarLatch", "p": "EarLatch îi cere macOS să-ți conecteze căștile la Mac. Bluetooth, iPhone-ul și alte dispozitive le pot prelua în continuare, iar o conexiune poate eșua. EarLatch este furnizat „ca atare”, fără garanția că îți va menține mereu căștile conectate." },
+      { "h": "Mărci comerciale", "p": "AirPods, Mac și App Store sunt mărci comerciale ale Apple Inc. Zoom, Microsoft Teams, Webex și Slack sunt mărci comerciale ale proprietarilor lor. EarLatch nu este afiliat cu aceștia și nu este susținut de ei." },
+      { "h": "Contact", "p": "{email}" }
+    ]
+  }
+}
