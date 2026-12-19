@@ -1,0 +1,134 @@
+{
+  "meta": {
+    "langName": "Tiếng Việt",
+    "title": "EarLatch – Giữ AirPods trên máy Mac suốt cuộc họp",
+    "description": "Khi cuộc họp bắt đầu, EarLatch chuyển AirPods sang máy Mac của bạn và giữ ở đó cho đến khi họp xong. Ứng dụng trên thanh menu của Mac. Không cần tài khoản, không theo dõi."
+  },
+  "nav": {
+    "skip": "Chuyển đến nội dung",
+    "features": "Tính năng",
+    "how": "Cách hoạt động",
+    "pricing": "Giá",
+    "faq": "Câu hỏi thường gặp",
+    "support": "Hỗ trợ",
+    "language": "Ngôn ngữ"
+  },
+  "hero": {
+    "eyebrow": "Dành cho Mac · nằm trên thanh menu",
+    "title": "AirPods ở lại trên máy Mac suốt cuộc họp",
+    "sub": "Khi cuộc họp bắt đầu, EarLatch chuyển AirPods sang máy Mac của bạn. Nếu iPhone giành lấy giữa cuộc gọi, EarLatch sẽ đưa chúng trở lại ngay.",
+    "cta": "Tải EarLatch trên Mac App Store",
+    "note": "Dùng thử miễn phí 7 ngày · Mua một lần · macOS 14 trở lên",
+    "shotAlt": "Bảng điều khiển EarLatch trên thanh menu trong cuộc họp: AirPods Pro đã kết nối với máy Mac này"
+  },
+  "facts": [
+    "Hoạt động với Zoom, Teams, Webex, Slack, FaceTime",
+    "Phát hiện cuộc họp trên trình duyệt qua việc sử dụng micrô",
+    "Không bao giờ nghe âm thanh",
+    "Không tài khoản, không gói đăng ký"
+  ],
+  "how": {
+    "eyebrow": "Cách hoạt động",
+    "title": "Cài một lần. Quên luôn là nó ở đó.",
+    "steps": [
+      { "title": "Chọn AirPods của bạn", "body": "Ở lần mở đầu tiên, chọn tai nghe mà EarLatch cần trông giữ." },
+      { "title": "Tham gia cuộc họp", "body": "Khi Zoom, Teams hay bất kỳ ứng dụng nào bắt đầu dùng micrô, EarLatch kết nối AirPods với máy Mac của bạn." },
+      { "title": "Luôn được giữ lại", "body": "Nếu iPhone lấy mất, EarLatch sẽ đưa chúng trở lại. EarLatch buông ra khi ứng dụng họp thoát hoặc micrô đã tắt trong 30 giây." }
+    ]
+  },
+  "features": {
+    "eyebrow": "Tính năng",
+    "title": "Được làm để không cản trở bạn",
+    "items": [
+      { "title": "Nằm trên thanh menu", "body": "Không có biểu tượng trên Dock, không có cửa sổ cần quản lý. Một cú nhấp để kết nối ngay, hoặc buông ra cho cuộc họp hiện tại.", "alt": "Bảng điều khiển EarLatch trên thanh menu hiển thị cuộc họp đang diễn ra" },
+      { "title": "Bạn quyết định thế nào là cuộc họp", "body": "Bật hoặc tắt từng ứng dụng họp, và chọn có phát hiện cuộc họp qua việc sử dụng micrô hay không — tính năng này bao gồm Google Meet và các cuộc họp khác trên trình duyệt.", "alt": "Cài đặt Phát hiện cuộc họp của EarLatch với công tắc cho từng ứng dụng họp" },
+      { "title": "Cài một lần", "body": "Chọn tai nghe, mở EarLatch khi đăng nhập và để nó làm việc. Hoạt động với AirPods, AirPods Pro, AirPods Max, Beats và các tai nghe Bluetooth khác.", "alt": "Cài đặt chung của EarLatch: tai nghe, trạng thái và mở khi đăng nhập" }
+    ]
+  },
+  "privacy": {
+    "eyebrow": "Riêng tư từ thiết kế",
+    "title": "Nó biết micrô đang bật. Nó không bao giờ nghe một lời nào.",
+    "points": [
+      { "title": "Không bao giờ ghi âm", "body": "EarLatch chỉ kiểm tra xem micrô có đang được dùng hay không. Ứng dụng không xin quyền truy cập micrô." },
+      { "title": "Không có gì rời khỏi máy Mac", "body": "Không tài khoản, không phân tích, không quảng cáo, và không có máy chủ nào của chúng tôi để kết nối." },
+      { "title": "Mua qua Apple", "body": "Bản dùng thử và giao dịch mua đều qua App Store. Chúng tôi không bao giờ thấy thông tin thanh toán của bạn." }
+    ]
+  },
+  "pricing": {
+    "eyebrow": "Giá",
+    "title": "Dùng thử miễn phí. Mua một lần.",
+    "sub": "Không có gói đăng ký. Giá khác nhau theo quốc gia — App Store hiển thị giá của bạn trước khi mua.",
+    "trial": {
+      "name": "Dùng thử miễn phí 7 ngày",
+      "price": "Miễn phí",
+      "unit": "trong 7 ngày",
+      "items": ["Mọi tính năng, không giới hạn", "Bắt đầu khi bạn chọn “Bắt đầu dùng thử miễn phí 7 ngày”", "Không tự động tính phí khi kết thúc"]
+    },
+    "full": {
+      "name": "EarLatch bản đầy đủ",
+      "price": "$1.99",
+      "unit": "một lần, giá tại Mỹ",
+      "items": ["Tiếp tục dùng EarLatch sau thời gian dùng thử", "Khôi phục trên các máy Mac khác của bạn"]
+    }
+  },
+  "faq": {
+    "eyebrow": "Câu hỏi thường gặp",
+    "title": "Câu hỏi",
+    "items": [
+      { "q": "EarLatch có nghe cuộc họp của tôi không?", "a": "Không. Ứng dụng chỉ kiểm tra xem có ứng dụng nào đang dùng micrô hay không. EarLatch không bao giờ nghe, ghi lại hay phân tích âm thanh, và không xin quyền truy cập micrô." },
+      { "q": "Những tai nghe nào dùng được?", "a": "AirPods, AirPods Pro, AirPods Max, Beats và các tai nghe Bluetooth khác đã ghép đôi với máy Mac của bạn." },
+      { "q": "Ứng dụng phát hiện những cuộc họp nào?", "a": "Zoom, Microsoft Teams, Webex, Slack và FaceTime — cùng bất kỳ ứng dụng nào bắt đầu dùng micrô, như Google Meet trên trình duyệt. Bạn có thể tắt từng mục trong Cài đặt." },
+      { "q": "Chuyện gì xảy ra khi hết thời gian dùng thử?", "a": "EarLatch ngừng kết nối AirPods cho đến khi bạn mua bản đầy đủ. Không có khoản phí nào bị tính tự động." },
+      { "q": "Tôi có máy Mac mới. Tôi có phải trả tiền lại không?", "a": "Không. Đăng nhập bằng cùng Tài khoản Apple và chọn Cài đặt › Giấy phép › Khôi phục giao dịch mua." }
+    ]
+  },
+  "cta": {
+    "title": "Giữ AirPods ở nơi cuộc họp của bạn diễn ra.",
+    "link": "Tải EarLatch trên Mac App Store"
+  },
+  "footer": {
+    "privacy": "Chính sách quyền riêng tư",
+    "terms": "Điều khoản sử dụng",
+    "support": "Hỗ trợ",
+    "legal": "Apple, logo Apple, AirPods, Mac và App Store là các nhãn hiệu của Apple Inc., đã đăng ký tại Hoa Kỳ và các quốc gia khác. EarLatch không liên kết với Apple, Zoom, Microsoft, Cisco hay Slack."
+  },
+  "supportPage": {
+    "title": "Hỗ trợ EarLatch",
+    "lead": "Trợ giúp về kết nối AirPods, phát hiện cuộc họp và giao dịch mua.",
+    "emailLabel": "Hỗ trợ qua email",
+    "emailNote": "Hãy ghi rõ phiên bản macOS, tai nghe và ứng dụng họp bạn dùng. EarLatch không thu thập dữ liệu nào, nên chúng tôi chỉ biết những gì bạn cho chúng tôi biết.",
+    "sections": [
+      { "h": "Bắt đầu", "ordered": true, "list": ["Ghép đôi AirPods (hoặc tai nghe Bluetooth khác) với máy Mac trong Cài đặt hệ thống › Bluetooth.", "Mở EarLatch từ thanh menu và chọn tai nghe của bạn.", "Bắt đầu cuộc họp. EarLatch kết nối tai nghe với máy Mac và giữ ở đó cho đến khi cuộc họp kết thúc."] },
+      { "h": "EarLatch không kết nối AirPods của tôi", "list": ["Kiểm tra AirPods đã được ghép đôi với máy Mac này trong Cài đặt hệ thống › Bluetooth.", "Trong Cài đặt EarLatch › Cài đặt chung, đảm bảo đã chọn đúng tai nghe và “Bật EarLatch” đang bật.", "Để AirPods ngoài hộp sạc và gần máy Mac."] },
+      { "h": "EarLatch không nhận ra cuộc họp của tôi", "list": ["Mở Cài đặt › Phát hiện cuộc họp và đảm bảo ứng dụng họp của bạn đang bật.", "Với Google Meet và các cuộc họp khác trên trình duyệt, hãy bật “Phát hiện cuộc họp qua việc sử dụng micrô”.", "Cuộc họp kết thúc khi ứng dụng họp thoát hoặc micrô đã tắt trong 30 giây."] },
+      { "h": "Tôi không nhận được thông báo khi kết nối thất bại", "p": "Bật thông báo cho EarLatch: Cài đặt › Cài đặt chung › Thông báo › Mở Cài đặt hệ thống." },
+      { "h": "Giao dịch mua và hoàn tiền", "list": ["Bản dùng thử miễn phí 7 ngày và bản đầy đủ nằm trong Cài đặt › Giấy phép và trong bảng điều khiển trên thanh menu.", "Máy Mac mới? Đăng nhập bằng cùng Tài khoản Apple và chọn Khôi phục giao dịch mua.", "Giao dịch mua do Apple xử lý. Để yêu cầu hoàn tiền, hãy truy cập reportaproblem.apple.com."] },
+      { "h": "Yêu cầu hệ thống", "p": "macOS 14 Sonoma trở lên, cùng AirPods, AirPods Pro, AirPods Max, Beats hoặc tai nghe Bluetooth khác." }
+    ]
+  },
+  "privacyPage": {
+    "title": "Chính sách quyền riêng tư",
+    "updated": "Cập nhật lần cuối: 19 tháng 12, 2026",
+    "lead": "EarLatch không thu thập, không lưu trên máy chủ, không bán và không chia sẻ bất kỳ thông tin cá nhân nào. Mọi việc ứng dụng làm đều diễn ra trên máy Mac của bạn.",
+    "sections": [
+      { "h": "EarLatch sử dụng gì trên máy Mac của bạn", "p": "Để hoạt động, EarLatch đọc những thông tin sau trên máy Mac của bạn. Không thông tin nào được gửi đi đâu cả.", "list": ["Micrô có đang được dùng hay không — để biết cuộc họp đã bắt đầu. Ứng dụng không bao giờ nghe, ghi lại hay phân tích âm thanh, và không xin quyền truy cập micrô.", "Những ứng dụng họp đang chạy, như Zoom, Microsoft Teams, Webex, Slack hoặc FaceTime.", "Tai nghe Bluetooth của bạn — để thấy các tai nghe đã ghép đôi và kết nối chúng với máy Mac.", "Cài đặt của bạn — chỉ được lưu trên máy Mac của bạn."] },
+      { "h": "Giao dịch mua", "p": "Bản dùng thử miễn phí và giao dịch mua một lần do Apple xử lý qua App Store. EarLatch chỉ nhận xác nhận giao dịch mua từ Apple; ứng dụng không bao giờ thấy thông tin thanh toán hay thông tin Tài khoản Apple của bạn." },
+      { "h": "Phân tích, quảng cáo và theo dõi", "p": "EarLatch không có phân tích, không có quảng cáo và không theo dõi dưới bất kỳ hình thức nào. Ứng dụng không tạo tài khoản và không kết nối với máy chủ nào do nhà phát triển vận hành." },
+      { "h": "Trẻ em", "p": "EarLatch không cố ý thu thập bất kỳ thông tin nào từ bất kỳ ai, kể cả trẻ em." },
+      { "h": "Thay đổi", "p": "Nếu chính sách này thay đổi, phiên bản cập nhật sẽ được đăng tại địa chỉ này kèm ngày mới." },
+      { "h": "Liên hệ", "p": "Câu hỏi về chính sách này: {email}" }
+    ]
+  },
+  "termsPage": {
+    "title": "Điều khoản sử dụng",
+    "updated": "Cập nhật lần cuối: 19 tháng 12, 2026",
+    "lead": "EarLatch được cấp phép cho bạn theo Thỏa thuận cấp phép tiêu chuẩn của Apple dành cho ứng dụng từ App Store (“EULA tiêu chuẩn”). Các điều khoản này bổ sung một vài điểm riêng cho EarLatch.",
+    "sections": [
+      { "h": "Giấy phép", "p": "Việc bạn sử dụng EarLatch tuân theo Thỏa thuận cấp phép người dùng cuối cho ứng dụng được cấp phép của Apple: {eula}. Nếu các điều khoản này mâu thuẫn với thỏa thuận đó, EULA tiêu chuẩn sẽ được áp dụng." },
+      { "h": "Dùng thử và mua", "p": "Bản dùng thử miễn phí 7 ngày không tự gia hạn và không tự động tính phí. Sau khi kết thúc, cần mua một lần trong ứng dụng để tiếp tục dùng EarLatch. Giá được hiển thị trên App Store trước khi bạn mua. Việc hoàn tiền do Apple xử lý." },
+      { "h": "Những gì EarLatch làm được và không làm được", "p": "EarLatch yêu cầu macOS kết nối tai nghe với máy Mac của bạn. Bluetooth, iPhone của bạn và các thiết bị khác vẫn có thể lấy mất tai nghe, và kết nối có thể thất bại. EarLatch được cung cấp “nguyên trạng”, không bảo đảm sẽ luôn giữ tai nghe của bạn được kết nối." },
+      { "h": "Nhãn hiệu", "p": "AirPods, Mac và App Store là các nhãn hiệu của Apple Inc. Zoom, Microsoft Teams, Webex và Slack là nhãn hiệu của chủ sở hữu tương ứng. EarLatch không liên kết với và không được họ xác nhận." },
+      { "h": "Liên hệ", "p": "{email}" }
+    ]
+  }
+}

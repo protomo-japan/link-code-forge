@@ -42,4 +42,18 @@ window.CODE_FORGE_PRODUCTS = [
     ],
     languages: ["ko", "en", "ja", "zh", "es"],
   },
+  {
+    id: "earlatch",
+    name: "EarLatch",
+    description: "회의 중 에어팟을 맥에 붙잡아 두는 메뉴 막대 앱",
+    path: "earlatch",
+    icon: "EL",
+    iconGradient: "linear-gradient(135deg, #0f9d8a, #0b2622)",
+    docs: [
+      { path: "support", label: "고객 지원" },
+      { path: "privacy", label: "개인정보 처리방침" },
+      { path: "term", label: "이용약관" },
+    ],
+    languages: ["en", "ar", "ca", "cs", "da", "de", "el", "es", "es-419", "fi", "fr", "fr-CA", "he", "hi", "hr", "hu", "id", "it", "ja", "ko", "ms", "nb", "nl", "pl", "pt-BR", "pt-PT", "ro", "ru", "sk", "sv", "th", "tr", "uk", "vi", "zh-HK", "zh-Hans", "zh-Hant"],
+  },
 ];

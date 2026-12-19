@@ -1,0 +1,134 @@
+{
+  "meta": {
+    "langName": "Suomi",
+    "title": "EarLatch – Pidä AirPodit Macissa kokousten ajan",
+    "description": "Kun kokous alkaa, EarLatch tuo AirPodit Maciin ja pitää ne siellä, kunnes kokous päättyy. Macin valikkorivin appi. Ei tiliä, ei seurantaa."
+  },
+  "nav": {
+    "skip": "Siirry sisältöön",
+    "features": "Ominaisuudet",
+    "how": "Näin se toimii",
+    "pricing": "Hinta",
+    "faq": "UKK",
+    "support": "Tuki",
+    "language": "Kieli"
+  },
+  "hero": {
+    "eyebrow": "Macille · asuu valikkorivillä",
+    "title": "AirPodit pysyvät Macissa koko kokouksen ajan",
+    "sub": "Kun kokous alkaa, EarLatch tuo AirPodit Maciin. Jos iPhone nappaa ne kesken puhelun, EarLatch tuo ne heti takaisin.",
+    "cta": "Lataa EarLatch Mac App Storesta",
+    "note": "7 päivän ilmainen kokeilu · Kertaostos · macOS 14 tai uudempi",
+    "shotAlt": "EarLatchin valikkorivipaneeli kokouksen aikana: AirPods Pro yhdistetty tähän Maciin"
+  },
+  "facts": [
+    "Toimii Zoomin, Teamsin, Webexin, Slackin ja FaceTimen kanssa",
+    "Tunnistaa selainkokoukset mikrofonin käytöstä",
+    "Ei koskaan kuuntele ääntä",
+    "Ei tiliä, ei tilausta"
+  ],
+  "how": {
+    "eyebrow": "Näin se toimii",
+    "title": "Määritä kerran. Unohda, että se on siellä.",
+    "steps": [
+      { "title": "Valitse AirPodit", "body": "Ensimmäisellä käynnistyskerralla valitset kuulokkeet, joista EarLatch pitää huolta." },
+      { "title": "Liity kokoukseen", "body": "Kun Zoom, Teams tai mikä tahansa appi alkaa käyttää mikrofonia, EarLatch yhdistää AirPodit Maciin." },
+      { "title": "Pysyvät paikallaan", "body": "Jos iPhone vie ne, EarLatch tuo ne takaisin. Se päästää irti, kun kokousappi suljetaan tai mikrofoni on ollut pois päältä 30 sekuntia." }
+    ]
+  },
+  "features": {
+    "eyebrow": "Ominaisuudet",
+    "title": "Tehty pysymään poissa tieltä",
+    "items": [
+      { "title": "Asuu valikkorivillä", "body": "Ei Dock-symbolia eikä ikkunoita hallittavaksi. Yhdellä klikkauksella yhdistät heti tai päästät irti meneillään olevan kokouksen ajaksi.", "alt": "EarLatch-paneeli valikkorivillä käynnissä olevan kokouksen aikana" },
+      { "title": "Sinä päätät, mikä lasketaan kokoukseksi", "body": "Laita kokousapit päälle tai pois ja valitse, tunnistetaanko kokoukset mikrofonin käytöstä – se kattaa Google Meetin ja muut selaimessa pidettävät kokoukset.", "alt": "EarLatchin Kokousten tunnistus -asetukset, joissa on kytkin jokaiselle kokousapille" },
+      { "title": "Määritä kerran", "body": "Valitse kuulokkeet, avaa EarLatch kirjauduttaessa ja anna sen hoitaa loput. Toimii AirPodsien, AirPods Pron, AirPods Maxin, Beatsin ja muiden Bluetooth-kuulokkeiden kanssa.", "alt": "EarLatchin Yleiset-asetukset: kuulokkeet, tila ja avaa kirjauduttaessa" }
+    ]
+  },
+  "privacy": {
+    "eyebrow": "Yksityisyys suunnittelun lähtökohtana",
+    "title": "Se tietää, että mikrofoni on päällä. Se ei kuule sanaakaan.",
+    "points": [
+      { "title": "Ei koskaan nauhoita ääntä", "body": "EarLatch tarkistaa vain, onko mikrofoni käytössä. Se ei pyydä lupaa mikrofonin käyttöön." },
+      { "title": "Mikään ei lähde Macista", "body": "Ei tiliä, ei analytiikkaa, ei mainoksia eikä meidän palvelintamme, jonka kanssa se viestisi." },
+      { "title": "Ostot Applen kautta", "body": "Kokeilu ja osto hoidetaan App Storen kautta. Emme koskaan näe maksutietojasi." }
+    ]
+  },
+  "pricing": {
+    "eyebrow": "Hinta",
+    "title": "Kokeile ilmaiseksi. Osta kerran.",
+    "sub": "Ei tilausta. Hinnat vaihtelevat maittain – App Store näyttää sinun hintasi ennen ostoa.",
+    "trial": {
+      "name": "7 päivän ilmainen kokeilu",
+      "price": "Ilmainen",
+      "unit": "7 päivän ajan",
+      "items": ["Kaikki ominaisuudet ilman rajoituksia", "Alkaa, kun valitset ”Aloita 7 päivän ilmainen kokeilu”", "Ei automaattista veloitusta sen päättyessä"]
+    },
+    "full": {
+      "name": "EarLatchin täysversio",
+      "price": "$1.99",
+      "unit": "kertaostos, hinta Yhdysvalloissa",
+      "items": ["Jatka EarLatchin käyttöä kokeilun jälkeen", "Palauta se muille Maceillesi"]
+    }
+  },
+  "faq": {
+    "eyebrow": "UKK",
+    "title": "Kysymyksiä",
+    "items": [
+      { "q": "Kuunteleeko EarLatch kokouksiani?", "a": "Ei. Se tarkistaa vain, käyttääkö jokin appi mikrofonia. Se ei koskaan kuuntele, nauhoita tai analysoi ääntä, eikä se pyydä lupaa mikrofonin käyttöön." },
+      { "q": "Mitkä kuulokkeet toimivat?", "a": "AirPodit, AirPods Pro, AirPods Max, Beats ja muut Maciin paritetut Bluetooth-kuulokkeet." },
+      { "q": "Mitkä kokoukset se tunnistaa?", "a": "Zoom, Microsoft Teams, Webex, Slack ja FaceTime – sekä mikä tahansa appi, joka alkaa käyttää mikrofonia, kuten Google Meet selaimessa. Voit laittaa jokaisen pois päältä asetuksista." },
+      { "q": "Mitä tapahtuu, kun kokeilu päättyy?", "a": "EarLatch lakkaa yhdistämästä AirPodeja, kunnes ostat täysversion. Mitään ei veloiteta automaattisesti." },
+      { "q": "Sain uuden Macin. Maksanko uudelleen?", "a": "Et. Kirjaudu sisään samalla Apple-tilillä ja valitse Asetukset › Lisenssi › Palauta ostot." }
+    ]
+  },
+  "cta": {
+    "title": "Pidä AirPodit siellä, missä kokouksesi on.",
+    "link": "Lataa EarLatch Mac App Storesta"
+  },
+  "footer": {
+    "privacy": "Tietosuojakäytäntö",
+    "terms": "Käyttöehdot",
+    "support": "Tuki",
+    "legal": "Apple, Apple-logo, AirPods, Mac ja App Store ovat Apple Inc:n Yhdysvalloissa ja muissa maissa rekisteröimiä tavaramerkkejä. EarLatch ei ole sidoksissa Appleen, Zoomiin, Microsoftiin, Ciscoon tai Slackiin."
+  },
+  "supportPage": {
+    "title": "EarLatch-tuki",
+    "lead": "Apua AirPodien yhdistämiseen, kokousten tunnistukseen ja ostoihin.",
+    "emailLabel": "Lähetä sähköpostia tukeen",
+    "emailNote": "Kerro macOS-versiosi sekä käyttämäsi kuulokkeet ja kokousappi. EarLatch ei kerää mitään tietoja, joten tiedämme vain sen, mitä kerrot meille.",
+    "sections": [
+      { "h": "Aloittaminen", "ordered": true, "list": ["Pariuta AirPodit (tai muut Bluetooth-kuulokkeet) Maciin kohdassa Järjestelmäasetukset › Bluetooth.", "Avaa EarLatch valikkoriviltä ja valitse kuulokkeesi.", "Aloita kokous. EarLatch yhdistää kuulokkeet Maciin ja pitää ne siellä, kunnes kokous päättyy."] },
+      { "h": "EarLatch ei yhdistä AirPodejani", "list": ["Tarkista kohdasta Järjestelmäasetukset › Bluetooth, että AirPodit on paritettu tähän Maciin.", "Varmista EarLatchin kohdassa Asetukset › Yleiset, että oikeat kuulokkeet on valittu ja ”Laita EarLatch päälle” on päällä.", "Pidä AirPodit poissa kotelosta ja lähellä Macia."] },
+      { "h": "EarLatch ei huomaa kokoustani", "list": ["Avaa Asetukset › Kokousten tunnistus ja varmista, että kokousappisi on päällä.", "Laita Google Meetiä ja muita selainkokouksia varten päälle ”Tunnista kokoukset mikrofonin käytöstä”.", "Kokous päättyy, kun kokousappi suljetaan tai mikrofoni on ollut pois päältä 30 sekuntia."] },
+      { "h": "En saa ilmoitusta, kun yhdistäminen epäonnistuu", "p": "Laita EarLatchin ilmoitukset päälle: Asetukset › Yleiset › Ilmoitukset › Avaa Järjestelmäasetukset." },
+      { "h": "Ostot ja hyvitykset", "list": ["7 päivän ilmainen kokeilu ja täysversio löytyvät kohdasta Asetukset › Lisenssi sekä valikkorivin paneelista.", "Uusi Mac? Kirjaudu sisään samalla Apple-tilillä ja valitse Palauta ostot.", "Apple hoitaa ostot. Voit pyytää hyvitystä osoitteessa reportaproblem.apple.com."] },
+      { "h": "Järjestelmävaatimukset", "p": "macOS 14 Sonoma tai uudempi sekä AirPodit, AirPods Pro, AirPods Max, Beats tai muut Bluetooth-kuulokkeet." }
+    ]
+  },
+  "privacyPage": {
+    "title": "Tietosuojakäytäntö",
+    "updated": "Päivitetty viimeksi: 19. joulukuuta 2026",
+    "lead": "EarLatch ei kerää, tallenna palvelimelle, myy tai jaa mitään henkilötietoja. Kaikki, mitä se tekee, tapahtuu Macissasi.",
+    "sections": [
+      { "h": "Mitä EarLatch käyttää Macissasi", "p": "Toimiakseen EarLatch lukee Macistasi seuraavat tiedot. Mitään niistä ei lähetetä minnekään.", "list": ["Onko mikrofoni käytössä – jotta se tietää kokouksen alkaneen. Se ei koskaan kuuntele, nauhoita tai analysoi ääntä, eikä se pyydä lupaa mikrofonin käyttöön.", "Mitkä kokousapit ovat käynnissä, kuten Zoom, Microsoft Teams, Webex, Slack tai FaceTime.", "Bluetooth-kuulokkeesi – jotta se näkee paritetut kuulokkeet ja voi yhdistää ne Maciin.", "Asetuksesi – tallennetaan vain Maciisi."] },
+      { "h": "Ostot", "p": "Apple hoitaa ilmaisen kokeilun ja kertaostoksen App Storen kautta. EarLatch saa Applelta vain vahvistuksen ostosta; se ei koskaan näe maksutietojasi tai Apple-tilisi tietoja." },
+      { "h": "Analytiikka, mainokset ja seuranta", "p": "EarLatchissa ei ole analytiikkaa, mainoksia eikä minkäänlaista seurantaa. Se ei luo tiliä eikä muodosta yhteyttä mihinkään kehittäjän ylläpitämään palvelimeen." },
+      { "h": "Lapset", "p": "EarLatch ei tietoisesti kerää tietoja keneltäkään, ei myöskään lapsilta." },
+      { "h": "Muutokset", "p": "Jos tämä käytäntö muuttuu, päivitetty versio julkaistaan tässä osoitteessa uudella päivämäärällä." },
+      { "h": "Yhteystiedot", "p": "Kysymykset tästä käytännöstä: {email}" }
+    ]
+  },
+  "termsPage": {
+    "title": "Käyttöehdot",
+    "updated": "Päivitetty viimeksi: 19. joulukuuta 2026",
+    "lead": "EarLatch lisensoidaan sinulle Applen App Storen appeja koskevan vakiolisenssisopimuksen (”Standard EULA”) mukaisesti. Nämä ehdot lisäävät muutaman EarLatchia koskevan kohdan.",
+    "sections": [
+      { "h": "Lisenssi", "p": "EarLatchin käyttöäsi koskee Applen lisensoitujen sovellusten loppukäyttäjän lisenssisopimus (Licensed Application End User License Agreement): {eula}. Jos nämä ehdot ovat ristiriidassa sen kanssa, sovelletaan Standard EULA -sopimusta." },
+      { "h": "Kokeilu ja osto", "p": "7 päivän ilmainen kokeilu ei uusiudu eikä veloita sinua automaattisesti. Sen päätyttyä EarLatchin käytön jatkaminen edellyttää kertaluonteista appin sisäistä ostoa. Hinnat näytetään App Storessa ennen ostoa. Apple hoitaa hyvitykset." },
+      { "h": "Mitä EarLatch voi ja ei voi tehdä", "p": "EarLatch pyytää macOS:ää yhdistämään kuulokkeesi Maciin. Bluetooth, iPhonesi ja muut laitteet voivat silti viedä ne, ja yhdistäminen voi epäonnistua. EarLatch toimitetaan ”sellaisenaan” ilman takuuta siitä, että se pitää kuulokkeesi aina yhdistettyinä." },
+      { "h": "Tavaramerkit", "p": "AirPods, Mac ja App Store ovat Apple Inc:n tavaramerkkejä. Zoom, Microsoft Teams, Webex ja Slack ovat omistajiensa tavaramerkkejä. EarLatch ei ole sidoksissa niihin eivätkä ne ole hyväksyneet sitä." },
+      { "h": "Yhteystiedot", "p": "{email}" }
+    ]
+  }
+}

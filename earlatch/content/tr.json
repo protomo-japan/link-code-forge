@@ -1,0 +1,134 @@
+{
+  "meta": {
+    "langName": "Türkçe",
+    "title": "EarLatch – Toplantılarda AirPods Mac'inizde kalsın",
+    "description": "Toplantı başladığında EarLatch AirPods'unuzu Mac'inize getirir ve toplantı bitene kadar orada tutar. Mac için menü çubuğu uygulaması. Hesap yok, izleme yok."
+  },
+  "nav": {
+    "skip": "İçeriğe geç",
+    "features": "Özellikler",
+    "how": "Nasıl çalışır",
+    "pricing": "Fiyat",
+    "faq": "SSS",
+    "support": "Destek",
+    "language": "Dil"
+  },
+  "hero": {
+    "eyebrow": "Mac için · menü çubuğunda yaşar",
+    "title": "AirPods'unuz toplantı boyunca Mac'inizde kalır",
+    "sub": "Toplantı başladığında EarLatch AirPods'unuzu Mac'inize getirir. Görüşmenin ortasında iPhone'unuz onları kaparsa EarLatch hemen geri getirir.",
+    "cta": "EarLatch'i Mac App Store'dan edinin",
+    "note": "7 gün ücretsiz deneme · Tek seferlik satın alma · macOS 14 veya üstü",
+    "shotAlt": "Toplantı sırasında menü çubuğundaki EarLatch paneli: AirPods Pro bu Mac'e bağlı"
+  },
+  "facts": [
+    "Zoom, Teams, Webex, Slack ve FaceTime ile çalışır",
+    "Tarayıcıdaki toplantıları mikrofon kullanımından algılar",
+    "Sesi asla dinlemez",
+    "Hesap yok, abonelik yok"
+  ],
+  "how": {
+    "eyebrow": "Nasıl çalışır",
+    "title": "Bir kez kurun. Orada olduğunu unutun.",
+    "steps": [
+      { "title": "AirPods'unuzu seçin", "body": "İlk açılışta EarLatch'in ilgileneceği kulaklığı seçin." },
+      { "title": "Bir toplantıya katılın", "body": "Zoom, Teams veya herhangi bir uygulama mikrofonu kullanmaya başladığında EarLatch AirPods'unuzu Mac'inize bağlar." },
+      { "title": "Yerinde kalır", "body": "iPhone'unuz onları alırsa EarLatch geri getirir. Toplantı uygulaması kapandığında veya mikrofon 30 saniye boyunca kapalı kaldığında bırakır." }
+    ]
+  },
+  "features": {
+    "eyebrow": "Özellikler",
+    "title": "Yolunuza çıkmamak için tasarlandı",
+    "items": [
+      { "title": "Menü çubuğunda yaşar", "body": "Dock simgesi yok, yönetilecek pencere yok. Tek tıkla hemen bağlanır ya da mevcut toplantı için kulaklığı bırakır.", "alt": "Menü çubuğundaki EarLatch paneli devam eden bir toplantıyı gösteriyor" },
+      { "title": "Neyin toplantı sayılacağına siz karar verin", "body": "Toplantı uygulamalarını açıp kapatın ve toplantıların mikrofon kullanımından algılanıp algılanmayacağını seçin — bu, Google Meet'i ve tarayıcınızdaki diğer toplantıları kapsar.", "alt": "Her toplantı uygulaması için bir anahtar içeren EarLatch Toplantı Algılama ayarları" },
+      { "title": "Bir kez ayarlayın", "body": "Kulaklığınızı seçin, EarLatch'in oturum açıldığında açılmasını sağlayın ve bırakın çalışsın. AirPods, AirPods Pro, AirPods Max, Beats ve diğer Bluetooth kulaklıklarla çalışır.", "alt": "EarLatch Genel ayarları: kulaklık, durum ve oturum açıldığında aç" }
+    ]
+  },
+  "privacy": {
+    "eyebrow": "Tasarımı gereği gizli",
+    "title": "Mikrofonun açık olduğunu bilir. Tek kelime duymaz.",
+    "points": [
+      { "title": "Asla ses kaydetmez", "body": "EarLatch yalnızca mikrofonun kullanımda olup olmadığını kontrol eder. Mikrofon izni istemez." },
+      { "title": "Hiçbir şey Mac'inizden çıkmaz", "body": "Hesap yok, analiz yok, reklam yok ve iletişim kurduğu bir sunucumuz yok." },
+      { "title": "Satın almalar Apple üzerinden", "body": "Deneme ve satın alma App Store üzerinden yapılır. Ödeme bilgilerinizi asla görmeyiz." }
+    ]
+  },
+  "pricing": {
+    "eyebrow": "Fiyat",
+    "title": "Ücretsiz deneyin. Bir kez satın alın.",
+    "sub": "Abonelik yok. Fiyatlar ülkeye göre değişir — App Store satın almadan önce sizinkini gösterir.",
+    "trial": {
+      "name": "7 günlük ücretsiz deneme",
+      "price": "Ücretsiz",
+      "unit": "7 gün boyunca",
+      "items": ["Tüm özellikler, sınırsız", "“7 günlük ücretsiz denemeyi başlat”ı seçtiğinizde başlar", "Bitince otomatik ücret alınmaz"]
+    },
+    "full": {
+      "name": "EarLatch Tam Sürüm",
+      "price": "$1.99",
+      "unit": "tek seferlik, ABD fiyatı",
+      "items": ["Denemeden sonra EarLatch'i kullanmaya devam edin", "Diğer Mac'lerinizde geri yükleyin"]
+    }
+  },
+  "faq": {
+    "eyebrow": "SSS",
+    "title": "Sorular",
+    "items": [
+      { "q": "EarLatch toplantılarımı dinliyor mu?", "a": "Hayır. Yalnızca herhangi bir uygulamanın mikrofonu kullanıp kullanmadığını kontrol eder. Sesi asla dinlemez, kaydetmez veya analiz etmez ve mikrofon izni istemez." },
+      { "q": "Hangi kulaklıklar çalışır?", "a": "AirPods, AirPods Pro, AirPods Max, Beats ve Mac'inizle eşlenmiş diğer Bluetooth kulaklıklar." },
+      { "q": "Hangi toplantıları algılar?", "a": "Zoom, Microsoft Teams, Webex, Slack ve FaceTime — ayrıca tarayıcınızdaki Google Meet gibi mikrofonu kullanmaya başlayan her uygulama. Her birini Ayarlar'da kapatabilirsiniz." },
+      { "q": "Deneme süresi bitince ne olur?", "a": "Tam sürümü satın alana kadar EarLatch AirPods'unuzu bağlamayı durdurur. Otomatik olarak hiçbir ücret alınmaz." },
+      { "q": "Yeni bir Mac aldım. Yeniden ödeme yapacak mıyım?", "a": "Hayır. Aynı Apple Hesabı ile oturum açın ve Ayarlar › Lisans › Satın Alınanları Geri Yükle'yi seçin." }
+    ]
+  },
+  "cta": {
+    "title": "AirPods'unuzu toplantınızın olduğu yerde tutun.",
+    "link": "EarLatch'i Mac App Store'dan edinin"
+  },
+  "footer": {
+    "privacy": "Gizlilik Politikası",
+    "terms": "Kullanım Koşulları",
+    "support": "Destek",
+    "legal": "Apple, Apple logosu, AirPods, Mac ve App Store, Apple Inc.'in ABD'de ve diğer ülkelerde tescilli ticari markalarıdır. EarLatch'in Apple, Zoom, Microsoft, Cisco veya Slack ile bir bağlantısı yoktur."
+  },
+  "supportPage": {
+    "title": "EarLatch Destek",
+    "lead": "AirPods'unuzu bağlama, toplantı algılama ve satın almalarla ilgili yardım.",
+    "emailLabel": "E-posta desteği",
+    "emailNote": "macOS sürümünüzü ve hangi kulaklığı ve toplantı uygulamasını kullandığınızı belirtin. EarLatch hiçbir veri toplamaz, bu yüzden yalnızca bize söylediklerinizi biliriz.",
+    "sections": [
+      { "h": "Başlarken", "ordered": true, "list": ["AirPods'unuzu (veya diğer Bluetooth kulaklığınızı) Sistem Ayarları › Bluetooth'ta Mac'inizle eşleyin.", "Menü çubuğundan EarLatch'i açın ve kulaklığınızı seçin.", "Bir toplantı başlatın. EarLatch kulaklığınızı Mac'inize bağlar ve toplantı bitene kadar orada tutar."] },
+      { "h": "EarLatch AirPods'umu bağlamıyor", "list": ["AirPods'unuzun Sistem Ayarları › Bluetooth'ta bu Mac ile eşlendiğini kontrol edin.", "EarLatch'te Ayarlar › Genel'de doğru kulaklığın seçili olduğundan ve “EarLatch'i aç”ın açık olduğundan emin olun.", "AirPods'unuzu kutunun dışında ve Mac'inizin yakınında tutun."] },
+      { "h": "EarLatch toplantımı fark etmiyor", "list": ["Ayarlar › Toplantı Algılama'yı açın ve toplantı uygulamanızın açık olduğundan emin olun.", "Google Meet ve tarayıcıdaki diğer toplantılar için “Toplantıları mikrofon kullanımından algıla”yı açın.", "Toplantı, toplantı uygulaması kapandığında veya mikrofon 30 saniye boyunca kapalı kaldığında biter."] },
+      { "h": "Bağlantı başarısız olduğunda bildirim almıyorum", "p": "EarLatch için bildirimleri açın: Ayarlar › Genel › Bildirimler › Sistem Ayarları'nı Aç." },
+      { "h": "Satın almalar ve iadeler", "list": ["7 günlük ücretsiz deneme ve tam sürüm Ayarlar › Lisans'ta ve menü çubuğu panelinde bulunur.", "Yeni Mac mi? Aynı Apple Hesabı ile oturum açın ve Satın Alınanları Geri Yükle'yi seçin.", "Satın almaları Apple yönetir. İade talep etmek için reportaproblem.apple.com adresine gidin."] },
+      { "h": "Sistem gereksinimleri", "p": "macOS 14 Sonoma veya üstü ve AirPods, AirPods Pro, AirPods Max, Beats ya da diğer Bluetooth kulaklıklar." }
+    ]
+  },
+  "privacyPage": {
+    "title": "Gizlilik Politikası",
+    "updated": "Son güncelleme: 19 Aralık 2026",
+    "lead": "EarLatch hiçbir kişisel bilgiyi toplamaz, bir sunucuda saklamaz, satmaz veya paylaşmaz. Yaptığı her şey Mac'inizde gerçekleşir.",
+    "sections": [
+      { "h": "EarLatch'in Mac'inizde kullandıkları", "p": "EarLatch çalışmak için Mac'inizde aşağıdakileri okur. Bunların hiçbiri hiçbir yere gönderilmez.", "list": ["Mikrofonun kullanımda olup olmadığı — bir toplantının başladığını anlamak için. Sesi asla dinlemez, kaydetmez veya analiz etmez ve mikrofon izni istemez.", "Zoom, Microsoft Teams, Webex, Slack veya FaceTime gibi hangi toplantı uygulamalarının çalıştığı.", "Bluetooth kulaklıklarınız — eşlenmiş kulaklıklarınızı görmek ve Mac'inize bağlamak için.", "Ayarlarınız — yalnızca Mac'inizde saklanır."] },
+      { "h": "Satın almalar", "p": "Ücretsiz deneme ve tek seferlik satın alma, App Store aracılığıyla Apple tarafından yönetilir. EarLatch, Apple'dan yalnızca satın alma onayını alır; ödeme bilgilerinizi veya Apple Hesabı bilgilerinizi asla görmez." },
+      { "h": "Analiz, reklam ve izleme", "p": "EarLatch'te analiz, reklam veya herhangi bir izleme yoktur. Hesap oluşturmaz ve geliştiricinin çalıştırdığı hiçbir sunucuya bağlanmaz." },
+      { "h": "Çocuklar", "p": "EarLatch, çocuklar dahil hiç kimseden bilerek bilgi toplamaz." },
+      { "h": "Değişiklikler", "p": "Bu politika değişirse güncellenmiş sürüm yeni bir tarihle bu adreste yayımlanır." },
+      { "h": "İletişim", "p": "Bu politikayla ilgili sorular: {email}" }
+    ]
+  },
+  "termsPage": {
+    "title": "Kullanım Koşulları",
+    "updated": "Son güncelleme: 19 Aralık 2026",
+    "lead": "EarLatch, App Store uygulamaları için Apple'ın Standart Lisans Sözleşmesi (“Standart EULA”) kapsamında size lisanslanır. Bu koşullar EarLatch'e özgü birkaç madde ekler.",
+    "sections": [
+      { "h": "Lisans", "p": "EarLatch'i kullanımınız Apple'ın Lisanslı Uygulama Son Kullanıcı Lisans Sözleşmesi'ne tabidir: {eula}. Bu koşullar onunla çelişirse Standart EULA geçerli olur." },
+      { "h": "Deneme ve satın alma", "p": "7 günlük ücretsiz deneme yenilenmez ve sizden otomatik olarak ücret almaz. Sona erdikten sonra EarLatch'i kullanmaya devam etmek için tek seferlik bir uygulama içi satın alma gerekir. Fiyatlar satın almadan önce App Store'da gösterilir. İadeleri Apple yönetir." },
+      { "h": "EarLatch'in yapabildikleri ve yapamadıkları", "p": "EarLatch, macOS'ten kulaklığınızı Mac'inize bağlamasını ister. Bluetooth, iPhone'unuz ve diğer aygıtlar yine de onu alabilir ve bağlantı başarısız olabilir. EarLatch, kulaklığınızı her zaman bağlı tutacağına dair bir garanti olmaksızın “olduğu gibi” sunulur." },
+      { "h": "Ticari markalar", "p": "AirPods, Mac ve App Store, Apple Inc.'in ticari markalarıdır. Zoom, Microsoft Teams, Webex ve Slack, sahiplerinin ticari markalarıdır. EarLatch'in onlarla bir bağlantısı yoktur ve onlar tarafından onaylanmamıştır." },
+      { "h": "İletişim", "p": "{email}" }
+    ]
+  }
+}

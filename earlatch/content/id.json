@@ -1,0 +1,134 @@
+{
+  "meta": {
+    "langName": "Bahasa Indonesia",
+    "title": "EarLatch – AirPods tetap di Mac selama rapat",
+    "description": "Saat rapat dimulai, EarLatch memindahkan AirPods Anda ke Mac dan menahannya di sana sampai rapat selesai. App bar menu untuk Mac. Tanpa akun, tanpa pelacakan."
+  },
+  "nav": {
+    "skip": "Lewati ke konten",
+    "features": "Fitur",
+    "how": "Cara kerja",
+    "pricing": "Harga",
+    "faq": "Tanya Jawab",
+    "support": "Dukungan",
+    "language": "Bahasa"
+  },
+  "hero": {
+    "eyebrow": "Untuk Mac · ada di bar menu",
+    "title": "AirPods Anda tetap di Mac sepanjang rapat",
+    "sub": "Saat rapat dimulai, EarLatch memindahkan AirPods Anda ke Mac. Jika iPhone merebutnya di tengah panggilan, EarLatch langsung mengembalikannya.",
+    "cta": "Dapatkan EarLatch di Mac App Store",
+    "note": "Uji coba gratis 7 hari · Sekali beli · macOS 14 atau lebih baru",
+    "shotAlt": "Panel bar menu EarLatch saat rapat: AirPods Pro terhubung ke Mac ini"
+  },
+  "facts": [
+    "Bekerja dengan Zoom, Teams, Webex, Slack, FaceTime",
+    "Mendeteksi rapat di browser dari penggunaan mikrofon",
+    "Tidak pernah mendengarkan audio",
+    "Tanpa akun, tanpa langganan"
+  ],
+  "how": {
+    "eyebrow": "Cara kerja",
+    "title": "Atur sekali. Lupakan saja.",
+    "steps": [
+      { "title": "Pilih AirPods Anda", "body": "Saat pertama dibuka, pilih headphone yang perlu dijaga EarLatch." },
+      { "title": "Ikuti rapat", "body": "Saat Zoom, Teams, atau app apa pun mulai menggunakan mikrofon, EarLatch menghubungkan AirPods Anda ke Mac." },
+      { "title": "Tetap terkunci", "body": "Jika iPhone mengambilnya, EarLatch mengembalikannya. EarLatch melepasnya saat app rapat ditutup atau mikrofon mati selama 30 detik." }
+    ]
+  },
+  "features": {
+    "eyebrow": "Fitur",
+    "title": "Dibuat agar tidak mengganggu",
+    "items": [
+      { "title": "Ada di bar menu", "body": "Tanpa ikon Dock dan tanpa jendela yang perlu diatur. Sekali klik untuk menghubungkan sekarang, atau melepas untuk rapat saat ini.", "alt": "Panel EarLatch di bar menu menampilkan rapat yang sedang berlangsung" },
+      { "title": "Anda yang menentukan apa itu rapat", "body": "Nyalakan atau matikan app rapat, dan pilih apakah rapat dideteksi dari penggunaan mikrofon — ini mencakup Google Meet dan rapat lain di browser Anda.", "alt": "Pengaturan Deteksi Rapat EarLatch dengan sakelar untuk tiap app rapat" },
+      { "title": "Atur sekali", "body": "Pilih earbud Anda, buka EarLatch saat login, lalu biarkan bekerja. Bekerja dengan AirPods, AirPods Pro, AirPods Max, Beats, dan headphone Bluetooth lainnya.", "alt": "Pengaturan Umum EarLatch: earbud, status, dan buka saat login" }
+    ]
+  },
+  "privacy": {
+    "eyebrow": "Privasi sejak awal",
+    "title": "Ia tahu mikrofon menyala. Ia tidak pernah mendengar sepatah kata pun.",
+    "points": [
+      { "title": "Tidak pernah merekam audio", "body": "EarLatch hanya memeriksa apakah mikrofon sedang digunakan. EarLatch tidak meminta izin mikrofon." },
+      { "title": "Tidak ada yang keluar dari Mac Anda", "body": "Tanpa akun, tanpa analitik, tanpa iklan, dan tanpa server kami yang dihubungi." },
+      { "title": "Pembelian melalui Apple", "body": "Uji coba dan pembelian berlangsung melalui App Store. Kami tidak pernah melihat detail pembayaran Anda." }
+    ]
+  },
+  "pricing": {
+    "eyebrow": "Harga",
+    "title": "Coba gratis. Beli sekali.",
+    "sub": "Tanpa langganan. Harga berbeda di tiap negara — App Store menampilkan harga Anda sebelum membeli.",
+    "trial": {
+      "name": "Uji coba gratis 7 hari",
+      "price": "Gratis",
+      "unit": "selama 7 hari",
+      "items": ["Semua fitur, tanpa batas", "Dimulai saat Anda memilih “Mulai uji coba gratis 7 hari”", "Tidak ada tagihan otomatis saat berakhir"]
+    },
+    "full": {
+      "name": "EarLatch Versi Lengkap",
+      "price": "$1.99",
+      "unit": "sekali bayar, harga AS",
+      "items": ["Tetap gunakan EarLatch setelah uji coba", "Pulihkan di Mac Anda yang lain"]
+    }
+  },
+  "faq": {
+    "eyebrow": "Tanya Jawab",
+    "title": "Pertanyaan",
+    "items": [
+      { "q": "Apakah EarLatch mendengarkan rapat saya?", "a": "Tidak. EarLatch hanya memeriksa apakah ada app yang menggunakan mikrofon. EarLatch tidak pernah mendengarkan, merekam, atau menganalisis audio, dan tidak meminta izin mikrofon." },
+      { "q": "Headphone apa saja yang didukung?", "a": "AirPods, AirPods Pro, AirPods Max, Beats, dan headphone Bluetooth lain yang dipasangkan dengan Mac Anda." },
+      { "q": "Rapat apa saja yang dideteksi?", "a": "Zoom, Microsoft Teams, Webex, Slack, dan FaceTime — ditambah app apa pun yang mulai menggunakan mikrofon, seperti Google Meet di browser. Anda dapat mematikan masing-masing di Pengaturan." },
+      { "q": "Apa yang terjadi saat uji coba berakhir?", "a": "EarLatch berhenti menghubungkan AirPods Anda sampai Anda membeli versi lengkap. Tidak ada tagihan otomatis." },
+      { "q": "Saya punya Mac baru. Apakah harus membayar lagi?", "a": "Tidak. Masuk dengan Akun Apple yang sama dan pilih Pengaturan › Lisensi › Pulihkan Pembelian." }
+    ]
+  },
+  "cta": {
+    "title": "Simpan AirPods Anda di tempat rapat Anda berlangsung.",
+    "link": "Dapatkan EarLatch di Mac App Store"
+  },
+  "footer": {
+    "privacy": "Kebijakan Privasi",
+    "terms": "Ketentuan Penggunaan",
+    "support": "Dukungan",
+    "legal": "Apple, logo Apple, AirPods, Mac, dan App Store adalah merek dagang Apple Inc., yang terdaftar di AS dan negara lain. EarLatch tidak berafiliasi dengan Apple, Zoom, Microsoft, Cisco, atau Slack."
+  },
+  "supportPage": {
+    "title": "Dukungan EarLatch",
+    "lead": "Bantuan untuk menghubungkan AirPods, deteksi rapat, dan pembelian.",
+    "emailLabel": "Dukungan email",
+    "emailNote": "Sertakan versi macOS Anda serta headphone dan app rapat yang Anda gunakan. EarLatch tidak mengumpulkan data apa pun, jadi kami hanya tahu apa yang Anda ceritakan.",
+    "sections": [
+      { "h": "Memulai", "ordered": true, "list": ["Pasangkan AirPods Anda (atau headphone Bluetooth lain) dengan Mac di Pengaturan Sistem › Bluetooth.", "Buka EarLatch dari bar menu dan pilih headphone Anda.", "Mulai rapat. EarLatch menghubungkan headphone Anda ke Mac dan menahannya di sana sampai rapat selesai."] },
+      { "h": "EarLatch tidak menghubungkan AirPods saya", "list": ["Pastikan AirPods Anda dipasangkan dengan Mac ini di Pengaturan Sistem › Bluetooth.", "Di Pengaturan EarLatch › Umum, pastikan earbud yang benar dipilih dan “Nyalakan EarLatch” aktif.", "Biarkan AirPods di luar casing dan dekat dengan Mac Anda."] },
+      { "h": "EarLatch tidak mendeteksi rapat saya", "list": ["Buka Pengaturan › Deteksi Rapat dan pastikan app rapat Anda dinyalakan.", "Untuk Google Meet dan rapat lain di browser, nyalakan “Deteksi rapat dari penggunaan mikrofon”.", "Rapat berakhir saat app rapat ditutup atau mikrofon mati selama 30 detik."] },
+      { "h": "Saya tidak mendapat pemberitahuan saat koneksi gagal", "p": "Nyalakan pemberitahuan untuk EarLatch: Pengaturan › Umum › Pemberitahuan › Buka Pengaturan Sistem." },
+      { "h": "Pembelian dan pengembalian dana", "list": ["Uji coba gratis 7 hari dan versi lengkap ada di Pengaturan › Lisensi dan di panel bar menu.", "Mac baru? Masuk dengan Akun Apple yang sama dan pilih Pulihkan Pembelian.", "Pembelian ditangani oleh Apple. Untuk meminta pengembalian dana, buka reportaproblem.apple.com."] },
+      { "h": "Persyaratan sistem", "p": "macOS 14 Sonoma atau lebih baru, serta AirPods, AirPods Pro, AirPods Max, Beats, atau headphone Bluetooth lainnya." }
+    ]
+  },
+  "privacyPage": {
+    "title": "Kebijakan Privasi",
+    "updated": "Terakhir diperbarui: 19 Desember 2026",
+    "lead": "EarLatch tidak mengumpulkan, menyimpan di server, menjual, atau membagikan informasi pribadi apa pun. Semua yang dilakukannya terjadi di Mac Anda.",
+    "sections": [
+      { "h": "Apa yang digunakan EarLatch di Mac Anda", "p": "Agar dapat bekerja, EarLatch membaca hal berikut di Mac Anda. Tidak ada yang dikirim ke mana pun.", "list": ["Apakah mikrofon sedang digunakan — untuk mengetahui bahwa rapat telah dimulai. EarLatch tidak pernah mendengarkan, merekam, atau menganalisis audio, dan tidak meminta izin mikrofon.", "App rapat yang sedang berjalan, seperti Zoom, Microsoft Teams, Webex, Slack, atau FaceTime.", "Headphone Bluetooth Anda — untuk melihat headphone yang dipasangkan dan menghubungkannya ke Mac.", "Pengaturan Anda — hanya disimpan di Mac Anda."] },
+      { "h": "Pembelian", "p": "Uji coba gratis dan pembelian sekali bayar ditangani oleh Apple melalui App Store. EarLatch hanya menerima konfirmasi pembelian dari Apple; EarLatch tidak pernah melihat detail pembayaran atau informasi Akun Apple Anda." },
+      { "h": "Analitik, iklan, dan pelacakan", "p": "EarLatch tidak memiliki analitik, iklan, atau pelacakan dalam bentuk apa pun. EarLatch tidak membuat akun dan tidak terhubung ke server apa pun yang dijalankan oleh pengembang." },
+      { "h": "Anak-anak", "p": "EarLatch tidak dengan sengaja mengumpulkan informasi dari siapa pun, termasuk anak-anak." },
+      { "h": "Perubahan", "p": "Jika kebijakan ini berubah, versi terbaru akan dipasang di alamat ini dengan tanggal baru." },
+      { "h": "Kontak", "p": "Pertanyaan tentang kebijakan ini: {email}" }
+    ]
+  },
+  "termsPage": {
+    "title": "Ketentuan Penggunaan",
+    "updated": "Terakhir diperbarui: 19 Desember 2026",
+    "lead": "EarLatch dilisensikan kepada Anda berdasarkan Perjanjian Lisensi Standar Apple untuk app dari App Store (“EULA Standar”). Ketentuan ini menambahkan beberapa hal khusus untuk EarLatch.",
+    "sections": [
+      { "h": "Lisensi", "p": "Penggunaan EarLatch oleh Anda diatur oleh Perjanjian Lisensi Pengguna Akhir Aplikasi Berlisensi dari Apple: {eula}. Jika ketentuan ini bertentangan dengannya, EULA Standar yang berlaku." },
+      { "h": "Uji coba dan pembelian", "p": "Uji coba gratis 7 hari tidak diperpanjang dan tidak menagih Anda secara otomatis. Setelah berakhir, pembelian dalam app sekali bayar diperlukan untuk terus menggunakan EarLatch. Harga ditampilkan di App Store sebelum Anda membeli. Pengembalian dana ditangani oleh Apple." },
+      { "h": "Apa yang bisa dan tidak bisa dilakukan EarLatch", "p": "EarLatch meminta macOS menghubungkan headphone Anda ke Mac. Bluetooth, iPhone Anda, dan perangkat lain tetap bisa mengambilnya, dan koneksi bisa gagal. EarLatch disediakan “sebagaimana adanya”, tanpa jaminan bahwa headphone Anda akan selalu tetap terhubung." },
+      { "h": "Merek dagang", "p": "AirPods, Mac, dan App Store adalah merek dagang Apple Inc. Zoom, Microsoft Teams, Webex, dan Slack adalah merek dagang dari pemiliknya masing-masing. EarLatch tidak berafiliasi dengan atau didukung oleh mereka." },
+      { "h": "Kontak", "p": "{email}" }
+    ]
+  }
+}

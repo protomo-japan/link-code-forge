@@ -1,0 +1,134 @@
+{
+  "meta": {
+    "langName": "Català",
+    "title": "EarLatch – Mantén els AirPods al Mac durant les reunions",
+    "description": "Quan comença una reunió, l’EarLatch porta els teus AirPods al Mac i els hi manté fins que s’acaba. Una app de la barra de menús per al Mac. Sense compte, sense seguiment."
+  },
+  "nav": {
+    "skip": "Ves al contingut",
+    "features": "Funcions",
+    "how": "Com funciona",
+    "pricing": "Preu",
+    "faq": "Preguntes freqüents",
+    "support": "Assistència",
+    "language": "Idioma"
+  },
+  "hero": {
+    "eyebrow": "Per al Mac · viu a la barra de menús",
+    "title": "Els teus AirPods es queden al Mac tota la reunió",
+    "sub": "Quan comença una reunió, l’EarLatch porta els teus AirPods al Mac. Si l’iPhone te’ls pren a mitja trucada, l’EarLatch els torna a portar de seguida.",
+    "cta": "Obtén l’EarLatch a la Mac App Store",
+    "note": "Prova gratuïta de 7 dies · Compra única · macOS 14 o posterior",
+    "shotAlt": "Tauler de l’EarLatch a la barra de menús durant una reunió: AirPods Pro connectats a aquest Mac"
+  },
+  "facts": [
+    "Funciona amb Zoom, Teams, Webex, Slack i FaceTime",
+    "Detecta reunions al navegador per l’ús del micròfon",
+    "No escolta mai l’àudio",
+    "Sense compte, sense subscripció"
+  ],
+  "how": {
+    "eyebrow": "Com funciona",
+    "title": "Configura’l una vegada. Oblida’t que hi és.",
+    "steps": [
+      { "title": "Tria els teus AirPods", "body": "En obrir-lo per primera vegada, tria els auriculars dels quals s’ha d’ocupar l’EarLatch." },
+      { "title": "Entra a una reunió", "body": "Quan el Zoom, el Teams o qualsevol app comença a fer servir el micròfon, l’EarLatch connecta els teus AirPods al Mac." },
+      { "title": "Ben subjectes", "body": "Si l’iPhone se’ls queda, l’EarLatch els torna a portar. Els deixa anar quan l’app de reunions es tanca o el micròfon fa 30 segons que està apagat." }
+    ]
+  },
+  "features": {
+    "eyebrow": "Funcions",
+    "title": "Fet per no fer nosa",
+    "items": [
+      { "title": "Viu a la barra de menús", "body": "Sense icona al Dock i sense finestres que gestionar. Amb un clic, connecta ara o deixa anar els auriculars en la reunió actual.", "alt": "Tauler de l’EarLatch a la barra de menús amb una reunió en curs" },
+      { "title": "Tu decideixes què compta com a reunió", "body": "Activa o desactiva les apps de reunions i tria si vols detectar reunions per l’ús del micròfon — així s’inclouen el Google Meet i altres reunions al navegador.", "alt": "Configuració de Detecció de reunions de l’EarLatch amb un interruptor per a cada app de reunions" },
+      { "title": "Configura’l una vegada", "body": "Tria els auriculars, obre l’EarLatch en iniciar la sessió i deixa’l treballar. Funciona amb AirPods, AirPods Pro, AirPods Max, Beats i altres auriculars Bluetooth.", "alt": "Configuració general de l’EarLatch: auriculars, estat i obrir en iniciar la sessió" }
+    ]
+  },
+  "privacy": {
+    "eyebrow": "Privadesa des del disseny",
+    "title": "Sap que el micròfon està encès. No sent mai ni una paraula.",
+    "points": [
+      { "title": "No grava mai àudio", "body": "L’EarLatch només comprova si el micròfon està en ús. No demana permís per accedir al micròfon." },
+      { "title": "Res no surt del teu Mac", "body": "Sense compte, sense analítiques, sense anuncis i sense cap servidor nostre amb què comunicar-se." },
+      { "title": "Compres a través d’Apple", "body": "La prova i la compra passen per l’App Store. No veiem mai les teves dades de pagament." }
+    ]
+  },
+  "pricing": {
+    "eyebrow": "Preu",
+    "title": "Prova’l gratis. Compra’l una vegada.",
+    "sub": "Sense subscripció. Els preus varien segons el país — l’App Store et mostra el teu abans de comprar.",
+    "trial": {
+      "name": "Prova gratuïta de 7 dies",
+      "price": "Gratis",
+      "unit": "durant 7 dies",
+      "items": ["Totes les funcions, sense límits", "Comença quan tries «Comença la prova gratuïta de 7 dies»", "Cap càrrec automàtic quan s’acaba"]
+    },
+    "full": {
+      "name": "EarLatch versió completa",
+      "price": "$1.99",
+      "unit": "pagament únic, preu als EUA",
+      "items": ["Continua fent servir l’EarLatch després de la prova", "Restaura’l als teus altres Mac"]
+    }
+  },
+  "faq": {
+    "eyebrow": "Preguntes freqüents",
+    "title": "Preguntes",
+    "items": [
+      { "q": "L’EarLatch escolta les meves reunions?", "a": "No. Només comprova si alguna app fa servir el micròfon. No escolta, ni grava, ni analitza mai l’àudio, i no demana permís per accedir al micròfon." },
+      { "q": "Quins auriculars funcionen?", "a": "AirPods, AirPods Pro, AirPods Max, Beats i altres auriculars Bluetooth enllaçats amb el teu Mac." },
+      { "q": "Quines reunions detecta?", "a": "Zoom, Microsoft Teams, Webex, Slack i FaceTime — i qualsevol app que comenci a fer servir el micròfon, com el Google Meet al navegador. Pots desactivar-les una per una a Configuració." },
+      { "q": "Què passa quan s’acaba la prova?", "a": "L’EarLatch deixa de connectar els teus AirPods fins que compris la versió completa. No es cobra res automàticament." },
+      { "q": "Tinc un Mac nou. He de tornar a pagar?", "a": "No. Inicia la sessió amb el mateix compte d’Apple i tria Configuració › Llicència › Restaura les compres." }
+    ]
+  },
+  "cta": {
+    "title": "Mantén els AirPods allà on és la reunió.",
+    "link": "Obtén l’EarLatch a la Mac App Store"
+  },
+  "footer": {
+    "privacy": "Política de privadesa",
+    "terms": "Condicions d’ús",
+    "support": "Assistència",
+    "legal": "Apple, el logotip d’Apple, AirPods, Mac i App Store són marques comercials d’Apple Inc., registrades als EUA i en altres països. L’EarLatch no està afiliat a Apple, Zoom, Microsoft, Cisco ni Slack."
+  },
+  "supportPage": {
+    "title": "Assistència de l’EarLatch",
+    "lead": "Ajuda per connectar els AirPods, detectar reunions i fer compres.",
+    "emailLabel": "Assistència per correu electrònic",
+    "emailNote": "Indica la versió del macOS i quins auriculars i quina app de reunions fas servir. L’EarLatch no recull cap dada, així que només sabem el que ens expliquis.",
+    "sections": [
+      { "h": "Primers passos", "ordered": true, "list": ["Enllaça els AirPods (o altres auriculars Bluetooth) amb el Mac a Configuració del Sistema › Bluetooth.", "Obre l’EarLatch des de la barra de menús i tria els teus auriculars.", "Comença una reunió. L’EarLatch connecta els auriculars al Mac i els hi manté fins que s’acaba la reunió."] },
+      { "h": "L’EarLatch no connecta els meus AirPods", "list": ["Comprova que els AirPods estiguin enllaçats amb aquest Mac a Configuració del Sistema › Bluetooth.", "A Configuració de l’EarLatch › General, assegura’t que hi hagi seleccionats els auriculars correctes i que «Activar l’EarLatch» estigui activat.", "Mantén els AirPods fora de l’estoig i a prop del Mac."] },
+      { "h": "L’EarLatch no detecta la meva reunió", "list": ["Obre Configuració › Detecció de reunions i assegura’t que la teva app de reunions estigui activada.", "Per al Google Meet i altres reunions al navegador, activa «Detectar reunions per l’ús del micròfon».", "La reunió s’acaba quan l’app de reunions es tanca o el micròfon fa 30 segons que està apagat."] },
+      { "h": "No rebo cap avís quan falla la connexió", "p": "Activa les notificacions de l’EarLatch: Configuració › General › Notificacions › Obrir Configuració del Sistema." },
+      { "h": "Compres i reemborsaments", "list": ["La prova gratuïta de 7 dies i la versió completa són a Configuració › Llicència i al tauler de la barra de menús.", "Mac nou? Inicia la sessió amb el mateix compte d’Apple i tria Restaura les compres.", "Les compres les gestiona Apple. Per demanar un reemborsament, ves a reportaproblem.apple.com."] },
+      { "h": "Requisits del sistema", "p": "macOS 14 Sonoma o posterior, i AirPods, AirPods Pro, AirPods Max, Beats o altres auriculars Bluetooth." }
+    ]
+  },
+  "privacyPage": {
+    "title": "Política de privadesa",
+    "updated": "Última actualització: 19 de desembre de 2026",
+    "lead": "L’EarLatch no recull, no desa en cap servidor, no ven ni comparteix cap informació personal. Tot el que fa passa al teu Mac.",
+    "sections": [
+      { "h": "Què fa servir l’EarLatch al teu Mac", "p": "Per funcionar, l’EarLatch llegeix el següent al teu Mac. Res d’això s’envia enlloc.", "list": ["Si el micròfon està en ús — per saber que ha començat una reunió. No escolta, ni grava, ni analitza mai l’àudio, i no demana permís per accedir al micròfon.", "Quines apps de reunions s’estan executant, com ara Zoom, Microsoft Teams, Webex, Slack o FaceTime.", "Els teus auriculars Bluetooth — per veure els auriculars enllaçats i connectar-los al Mac.", "La teva configuració — desada només al teu Mac."] },
+      { "h": "Compres", "p": "La prova gratuïta i la compra única les gestiona Apple a través de l’App Store. L’EarLatch només rep d’Apple una confirmació de la compra; no veu mai les teves dades de pagament ni la informació del teu compte d’Apple." },
+      { "h": "Analítiques, anuncis i seguiment", "p": "L’EarLatch no té analítiques, ni publicitat, ni cap mena de seguiment. No crea cap compte i no es connecta a cap servidor gestionat pel desenvolupador." },
+      { "h": "Infants", "p": "L’EarLatch no recull conscientment informació de ningú, infants inclosos." },
+      { "h": "Canvis", "p": "Si aquesta política canvia, la versió actualitzada es publicarà en aquesta adreça amb una data nova." },
+      { "h": "Contacte", "p": "Preguntes sobre aquesta política: {email}" }
+    ]
+  },
+  "termsPage": {
+    "title": "Condicions d’ús",
+    "updated": "Última actualització: 19 de desembre de 2026",
+    "lead": "L’EarLatch se’t concedeix sota llicència d’acord amb el Contracte de llicència estàndard d’Apple per a apps de l’App Store (l’«EULA estàndard»). Aquestes condicions hi afegeixen uns quants punts específics de l’EarLatch.",
+    "sections": [
+      { "h": "Llicència", "p": "L’ús de l’EarLatch es regeix pel Contracte de llicència d’usuari final d’aplicacions amb llicència d’Apple: {eula}. Si aquestes condicions entren en conflicte amb aquest contracte, s’aplica l’EULA estàndard." },
+      { "h": "Prova i compra", "p": "La prova gratuïta de 7 dies no es renova ni et cobra res automàticament. Quan s’acaba, cal fer una compra única dins l’app per continuar fent servir l’EarLatch. Els preus es mostren a l’App Store abans de comprar. Els reemborsaments els gestiona Apple." },
+      { "h": "Què pot fer i què no pot fer l’EarLatch", "p": "L’EarLatch demana al macOS que connecti els teus auriculars al Mac. El Bluetooth, l’iPhone i altres dispositius encara poden quedar-se’ls, i una connexió pot fallar. L’EarLatch es proporciona «tal com és», sense garantia que mantingui sempre els auriculars connectats." },
+      { "h": "Marques comercials", "p": "AirPods, Mac i App Store són marques comercials d’Apple Inc. Zoom, Microsoft Teams, Webex i Slack són marques comercials dels seus propietaris. L’EarLatch no hi està afiliat ni té el seu aval." },
+      { "h": "Contacte", "p": "{email}" }
+    ]
+  }
+}
