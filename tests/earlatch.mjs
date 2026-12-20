@@ -60,6 +60,17 @@ for (const seg of segments) {
 }
 check(RTL.has("ar") && RTL.has("he") && RTL.size === 2, "오른쪽→왼쪽 언어는 ar·he");
 
+// ── macOS 화면 이름과 날짜 표기 (Apple 지원 문서 기준) ──
+const TERMS = { ko: { "블루투스": "Bluetooth" }, he: { "› הודעות": "› עדכונים" }, th: { "การตั้งค่าระบบ › Bluetooth": "การตั้งค่าระบบ › บลูทูธ" } };
+for (const [lang, terms] of Object.entries(TERMS)) {
+  const text = JSON.stringify(built.content[lang]);
+  for (const [bad, good] of Object.entries(terms)) check(!text.includes(bad), `${lang}: ‘${bad}’ 대신 macOS 표기 ‘${good}’`);
+}
+for (const page of ["privacyPage", "termsPage"]) {
+  const updated = built.content.th[page]?.updated ?? "";
+  check(/ค\.ศ\. \d{4}/.test(updated), `th ${page}.updated: 불기 연도만 쓰지 말고 서기(ค.ศ.)를 함께 — ${updated}`);
+}
+
 // ── 브라우저 언어 → 주소 조각 ──
 const cases = {
   "en-US": "en", ko: "ko", "ko-KR": "ko", "zh-CN": "zh-hans", "zh-Hans-CN": "zh-hans", "zh-TW": "zh-hant", "zh-Hant-HK": "zh-hk", "zh-Hans-HK": "zh-hans", "zh-Hant-TW": "zh-hant", "zh-MO": "zh-hk",
